@@ -36,6 +36,18 @@
   th, td { border:1px solid #DCE8DE; padding:10px 12px; text-align:left; vertical-align:top; color:#3A5A44; }
   th { background:#E8F5E9; color:#1B5E20; }
   .legal-links { margin-top:10px; line-height:2; }
+  .shop { background:#fff; border:1px solid #DCE8DE; border-radius:10px; padding:18px 20px; margin:8px 0 22px; }
+  .shop-item { display:flex; justify-content:space-between; align-items:center; gap:14px; padding:10px 0; border-bottom:1px solid #EEF4EF; }
+  .shop-item:last-child { border-bottom:0; }
+  .shop-blurb, .shop-small { font-size:0.85rem; color:#5A7A63; }
+  .shop-buy { display:inline-block; background:#1B5E20; color:#fff; border:0; border-radius:8px; padding:10px 16px; font:600 0.92rem 'Inter',sans-serif; cursor:pointer; text-decoration:none; white-space:nowrap; }
+  .shop-buy:disabled { opacity:.6; cursor:default; }
+  .shop form { margin-top:14px; }
+  .shop label { display:block; font-size:0.85rem; font-weight:600; color:#1B5E20; margin-top:10px; }
+  .shop input { width:100%; padding:10px 12px; border:1px solid #BFD3C3; border-radius:8px; font:inherit; }
+  .shop-code { background:#E8F5E9; border-left:3px solid #43A047; padding:12px 16px; margin:14px 0; border-radius:0 8px 8px 0; }
+  .shop-code-value { font-size:1.4rem; letter-spacing:.08em; display:block; margin:6px 0; }
+  @media (max-width:520px) { .shop-item { flex-direction:column; align-items:flex-start; } }
 </style>
 </head>
 <body>
@@ -61,6 +73,21 @@
     <tr><td>FPO Season facilitator licence</td><td>Licence to run the FPO Season training game for one cohort</td><td>₹9,999 per cohort</td></tr>
   </table>
 
+  <section class="shop" id="shop" hidden>
+    <strong>Buy online</strong>
+    <div data-list></div>
+    <form hidden>
+      <p data-chosen style="font-weight:600;margin:0"></p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Email (your receipt and download come here)<input name="email" type="email" required maxlength="120" autocomplete="email"></label>
+      <label>Mobile number (optional)<input name="phone" type="tel" maxlength="15" autocomplete="tel"></label>
+      <p class="shop-small" style="margin:10px 0">By paying you accept the <a href="terms.html">Terms</a> and the <a href="refund.html">Refund policy</a>. Payment is taken by Razorpay.</p>
+      <button type="submit" class="shop-buy">Pay securely</button>
+      <p data-msg class="shop-small" role="status"></p>
+    </form>
+  </section>
+  <p class="shop-small">Already paid and lost your download? <a href="thanks.html">Get it again</a> with your email and access code.</p>
+
   <h2>2. Farm Visits</h2>
   <p>Each visit lists its price per guest, all inclusive, on its page. Where a host has not set a price yet, we quote per group. See <a href="farm-visits/index.html">Farm Visits</a>.</p>
 
@@ -75,5 +102,7 @@
     <div class="legal-links"><a href="terms.html">Terms &amp; Conditions</a> · <a href="privacy.html">Privacy Policy</a> · <a href="refund.html">Cancellation &amp; Refunds</a> · <a href="pricing.html">Pricing</a> · <a href="contact.html">Contact Us</a> · <a href="delivery.html">Delivery</a></div>
   </footer-note>
 </footer>
+<script src="assets/buy.js"></script>
+<script>MujantiBuy.initShop(document.getElementById('shop'));</script>
 </body>
 </html>
