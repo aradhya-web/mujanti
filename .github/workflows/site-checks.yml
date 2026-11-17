@@ -1,0 +1,19 @@
+name: Site checks
+
+# Runs on every pull request. GitHub Pages publishes whatever reaches main, so these must pass first.
+# The "placeholders" check fails while any [[CONFIRM: ...]] marker is left: those are facts only the
+# business can supply (registered address, GSTIN, ...), and a policy page must never go live with them.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Footer, links, page structure
+        run: python3 scripts/check_site.py footer links head
+      - name: No unfilled facts left in any page
+        run: python3 scripts/check_site.py placeholders
