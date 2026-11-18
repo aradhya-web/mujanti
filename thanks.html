@@ -45,8 +45,11 @@
   .shop-code { background:#E4F1E6; padding:14px 18px; margin:16px 0; border-radius:10px; }
   .shop-code-value { font-size:1.4rem; letter-spacing:.08em; display:block; margin:6px 0; }
   .shop-done { margin-top:0; }
-  .shop-receipt { display:grid; grid-template-columns:max-content 1fr; gap:6px 20px; background:#fff; border-radius:12px; padding:16px 20px; margin:12px 0 18px; font-size:0.93rem; }
-  .shop-receipt dt { color:#5A7A63; } .shop-receipt dd { color:#1A2B1E; font-weight:600; overflow-wrap:anywhere; }
+  .shop-receipt { display:grid; grid-template-columns:1fr 1fr; gap:4px 28px; background:#fff; border-radius:12px; padding:18px 22px; margin:12px 0 18px; font-size:0.93rem; }
+  .rc-field { margin-bottom:12px; } .rc-label { font-weight:700; color:#1A2B1E; } .rc-value { color:#3A5A44; overflow-wrap:anywhere; }
+  .rc-line { grid-column:1 / -1; display:flex; justify-content:space-between; gap:16px; padding-top:10px; color:#3A5A44; }
+  .rc-total { border-top:1px solid #C9D9CC; margin-top:2px; font-weight:700; color:#1A2B1E; }
+  @media (max-width:520px) { .shop-receipt { grid-template-columns:1fr; } }
   .shop-next { margin-top:18px; }
   @media (max-width:520px) { .shop-item { flex-direction:column; align-items:flex-start; } }
 </style>

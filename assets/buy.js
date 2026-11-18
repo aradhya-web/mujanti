@@ -73,15 +73,30 @@
     box.textContent = '';
     box.appendChild(el('h2', { 'class': 'shop-done' }, 'Payment received'));
     if (out.amount_paise) {
-      var rows = el('dl', { 'class': 'shop-receipt' });
-      [['You bought', out.title], ['Amount paid', rupees(out.amount_paise)],
-       ['Paid on', out.paid_at ? new Date(out.paid_at).toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' }) : ''],
-       ['Payment reference', out.reference || '']].forEach(function (r) {
-        if (!r[1]) return;
-        rows.appendChild(el('dt', {}, r[0]));
-        rows.appendChild(el('dd', {}, r[1]));
-      });
-      box.appendChild(rows);
+      /* Laid out like a printed receipt: labels in bold over their values, two columns, a total under a rule. */
+      var rc = el('div', { 'class': 'shop-receipt' });
+      function field(parent, label, value) {
+        if (!value) return;
+        var f = el('div', { 'class': 'rc-field' });
+        f.appendChild(el('div', { 'class': 'rc-label' }, label));
+        f.appendChild(el('div', { 'class': 'rc-value' }, value));
+        parent.appendChild(f);
+      }
+      var left = el('div'), right = el('div');
+      field(left, 'Receipt number', out.receipt_no);
+      field(left, 'Paid on', out.paid_at ? new Date(out.paid_at).toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' }) : '');
+      field(left, 'Payment reference', out.reference);
+      field(right, 'Sold by', 'Mujanti Services Pvt. Ltd.');
+      field(right, 'Questions', 'ashok@mujanti.com');
+      rc.appendChild(left); rc.appendChild(right);
+      var line = el('div', { 'class': 'rc-line' });
+      line.appendChild(el('span', {}, out.title));
+      line.appendChild(el('span', {}, rupees(out.amount_paise)));
+      var total = el('div', { 'class': 'rc-line rc-total' });
+      total.appendChild(el('span', {}, 'Total paid'));
+      total.appendChild(el('span', {}, rupees(out.amount_paise)));
+      rc.appendChild(line); rc.appendChild(total);
+      box.appendChild(rc);
     }
     box.appendChild(el('a', { 'class': 'shop-buy', href: API + out.download_path }, 'Download ' + out.title));
     var when = new Date(out.expires_at);
