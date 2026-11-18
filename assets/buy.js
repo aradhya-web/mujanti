@@ -71,18 +71,34 @@
   function showDownload(root, out) {
     var box = root.querySelector('[data-result]');
     box.textContent = '';
-    box.appendChild(el('p', {}, 'Thank you. Your payment is received.'));
-    var a = el('a', { 'class': 'shop-buy', href: API + out.download_path }, 'Download ' + out.title);
-    box.appendChild(a);
+    box.appendChild(el('h2', { 'class': 'shop-done' }, 'Payment received'));
+    if (out.amount_paise) {
+      var rows = el('dl', { 'class': 'shop-receipt' });
+      [['You bought', out.title], ['Amount paid', rupees(out.amount_paise)],
+       ['Paid on', out.paid_at ? new Date(out.paid_at).toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' }) : ''],
+       ['Payment reference', out.reference || '']].forEach(function (r) {
+        if (!r[1]) return;
+        rows.appendChild(el('dt', {}, r[0]));
+        rows.appendChild(el('dd', {}, r[1]));
+      });
+      box.appendChild(rows);
+    }
+    box.appendChild(el('a', { 'class': 'shop-buy', href: API + out.download_path }, 'Download ' + out.title));
     var when = new Date(out.expires_at);
     box.appendChild(el('p', { 'class': 'shop-small' }, 'This link works ' + out.downloads + ' times until ' + when.toLocaleString('en-IN') + '.'));
     if (out.access_code) {
       var c = el('div', { 'class': 'shop-code' });
-      c.appendChild(el('div', {}, 'Your access code (save it now, we show it only once):'));
+      c.appendChild(el('div', {}, 'Your access code. Save it now; we show it only once.'));
       c.appendChild(el('strong', { 'class': 'shop-code-value' }, out.access_code));
-      c.appendChild(el('div', { 'class': 'shop-small' }, 'With your email address, it gets you a new download link any time, below.'));
+      c.appendChild(el('div', { 'class': 'shop-small' }, 'With your email address it gets you a new download link any time, below.'));
       box.appendChild(c);
     }
+    box.appendChild(el('p', { 'class': 'shop-small' }, 'Razorpay emails you a receipt for this payment. If it does not arrive in a few minutes, check your spam folder. Quote the payment reference if you write to us.'));
+    var next = el('p', { 'class': 'shop-next' });
+    next.appendChild(el('a', { href: 'pricing.html' }, 'See other products'));
+    next.appendChild(document.createTextNode('  ·  '));
+    next.appendChild(el('a', { href: 'index.html' }, 'Back to Mujanti'));
+    box.appendChild(next);
   }
 
   function initThanks(root) {
