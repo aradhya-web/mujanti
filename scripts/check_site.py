@@ -6,7 +6,9 @@
 
 footer        every page links to Terms, Privacy, Refund, Pricing, Contact and Delivery from its footer
 links         every relative link and #anchor on every page points at something that exists
-placeholders  no [[CONFIRM: ...]] markers left: they mark facts only the business can supply (address, GSTIN, ...)
+placeholders  no [[CONFIRM: ...]] markers left: they mark facts only the business can supply (address, GSTIN, ...);
+              no "[CA to confirm]" or "[CA/legal to confirm]" markers left: a standard default is in place but
+              Mujanti's chartered accountant (or lawyer) has not yet confirmed it
 head          every page has one <h1>, a <title>, a language, and the new policy pages have a description and canonical URL
 Exit code 1 when anything fails; each problem is printed with its file.
 """
@@ -106,6 +108,8 @@ def check_placeholders():
         for n, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
             for m in re.finditer(r"\[\[CONFIRM:[^\]]*\]\]", line):
                 bad.append(f"{rel(path)}:{n}: still to be filled in: {m.group(0)}")
+            for m in re.finditer(r"\[CA(?:/legal)? to confirm\]", line):
+                bad.append(f"{rel(path)}:{n}: default in place, waiting for the CA: {m.group(0)}")
     return bad
 
 

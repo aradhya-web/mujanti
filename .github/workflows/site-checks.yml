@@ -3,6 +3,8 @@ name: Site checks
 # Runs on every pull request. GitHub Pages publishes whatever reaches main, so these must pass first.
 # The "placeholders" check fails while any [[CONFIRM: ...]] marker is left: those are facts only the
 # business can supply (registered address, GSTIN, ...), and a policy page must never go live with them.
+# It also fails while any "[CA to confirm]" or "[CA/legal to confirm]" marker is left: a standard default
+# (for example the GST line on the Pricing page) is in place but the chartered accountant has not confirmed it.
 on:
   pull_request:
   push:
