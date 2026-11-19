@@ -119,10 +119,10 @@
           form.appendChild(el('p', { 'class': 'eq-msg eq-ok' }, 'Thank you, ' + name.value.trim().split(' ')[0] + '. We have your enquiry about "' + offer.name + '" and will call you within 2 working days.'));
           return;
         }
-        say((r.body && r.body.error) || 'That did not go through. Please try again, or message us on WhatsApp.', 'err');
+        say((r.body && r.body.error) || 'Your enquiry was not sent. Please try again, or message us on WhatsApp.', 'err');
         send.disabled = false;
       }).catch(function () {
-        say('We could not reach our server. Please message us on WhatsApp instead; your offer is already filled in.', 'err');
+        say('We could not reach our server. Please message us on WhatsApp instead. The message is already typed for you.', 'err');
         send.disabled = false;
       });
     });
