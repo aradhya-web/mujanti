@@ -50,11 +50,14 @@
       form.addEventListener('submit', function (e) {
         e.preventDefault();
         if (!chosen) return;
+        var f = form.elements;
+        if (!f.state.value) { msg.textContent = 'Please choose your State or Union Territory.'; f.state.focus(); return; }
         var go = form.querySelector('button[type=submit]');
         go.disabled = true;
         msg.textContent = 'Opening the payment page…';
         post('/api/public/checkout', {
-          product: chosen.slug, name: form.name.value, email: form.email.value, phone: form.phone.value
+          product: chosen.slug, name: form.name.value, email: form.email.value, phone: form.phone.value,
+          state: f.state.value, organisation: f.organisation.value.trim(), gstin: f.gstin.value.replace(/\s+/g, '').toUpperCase()
         }).then(function (r) {
           if (r.ok && r.body.payment_url) { window.location.href = r.body.payment_url; return; }
           msg.textContent = (r.body && r.body.error) || 'Something went wrong. Please try again, or write to ashok@mujanti.com.';
