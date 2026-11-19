@@ -40,6 +40,11 @@
   td:last-child, th:last-child { text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; }
   td:last-child { font-weight:700; color:#1B5E20; }
   .legal-links { margin-top:10px; line-height:2; }
+  /* The last column here is words, not prices: let it wrap so the table fits a phone. */
+  td:last-child, th:last-child { text-align:left; white-space:normal; }
+  /* Rows under a rowspan start with the "when" cell: keep it plain like the others in its column. */
+  td:first-child:nth-last-child(2) { font-weight:400; color:#2F4A37; border-radius:0; }
+  @media (max-width:520px) { th, td { padding:10px 10px; font-size:0.88rem; } }
 </style>
 </head>
 <body>
@@ -51,7 +56,7 @@
   <h1>Cancellation &amp; Refund Policy</h1>
   <p class="meta">Last updated: November 2026</p>
   <div class="highlight">
-    This page says what you can get back, and when, for each thing you can buy from Mujanti Services Pvt. Ltd. Refunds go to the payment method you used. If something here is unclear, ask us before you pay: <a href="contact.html">Contact Us</a>.
+    This page says what you can get back, and when, for each thing you can buy from Mujanti Services Pvt. Ltd. Refunds go to the payment method you used. If something here is unclear, please <a href="contact.html">ask us</a> before you pay.
   </div>
 
   <h2>1. Refund rules by what you bought</h2>
@@ -78,12 +83,12 @@
   <h2>3. How long a refund takes</h2>
   <ul>
     <li>We approve or decline within 2 working days of your request and tell you why if we decline.</li>
-    <li>Approved refunds are started the same day and reach your original payment method (UPI, card or bank account) in 5 to 7 working days, depending on your bank.</li>
+    <li>We start an approved refund the same day. It reaches your original payment method (UPI, card or bank account) in 5 to 7 working days, depending on your bank.</li>
     <li>You are refunded the full amount you paid for the part being refunded. We do not deduct payment gateway charges.</li>
   </ul>
 
   <h2>4. Paid twice, or paid but did not receive it</h2>
-  <p>If a payment was taken twice, or you paid and did not receive your ticket, download link or confirmation within one hour, write to us with the payment ID. A duplicate payment is refunded in full; a missing delivery is fixed or refunded.</p>
+  <p>If a payment was taken twice, or you paid and did not receive your ticket, download link or confirmation within one hour, write to us with the payment ID. We refund a duplicate payment in full. If something did not arrive, we send it or refund you.</p>
 
   <h2>5. If you are not happy with our answer</h2>
   <p>Ask for our Grievance Officer, named on the <a href="contact.html">Contact Us</a> page. We acknowledge within 48 hours and resolve within 30 days.</p>

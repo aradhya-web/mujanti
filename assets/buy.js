@@ -60,7 +60,7 @@
           state: f.state.value, organisation: f.organisation.value.trim(), gstin: f.gstin.value.replace(/\s+/g, '').toUpperCase()
         }).then(function (r) {
           if (r.ok && r.body.payment_url) { window.location.href = r.body.payment_url; return; }
-          msg.textContent = (r.body && r.body.error) || 'Something went wrong. Please try again, or write to ashok@mujanti.com.';
+          msg.textContent = (r.body && r.body.error) || 'We could not open the payment page. Please try again, or write to ashok@mujanti.com.';
           go.disabled = false;
         }).catch(function () {
           msg.textContent = 'We could not reach the server. Please try again, or write to ashok@mujanti.com.';
@@ -88,7 +88,7 @@
       var left = el('div'), right = el('div');
       field(left, 'Receipt number', out.receipt_no);
       field(left, 'Paid on', out.paid_at ? new Date(out.paid_at).toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' }) : '');
-      field(left, 'Payment reference', out.reference);
+      field(left, 'Payment ID', out.reference);
       field(right, 'Sold by', 'Mujanti Services Pvt. Ltd.');
       field(right, 'Questions', 'ashok@mujanti.com');
       rc.appendChild(left); rc.appendChild(right);
@@ -103,15 +103,15 @@
     }
     box.appendChild(el('a', { 'class': 'shop-buy', href: API + out.download_path }, 'Download ' + out.title));
     var when = new Date(out.expires_at);
-    box.appendChild(el('p', { 'class': 'shop-small' }, 'This link works ' + out.downloads + ' times until ' + when.toLocaleString('en-IN') + '.'));
+    box.appendChild(el('p', { 'class': 'shop-small' }, 'You can use this link ' + out.downloads + ' times, until ' + when.toLocaleString('en-IN') + '.'));
     if (out.access_code) {
       var c = el('div', { 'class': 'shop-code' });
-      c.appendChild(el('div', {}, 'Your access code. Save it now; we show it only once.'));
+      c.appendChild(el('div', {}, 'Your access code. Save it now. We show it only once.'));
       c.appendChild(el('strong', { 'class': 'shop-code-value' }, out.access_code));
-      c.appendChild(el('div', { 'class': 'shop-small' }, 'With your email address it gets you a new download link any time, below.'));
+      c.appendChild(el('div', { 'class': 'shop-small' }, 'If your link stops working, enter this code and your email in the form below to get a new link.'));
       box.appendChild(c);
     }
-    box.appendChild(el('p', { 'class': 'shop-small' }, 'Razorpay emails you a receipt for this payment. If it does not arrive in a few minutes, check your spam folder. Quote the payment reference if you write to us.'));
+    box.appendChild(el('p', { 'class': 'shop-small' }, 'Razorpay emails you a receipt for this payment. If it has not arrived after a few minutes, check your spam folder. If you write to us, give the payment ID shown above.'));
     var next = el('p', { 'class': 'shop-next' });
     next.appendChild(el('a', { href: 'pricing.html' }, 'See other products'));
     next.appendChild(document.createTextNode('  ·  '));
@@ -135,7 +135,7 @@
         if (r.ok && b.status === 'pending' && tries++ < 8) { status.textContent = 'Confirming your payment with the bank…'; setTimeout(attempt, 5000); return; }
         if (r.ok && b.status === 'pending') { status.textContent = b.note || 'We are still confirming your payment. If you were charged, write to ashok@mujanti.com and we will send the file within 4 hours.'; return; }
         if (r.ok && b.status === 'not_paid') { status.textContent = 'The payment was not completed, so nothing was charged. You can try again from the Pricing page.'; return; }
-        status.textContent = b.error || 'Something went wrong. If you were charged, write to ashok@mujanti.com and we will send the file within 4 hours.';
+        status.textContent = b.error || 'We could not confirm your payment. If you were charged, write to ashok@mujanti.com and we will send the file within 4 hours.';
       }).catch(function () { status.textContent = 'We could not reach the server. Please refresh this page in a minute. Do not pay again.'; });
     }
     if (body.signature) attempt();
@@ -148,7 +148,7 @@
       msg.textContent = 'Checking…';
       post('/api/public/redownload', { email: form.email.value, code: form.code.value }).then(function (r) {
         if (r.ok && r.body.download_path) { msg.textContent = ''; showDownload(root, r.body); return; }
-        msg.textContent = (r.body && r.body.error) || 'Something went wrong. Please try again.';
+        msg.textContent = (r.body && r.body.error) || 'We could not get a new link. Please check your email and code, and try again.';
       }).catch(function () { msg.textContent = 'We could not reach the server. Please try again in a minute.'; });
     });
   }
