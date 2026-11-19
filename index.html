@@ -9,6 +9,7 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta name="description" content="Mujanti drives precise, mentorship-led transitions for lasting rural development success. FPO empowerment, carbon credits, capacity building and impact storytelling across India.">
 <link rel="canonical" href="https://mujanti.com/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Mujanti Services Pvt. Ltd.","url":"https://mujanti.com/","logo":"https://mujanti.com/assets/logo.png","email":"ashok@mujanti.com","telephone":"+91 94803 56357","areaServed":{"@type":"Country","name":"India"},"contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"ashok@mujanti.com","telephone":"+91 94803 56357","areaServed":"IN"}}</script>
 <meta property="og:title" content="Mujanti — Your Strategic Capacity Partner">
 <meta property="og:description" content="FPO empowerment, carbon credits, regenerative agriculture and farm visits across India — mentorship-led transitions for lasting rural development.">
 <meta property="og:type" content="website">
@@ -628,6 +629,16 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
   .testi-slide{grid-template-columns:1fr}
   .case-grid{grid-template-columns:1fr}
 }
+
+/* three ways to start */
+.start-section{padding:72px 0 8px;background:var(--bg,#F4FAF5)}
+.start-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:28px}
+.start-card{display:block;background:#fff;border:1px solid #DCE8DE;border-radius:16px;padding:24px;text-decoration:none;color:inherit;transition:.18s}
+.start-card:hover{border-color:var(--g3);box-shadow:0 8px 28px rgba(27,94,32,.12)}
+.start-card h3{font-size:1.12rem;color:var(--g1);margin:6px 0 8px;line-height:1.3}
+.start-card p{font-size:.95rem;color:#3A5A44}
+.start-card .for{font-size:.78rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--g3)}
+.start-card .go{display:inline-block;margin-top:12px;font-weight:700;color:var(--g1)}
 </style>
 </head>
 <body>
@@ -1037,6 +1048,22 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
 </section>
 
 <!-- ════ CONTACT ════ -->
+<!-- ════ THREE WAYS TO START ════ -->
+<section class="start-section" id="start">
+  <div class="container">
+    <div class="section-head">
+      <span>Where to begin</span>
+      <h2>Three ways to start with Mujanti</h2>
+      <p>If you know what you need, these pages say what you get and how it works. Each ends with a short form.</p>
+    </div>
+    <div class="start-grid">
+      <a class="start-card" href="fpo-business-plan.html"><span class="for">CBBOs, NGOs, FPO boards</span><h3>FPO business plan with Board and CEO training</h3><p>An 18-month plan and budget for each FPO, made with its own Board and CEO.</p><span class="go">Read more →</span></a>
+      <a class="start-card" href="coffee-eudr-readiness.html"><span class="for">Coffee exporters and programmes</span><h3>Coffee climate and EUDR readiness</h3><p>Plot locations and a greenhouse-gas baseline for each farm, collected in the field.</p><span class="go">Read more →</span></a>
+      <a class="start-card" href="field-evidence.html"><span class="for">CSR and impact consultancies, NGOs</span><h3>Field evidence and impact reports</h3><p>Farm surveys by trained field teams, with every figure traceable to its record.</p><span class="go">Read more →</span></a>
+    </div>
+  </div>
+</section>
+
 <section class="contact-section" id="contact">
   <div class="contact-glow"></div>
   <div class="container contact-grid">
@@ -1050,11 +1077,11 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
       <div class="contact-methods">
         <a href="https://wa.me/919480356357" class="cmethod" target="_blank">
           <div class="cmethod-icon">💬</div>
-          <div><h5>WhatsApp Us</h5><span>Quick questions answered within 2 hours</span></div>
+          <div><h5>WhatsApp Us</h5><span>Quick questions, any time you like</span></div>
         </a>
         <a href="mailto:ashok@mujanti.com" class="cmethod">
           <div class="cmethod-icon">📧</div>
-          <div><h5>Email Enquiry</h5><span>ashok@mujanti.com · Reply within 24 hours</span></div>
+          <div><h5>Email Enquiry</h5><span>ashok@mujanti.com</span></div>
         </a>
         <a href="tel:+919480356357" class="cmethod">
           <div class="cmethod-icon">📞</div>
@@ -1070,27 +1097,31 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
     <div class="appt-form fu d2">
       <h3>Send an Enquiry</h3>
       <div class="form-row">
-        <div class="form-group"><label>Your Name</label><input type="text" placeholder="Ramesh Patil"></div>
-        <div class="form-group"><label>Mobile Number</label><input type="tel" placeholder="+91 98765 43210"></div>
+        <div class="form-group"><label for="hfName">Your Name</label><input id="hfName" type="text" placeholder="Ramesh Patil" autocomplete="name" maxlength="80"></div>
+        <div class="form-group"><label for="hfMobile">Mobile Number</label><input id="hfMobile" type="tel" placeholder="98765 43210" autocomplete="tel" inputmode="tel" maxlength="16"></div>
       </div>
-      <div class="form-group"><label>Email Address</label><input type="email" placeholder="ramesh@example.com"></div>
-      <div class="form-group"><label>State / District</label><input type="text" placeholder="e.g. Wardha, Maharashtra"></div>
+      <div class="form-group"><label for="hfOrg">Organisation (FPO, company, NGO)</label><input id="hfOrg" type="text" placeholder="e.g. Wardha Farmers Producer Company" autocomplete="organization" maxlength="120"></div>
+      <div class="form-row">
+        <div class="form-group"><label for="hfPlace">State / District</label><input id="hfPlace" type="text" placeholder="e.g. Wardha, Maharashtra" maxlength="80"></div>
+        <div class="form-group"><label for="hfEmail">Email (optional)</label><input id="hfEmail" type="email" placeholder="ramesh@example.com" autocomplete="email"></div>
+      </div>
       <div class="form-group">
-        <label>Service You Are Interested In</label>
-        <select>
-          <option value="">Select a service...</option>
-          <option>FPO Formation & Registration</option>
-          <option>Carbon Credit Consulting</option>
-          <option>FPO Compliance & Governance</option>
-          <option>Impact Storytelling / Documentary</option>
-          <option>Website or Software Development</option>
-          <option>SEO & Digital Visibility</option>
-          <option>Drone & Visual Documentation</option>
-          <option>Multiple Services / Not Sure Yet</option>
+        <label for="hfService">What would you like help with?</label>
+        <select id="hfService">
+          <option value="" data-interest="OTHER">Select...</option>
+          <option value="fpo-plan" data-interest="TRAINING">FPO business plan with Board and CEO training</option>
+          <option value="coffee-eudr" data-interest="OTHER">Coffee climate and EUDR readiness</option>
+          <option value="field-evidence" data-interest="SURVEY">Field evidence and impact reports</option>
+          <option value="other" data-interest="OTHER">FPO formation and registration</option>
+          <option value="other" data-interest="OTHER">Carbon credit consulting</option>
+          <option value="other" data-interest="OTHER">Something else, or not sure yet</option>
         </select>
       </div>
-      <div class="form-group"><label>Tell Us About Your Situation</label><textarea placeholder="e.g. We have 200 farmers and want to form an FPO. We also have 400 acres and want to explore carbon credits..."></textarea></div>
+      <div class="form-group"><label for="hfNote">Tell us about your situation (optional)</label><textarea id="hfNote" maxlength="400" placeholder="e.g. We are a CBBO with 10 FPOs and need business plans for the equity grant."></textarea></div>
+      <div aria-hidden="true" style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden"><label>Leave this empty</label><input id="hfCompany" type="text" tabindex="-1" autocomplete="off"></div>
       <button class="btn-submit" id="submitBtn" onclick="handleSubmit(this)">Send Enquiry →</button>
+      <p id="hfMsg" role="status" aria-live="polite" style="margin-top:12px;font-weight:600"></p>
+      <p style="margin-top:6px;font-size:.85rem;opacity:.8">We call you within 2 working days. We use these details only to reply. See our <a href="privacy.html" style="text-decoration:underline">Privacy Policy</a>.</p>
     </div>
 
   </div>
@@ -1198,7 +1229,18 @@ document.addEventListener("DOMContentLoaded", () => {
   const navLinks = document.querySelectorAll('.nav-links a');
 
   /* ── 2. Nav Scroll State & Highlighting (Optimized) ── */
-  window.addEventListener('scroll', () => {
+  // Section tops are measured once (and on resize/load), not on every scroll event.
+  let sectionTops = [];
+  const measureSections = () => {
+    sectionTops = Array.from(sections, s => [s.id, s.offsetTop]);
+  };
+  measureSections();
+  window.addEventListener('load', measureSections);
+  window.addEventListener('resize', measureSections, { passive: true });
+
+  let ticking = false;
+  const updateOnScroll = () => {
+    ticking = false;
     const scrollY = window.scrollY;
 
     // Toggle Nav & Scroll Button
@@ -1214,14 +1256,22 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // Active Link Highlighting
     let currentId = '';
-    sections.forEach(s => {
-      if (scrollY >= s.offsetTop - 90) currentId = s.id;
-    });
-
+    for (const [id, top] of sectionTops) {
+      if (scrollY >= top - 90) currentId = id;
+    }
     navLinks.forEach(a => {
       a.classList.toggle('active', a.getAttribute('href') === '#' + currentId);
     });
-  });
+  };
+
+  // At most one update per frame; passive so it never blocks scrolling.
+  window.addEventListener('scroll', () => {
+    if (!ticking) {
+      ticking = true;
+      requestAnimationFrame(updateOnScroll);
+    }
+  }, { passive: true });
+  updateOnScroll();
 
   /* ── 3. Intersection Observers (Fade-ups) ── */
   const fuObs = new IntersectionObserver((entries) => {
@@ -1435,55 +1485,54 @@ window.toggleFaq = function(el) {
 
 window.handleSubmit = async function(btn) {
   const form = btn.closest('.appt-form');
+  const v = id => (form.querySelector('#' + id)?.value || '').trim();
+  const msg = form.querySelector('#hfMsg');
+  const say = (text, bad) => { msg.textContent = text; msg.style.color = bad ? '#FF8A80' : 'inherit'; };
 
-  const name      = form.querySelector('input[type="text"]')?.value?.trim();
-  const mobile    = form.querySelector('input[type="tel"]')?.value?.trim();
-  const email     = form.querySelector('input[type="email"]')?.value?.trim();
-  const state     = form.querySelectorAll('input[type="text"]')[1]?.value?.trim();
-  const service   = form.querySelector('select')?.value;
-  const situation = form.querySelector('textarea')?.value?.trim();
+  if (v('hfCompany')) { say('Thank you. We will call you within 2 working days.'); return; } // bots fill the hidden field
+  let phone = v('hfMobile').replace(/\D/g, '');
+  if (phone.length === 12 && phone.startsWith('91')) phone = phone.slice(2);
+  if (phone.length === 11 && phone[0] === '0') phone = phone.slice(1);
+  if (!v('hfName'))                { say('Please give your name.', true); return; }
+  if (!v('hfOrg'))                 { say("Please give your organisation's name.", true); return; }
+  if (!/^[6-9]\d{9}$/.test(phone)) { say('Please give a 10-digit mobile number.', true); return; }
 
-  if (!name || !email) {
-    alert('Please enter your name and email before submitting.');
-    return;
-  }
+  const sel = form.querySelector('#hfService');
+  const label = sel.value ? sel.options[sel.selectedIndex].text : 'not chosen';
+  const interest = sel.options[sel.selectedIndex].dataset.interest || 'OTHER';
+  const email = v('hfEmail');
+  let note = 'Service: ' + label + '. From mujanti.com (home).' + (email ? ' Email: ' + email + '.' : '');
+  if (v('hfNote')) note += ' ' + v('hfNote');
 
   btn.innerHTML = 'Sending...';
   btn.disabled  = true;
+  say('');
 
-  try {
-    const res = await fetch('https://formspree.io/f/xkolbzlv', {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        'Accept': 'application/json'
-      },
-      body: JSON.stringify({
-        name, mobile, email, state, service, situation,
-        _subject: `New Mujanti Enquiry — ${name}${state ? ' (' + state + ')' : ''}`
-      })
-    });
+  // 1. The enquiry goes to our own Leads inbox (api.mujanti.com), which is the record.
+  const saved = fetch('https://api.mujanti.com/api/enquiries', {
+    method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ source: 'WEBSITE', interest, name: v('hfName'), organisation: v('hfOrg'), phone, place: v('hfPlace'), note: note.slice(0, 500) })
+  }).then(r => r.json().catch(() => ({})).then(j => r.ok && j.received === true)).catch(() => false);
 
-    if (res.ok) {
-      btn.innerHTML        = '✓ Sent! Ashok will reply within 24 hours.';
-      btn.style.background = 'var(--g3)';
-      form.querySelectorAll('input, select, textarea').forEach(el => el.value = '');
-      setTimeout(() => {
-        btn.innerHTML        = 'Send Enquiry →';
-        btn.style.background = '';
-        btn.disabled         = false;
-      }, 6000);
-    } else {
-      throw new Error('failed');
-    }
-  } catch(e) {
-    btn.innerHTML        = '✗ Failed — please WhatsApp us instead';
-    btn.style.background = '#C0392B';
-    btn.disabled         = false;
-    setTimeout(() => {
-      btn.innerHTML        = 'Send Enquiry →';
-      btn.style.background = '';
-    }, 5000);
+  // 2. Until the Leads inbox alerts Ashok by itself, this email copy is how he hears. Delete this block
+  //    (and the Promise.all below) once the alert exists.
+  const mailed = fetch('https://formspree.io/f/xkolbzlv', {
+    method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+    body: JSON.stringify({ name: v('hfName'), organisation: v('hfOrg'), mobile: phone, email, state: v('hfPlace'), service: label, situation: v('hfNote'),
+      _subject: 'New Mujanti Enquiry: ' + v('hfName') + (v('hfPlace') ? ' (' + v('hfPlace') + ')' : '') })
+  }).then(r => r.ok).catch(() => false);
+
+  const [inbox, mail] = await Promise.all([saved, mailed]);
+  if (inbox || mail) {
+    try { window.MujantiTrack && window.MujantiTrack('enquiry-home'); } catch (e) {}
+    btn.innerHTML = '✓ Received';
+    say('Thank you, ' + v('hfName').split(' ')[0] + '. We will call you within 2 working days.');
+    form.querySelectorAll('input, select, textarea').forEach(el => { el.value = ''; });
+    setTimeout(() => { btn.innerHTML = 'Send Enquiry →'; btn.disabled = false; }, 6000);
+  } else {
+    btn.innerHTML = 'Send Enquiry →';
+    btn.disabled = false;
+    say('Your enquiry was not sent. Please try again, or message us on WhatsApp.', true);
   }
 }
 
@@ -1500,5 +1549,6 @@ window.handleNewsletter = function(btn) {
   }, 3000);
 }
 </script>
+<script src="assets/analytics.js" defer></script>
 </body>
 </html>

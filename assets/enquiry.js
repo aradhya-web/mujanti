@@ -115,6 +115,7 @@
         return res.json().catch(function () { return {}; }).then(function (j) { return { ok: res.ok, body: j }; });
       }).then(function (r) {
         if (r.ok && r.body.received) {
+          try { window.MujantiTrack && window.MujantiTrack('enquiry-' + offerKey()); } catch (e) {}
           form.textContent = '';
           form.appendChild(el('p', { 'class': 'eq-msg eq-ok' }, 'Thank you, ' + name.value.trim().split(' ')[0] + '. We have your enquiry about "' + offer.name + '" and will call you within 2 working days.'));
           return;

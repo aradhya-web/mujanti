@@ -127,7 +127,22 @@ Edit `content/site.json` — change the `contact` section:
 - No build tools, no npm, no dependencies
 - Google Fonts loaded via CDN
 - Background images via Unsplash CDN (replace with your own in `assets/`)
-- Form submission via Formspree (configure endpoint in `index.html` contact section)
+- Enquiries: the home form and the offer pages (`assets/enquiry.js`) post to `api.mujanti.com/api/enquiries` (Admin > More > Leads). The home form also sends an email copy through Formspree until Leads can alert Ashok by itself; delete that block in `handleSubmit` when it can.
+- `python3 scripts/check_site.py` also checks the sitemap, robots.txt, canonical URLs, social tags and the analytics tag. Add a new page to `sitemap.xml` (or re-run the generator) when you add it.
+
+---
+
+## 📈 Visit counts
+
+`assets/analytics.js` is loaded on every page and does nothing until `ENDPOINT` is set. The plan is GoatCounter on our own server: one small program, its own database file, no cookies, no personal data.
+
+To turn it on:
+1. Run GoatCounter on the server behind Caddy at `stats.mujanti.com` and create a site there.
+2. Set `ENDPOINT = 'https://stats.mujanti.com'` in `assets/analytics.js`.
+3. Add to the Privacy Policy: "We count visits to this website without cookies and without identifying you. The counts stay on our own server."
+4. Open the site once and check that a visit appears.
+
+Events (`enquiry-home`, `enquiry-fpo-plan`, `enquiry-coffee-eudr`, `enquiry-field-evidence`) show how many enquiries each page produces.
 
 ---
 
