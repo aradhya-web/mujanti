@@ -628,6 +628,30 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
   .testi-slide{grid-template-columns:1fr}
   .case-grid{grid-template-columns:1fr}
 }
+/* ══════ SANCHAY PRODUCT BAND ══════ */
+.sanchay-band{padding:40px 0 96px}
+.sanchay-inner{background:linear-gradient(150deg,#0D2B17 0%,#14532D 55%,#1F7A45 100%);border-radius:var(--r);padding:56px;color:#fff;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;overflow:hidden}
+.sanchay-inner .sb-brand{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.sanchay-inner .sb-mark{width:48px;height:48px;border-radius:14px;background:#23864A;display:grid;place-items:center;font-size:1.6rem;font-weight:700;color:#fff;position:relative}
+.sanchay-inner .sb-mark::after{content:"";position:absolute;right:8px;top:8px;width:10px;height:7px;background:#A6D65A;border-radius:10px 0 10px 0}
+.sanchay-inner .sb-tag{font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#A6D65A}
+.sanchay-inner h2{font-family:'Playfair Display',serif;font-size:clamp(1.9rem,3.6vw,2.7rem);line-height:1.12;margin-bottom:14px;color:#fff}
+.sanchay-inner p{color:rgba(255,255,255,.82);font-size:1.02rem;margin-bottom:22px;max-width:520px}
+.sanchay-inner .sb-btns{display:flex;flex-wrap:wrap;gap:12px}
+.sanchay-inner .sb-btn{display:inline-block;padding:13px 22px;border-radius:99px;font-weight:700;font-size:.95rem}
+.sanchay-inner .sb-btn.main{background:#A6D65A;color:#123D20}
+.sanchay-inner .sb-btn.alt{border:1.5px solid rgba(255,255,255,.5);color:#fff}
+.sanchay-inner .sb-note{margin-top:16px;font-size:.82rem;color:rgba(255,255,255,.6)}
+.sb-flows{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.sb-flow{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:18px;padding:16px;display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center;color:#fff;transition:background .2s}
+.sb-flow:hover{background:rgba(255,255,255,.13)}
+.sb-flow img{width:44px;height:44px}
+.sb-flow b{display:block;font-size:.95rem;line-height:1.3}
+.sb-flow small{font-size:.78rem;color:rgba(255,255,255,.7)}
+.sb-flow small.soon{color:#F5C04A}
+@media(max-width:900px){.sanchay-inner{grid-template-columns:1fr;padding:36px 24px}}
+@media(max-width:480px){.sb-flows{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
@@ -640,6 +664,7 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
   </a>
   <div class="nav-links">
     <a href="#services">Services</a>
+    <a href="sanchay.html">Sanchay</a>
     <a href="#carbon">Carbon Credits</a>
     <a href="#team">Our Team</a>
     <a href="#projects">Projects</a>
@@ -658,6 +683,7 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
 </nav>
 <div class="mobile-menu" id="mobileMenu">
   <a href="#services" onclick="closeMenu()">Services</a>
+  <a href="sanchay.html" onclick="closeMenu()">Sanchay app</a>
   <a href="#carbon" onclick="closeMenu()">Carbon Credits</a>
   <a href="#projects" onclick="closeMenu()">Projects</a>
   <a href="#media" onclick="closeMenu()">Media</a>
@@ -778,6 +804,32 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
     
   </div>
 </div>
+</section>
+
+<!-- ════ SANCHAY ════ -->
+<section class="sanchay-band" id="sanchay">
+  <div class="container">
+    <div class="sanchay-inner">
+      <div>
+        <div class="sb-brand"><div class="sb-mark" aria-hidden="true">ಸ</div><span class="sb-tag">Our product · Sanchay</span></div>
+        <h2>The coffee season, rupee by rupee</h2>
+        <p>Sanchay is a farm money diary for coffee growers and an office for their FPO. Farmers speak or type in Kannada or English. The FPO runs orders, slips, payments and meetings on the same records.</p>
+        <div class="sb-btns">
+          <a href="sanchay.html#workflows" class="sb-btn main">See the workflows →</a>
+          <a href="sanchay.html#ask" class="sb-btn alt">Join the FPO pilot</a>
+        </div>
+        <p class="sb-note">Free for farmers. Pilot with one coffee FPO planned for January 2027.</p>
+      </div>
+      <div class="sb-flows">
+        <a class="sb-flow" href="sanchay.html#workflows"><img src="assets/sanchay/diary.svg" alt=""><span><b>Money diary and udari</b><small>Coffee growers · in the app</small></span></a>
+        <a class="sb-flow" href="sanchay.html#workflows"><img src="assets/sanchay/inputs_bag.svg" alt=""><span><b>Input orders through the FPO</b><small>FPOs, input companies · in the app</small></span></a>
+        <a class="sb-flow" href="sanchay.html#workflows"><img src="assets/sanchay/receipt.svg" alt=""><span><b>Slips, sales and daily prices</b><small>FPO offices · in the app</small></span></a>
+        <a class="sb-flow" href="sanchay.html#workflows"><img src="assets/sanchay/loan_card.svg" alt=""><span><b>Season report and KCC file</b><small>Coffee growers · in the app</small></span></a>
+        <a class="sb-flow" href="sanchay.html#workflows"><img src="assets/sanchay/picker.svg" alt=""><span><b>Picker and labour book</b><small class="soon">Coming for the pilot</small></span></a>
+        <a class="sb-flow" href="sanchay.html#workflows"><img src="assets/sanchay/plot_map.svg" alt=""><span><b>EUDR plot record</b><small class="soon">Coming · for exporters</small></span></a>
+      </div>
+    </div>
+  </div>
 </section>
 
 <!-- ════ CARBON ════ -->
@@ -1086,6 +1138,7 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
           <option>Website or Software Development</option>
           <option>SEO & Digital Visibility</option>
           <option>Drone & Visual Documentation</option>
+          <option>Sanchay App for our FPO</option>
           <option>Multiple Services / Not Sure Yet</option>
         </select>
       </div>
@@ -1141,6 +1194,7 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
         <li><a href="#carbon">Carbon Credits</a></li>
         <li><a href="#services">Regenerative Agriculture</a></li>
         <li><a href="#services">Digital Transformation</a></li>
+        <li><a href="sanchay.html">Sanchay app</a></li>
         <li><a href="#media">Impact Storytelling</a></li>
         <li><a href="knowledge/index.html">Knowledge Hub</a></li>
         <li><a href="tools/index.html">Free Tools</a></li>
