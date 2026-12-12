@@ -1,109 +1,101 @@
 [
   {
-    "icon": "📋",
     "delay": "d1",
-    "title": "Strategic Program Design & Proposal Development",
-    "description": "For NGOs, CSR initiatives and Startups — robust, evidence-based project proposals that secure funding and ensure measurable ground-level impact.",
+    "title": "Programme design and proposals",
+    "description": "For NGOs, CSR teams and startups. We start with a ground survey, then write a proposal whose activities, budget and indicators match what the survey found.",
     "bullets": [
-      "Ground surveys & comprehensive baseline analyses",
-      "Strategic activity mapping to project deliverables",
-      "Natural resource management & climate-resilient frameworks",
-      "Proposal blueprinting aligned to donor funding objectives",
-      "Evidence-based narrative development for grant applications"
+      "Ground surveys and baselines",
+      "Activities mapped to deliverables and indicators",
+      "Natural resource and climate-resilience plans",
+      "Proposals written to the funder's format",
+      "Indicators the field team can actually collect"
     ]
   },
   {
-    "icon": "🎯",
     "delay": "d1",
-    "title": "High-Velocity Capacity Building",
-    "description": "For NGOs & Startups — we transform executive and field teams into high-performing units by building the muscle organisations need to sustain outcomes.",
+    "title": "Team training and field systems",
+    "description": "For NGOs and startups. We train managers and field staff to run a programme against a few clear indicators, with routines they keep after we leave.",
     "bullets": [
-      "\"Vital Few\" performance dashboarding & outcome-based KPIs",
-      "Leadership bootcamps — from task managers to program owners",
-      "SOP digitalization & mobile-first field workflows",
-      "Donor-ready impact reporting systems",
-      "Precise problem-statement & strategy diagnostics"
+      "A short list of indicators per programme, with a dashboard",
+      "Training for programme leads",
+      "Standard procedures moved onto phones",
+      "Reporting formats that donors ask for",
+      "Problem statements and strategy reviews"
     ]
   },
   {
-    "icon": "🌱",
     "delay": "d2",
-    "title": "FPO & Farmer Empowerment",
-    "description": "The Agripreneur Shift — moving farmers and collectives from \"Price-Takers\" to \"Value-Makers\" through governance, business skills and negotiation strength.",
+    "title": "FPO formation and business plans",
+    "description": "For farmer producer organisations and the agencies that support them: registration, board and bylaws, scheme applications, and a business plan the board understands.",
     "bullets": [
-      "FPO formation: MCA/ROC registration, board & bylaws",
-      "NABARD, SFAC & government scheme onboarding",
-      "Value-addition scouting for highest-ROI opportunities",
-      "Business mindset coaching — P&L, depreciation, working capital",
-      "Collective negotiation & risk management training"
+      "Registration with MCA/ROC, board and bylaws",
+      "NABARD, SFAC and government scheme applications",
+      "Choosing a value-addition activity with numbers behind it",
+      "Board and CEO training on accounts: profit and loss, depreciation, working capital",
+      "Collective buying, selling and risk planning"
     ]
   },
   {
-    "icon": "🚜",
     "delay": "d2",
     "badge": "New",
-    "title": "Farm Visits & Peer Learning Days",
-    "description": "The Master Farmer Network — curated, paid visits to farms with a proven track record, turning a farmer's own field into a second income and a classroom for their peers.",
+    "title": "Farm visits and peer learning days",
+    "description": "Paid visits to working Karnataka farms. The host farmer teaches from their own field and earns from every booking.",
     "bullets": [
-      "Verified Master Farmer hosts — 50-point check, mystery visit, annual re-certification",
+      "Host farms checked against a 50-point list, with a mystery visit and a yearly re-check",
       "Peer learning days: crop calendar, technology demos, real cost sheets",
-      "Family farm days and curriculum-linked school & CSR programmes",
+      "Family farm days, and school and CSR programmes",
       "Host farmers keep 70% of every booking, paid within 72 hours",
-      "Post-visit advisory that adapts what you saw to your own land and capital"
+      "Advice after the visit on how to apply it to your own land"
     ],
     "link": "farm-visits/index.html",
     "link_text": "Browse farm visits"
   },
   {
-    "icon": "💻",
     "delay": "d3",
-    "title": "Digital Agriculture & Transformation",
-    "description": "Purpose-built digital suites for FPOs, paired with high-leverage knowledge transfer through peer-to-peer video and local champions.",
+    "title": "Digital tools for FPOs",
+    "description": "Websites, member and crop records and dashboards for FPOs, plus short videos made with local farmers who teach their peers.",
     "bullets": [
-      "FPO website design & hosting",
-      "Member & crop tracking software",
-      "Impact reporting dashboards & MIS/analytics",
-      "WhatsApp-based farmer bots",
-      "Peer-to-peer video production & local champion training"
-    ]
+      "FPO websites and hosting",
+      "Member and crop records in the Sanchay app",
+      "Reporting dashboards",
+      "WhatsApp messages and bots for farmers",
+      "Peer-to-peer videos and training for local champions"
+    ],
+    "link": "sanchay.html",
+    "link_text": "See Sanchay"
   },
   {
-    "icon": "🎥",
     "delay": "d1",
-    "title": "Impact Assessment & Visual Storytelling",
-    "description": "Contextual M&E tools, visual evidence and actionable reporting that bring impact to life for donors, partners and communities.",
+    "title": "Monitoring, evaluation and films",
+    "description": "Survey tools, photo and GPS evidence, and reports that show what changed on the ground and how it was measured.",
     "bullets": [
-      "Contextual M&E tool design & deployment",
-      "Drone visuals & aerial impact documentation",
-      "Farmer transformation documentaries & testimonials",
-      "Donor-ready actionable reporting & learning summaries",
-      "Regional SEO & multilingual digital visibility"
+      "Monitoring and evaluation tools designed for the setting",
+      "Drone and aerial photographs",
+      "Documentary films with farmers",
+      "Reports and learning summaries for donors and partners"
     ]
   },
   {
-    "icon": "🌍",
     "delay": "d2",
-    "title": "Carbon Credit Ecosystems",
-    "description": "MRV-ready carbon strategy, regenerative agriculture documentation, and monetisation support.",
+    "title": "Carbon programme readiness",
+    "description": "We check whether a carbon programme fits your farms and keep the records a standard asks for. We give no income figure before a baseline exists.",
     "bullets": [
-      "Farm carbon baseline assessment",
-      "Verra VCS & Gold Standard enrollment",
-      "Soil carbon & agroforestry projects",
-      "Annual verification & buyer linkage",
-      "Success-fee — zero upfront cost"
+      "Farm and soil baseline surveys",
+      "Comparing standards such as Verra and Gold Standard",
+      "Records for soil carbon and agroforestry projects",
+      "Yearly monitoring data for verification"
     ]
   },
   {
-    "icon": "🌿",
     "delay": "d3",
-    "title": "Regenerative Agriculture",
-    "description": "Increasing Soil Organic Carbon to build climate resilience and improve yields — end-to-end consultancy and execution for sustainable farming.",
+    "title": "Regenerative agriculture plans",
+    "description": "Farm plans that build soil organic carbon and lower risk, with support on site to carry them out.",
     "bullets": [
-      "Diversified cropping for biodiversity & risk mitigation",
-      "Soil health management & microbiome rebuilding",
-      "Water conservation & efficient usage planning",
-      "Farm blueprinting & development planning",
-      "On-site support & turnkey contract execution"
+      "Crop diversification",
+      "Soil health management",
+      "Water conservation planning",
+      "Farm layout and development plans",
+      "On-site support and contract work"
     ]
   }
 ]

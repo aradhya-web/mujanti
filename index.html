@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -134,7 +134,7 @@ nav.scrolled .hamburger span{background:var(--g1)}
   padding:56px 0;
   background:
     linear-gradient(160deg,rgba(5,20,8,.68) 0%,rgba(5,18,8,.78) 100%),
-    url('assets/farm-visits/sarvaani-apiculture-03.jpg') center/cover;
+    url('assets/photos/hero.webp') center/cover;
   background-size:cover;background-position:center;
   background-attachment:fixed;
 }
@@ -217,7 +217,7 @@ nav.scrolled .hamburger span{background:var(--g1)}
   height:640px;border-radius:var(--r);position:relative;overflow:hidden;
   background:
     linear-gradient(180deg,rgba(0,0,0,.1),rgba(0,0,0,.35)),
-    url('https://images.unsplash.com/photo-1464226184884-fa280b87c399?q=80&w=1400&auto=format&fit=crop');
+    url('assets/photos/field-session.webp');
   background-size:cover;background-position:center;
 }
 .story-badge-overlay{
@@ -269,6 +269,7 @@ nav.scrolled .hamburger span{background:var(--g1)}
   font-size:1.8rem;margin-bottom:20px;transition:.3s;
 }
 .service-card:hover .svc-icon{background:var(--g1);transform:scale(1.08)}
+.svc-num{font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:1.6rem;color:#7A5C24;margin-bottom:14px;line-height:1}
 .service-card h3{font-size:1.12rem;margin-bottom:12px;color:var(--text)}
 .service-card>p{font-size:0.88rem;margin-bottom:16px;line-height:1.7}
 .service-card ul{list-style:none;display:grid;gap:6px}
@@ -317,6 +318,7 @@ nav.scrolled .hamburger span{background:var(--g1)}
 .c-mini .cl{font-size:0.76rem;color:rgba(255,255,255,.45);line-height:1.4}
 
 /* ══════ PROCESS ══════ */
+.p-circle{font-family:"Playfair Display",Georgia,serif;font-weight:700}
 .process-section{background:white}
 .process-track{
   display:grid;grid-template-columns:repeat(4,1fr);
@@ -389,12 +391,20 @@ nav.scrolled .hamburger span{background:var(--g1)}
 @media(max-width:600px){.team-grid{grid-template-columns:1fr}}
 
    
-/* ══════ MEDIA ENGINE ══════ */
+.carbon-note{border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:28px;color:rgba(255,255,255,.85);margin-top:8px}
+.carbon-note h4{color:#fff;font-size:1.15rem;margin-bottom:10px}
+/* ══════ FILMS ══════ */
+.film-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:14px}
+.film-link{display:block;padding:18px;border:1px solid rgba(255,255,255,.2);border-radius:12px;color:#fff;background:rgba(255,255,255,.06)}
+.film-link:hover{background:rgba(255,255,255,.14)}
+.film-link b{display:block;font-size:1rem;margin-bottom:4px}
+.film-link small{color:rgba(255,255,255,.7)}
+@media(max-width:640px){.film-grid{grid-template-columns:1fr}}
 .media-section{
   background:
     linear-gradient(rgba(12,22,14,.8),rgba(12,22,14,.88)),
-    url('https://images.unsplash.com/photo-1492496913980-501348b61469?q=80&w=1920&auto=format&fit=crop');
-  background-size:cover;background-position:center;background-attachment:fixed;
+    url('assets/photos/media.webp');
+  background-size:cover;background-position:center;
   color:white;
 }
 .media-section .section-head h2{color:white}
@@ -506,6 +516,19 @@ nav.scrolled .hamburger span{background:var(--g1)}
 .cta-band h2{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,4vw,3.8rem);letter-spacing:-1.5px;margin-bottom:18px}
 .cta-band p{color:rgba(255,255,255,.8);font-size:1.08rem;max-width:740px;margin:0 auto 34px}
 
+/* ══════ ENQUIRY FORM (assets/enquiry.js) ══════ */
+.appt-form .eq-field{margin-bottom:14px}
+.appt-form .eq-field label{display:block;font-size:.88rem;font-weight:600;color:#1B5E20;margin-bottom:4px}
+.appt-form .eq-field input,.appt-form .eq-field select,.appt-form .eq-field textarea{width:100%;padding:11px 12px;border:1px solid #BFD3C3;border-radius:8px;font:inherit;background:#fff;color:#1A2B1E}
+.appt-form .eq-field input:focus,.appt-form .eq-field select:focus,.appt-form .eq-field textarea:focus{outline:2px solid #2E7D32;outline-offset:1px}
+.appt-form .eq-hint,.appt-form .eq-small{font-size:.8rem;color:#4E6B57;margin-top:4px}
+.appt-form .eq-trap{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.appt-form .eq-actions{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:6px}
+.appt-form .eq-send{background:#1B5E20;color:#fff;border:0;border-radius:999px;padding:12px 24px;font-weight:600;cursor:pointer}
+.appt-form .eq-send:disabled{opacity:.6}
+.appt-form .eq-wa{color:#1B5E20;font-weight:600;text-decoration:underline}
+.appt-form .eq-msg{margin-top:10px;font-weight:600}
+.appt-form .eq-ok{color:#1B5E20}.appt-form .eq-err{color:#A12A24}
 /* ══════ NEWSLETTER ══════ */
 .newsletter-row{
   background:var(--g1);padding:60px 0;
@@ -655,6 +678,7 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
 </style>
 <link rel="stylesheet" href="assets/site.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Mujanti Services Pvt. Ltd.","url":"https://mujanti.com/","logo":"https://mujanti.com/assets/logo.png","email":"ashok@mujanti.com","telephone":"+91 94803 56357","description":"Rural-development consultancy in Karnataka: farm surveys and impact evidence, coffee climate and EUDR readiness, FPO business plans, and the Sanchay farm money app.","areaServed":[{"@type":"State","name":"Karnataka"},{"@type":"Country","name":"India"}],"knowsAbout":["Farmer producer organisations","EUDR","Coffee","Impact assessment","Field surveys"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long does FPO registration take?", "acceptedAnswer": {"@type": "Answer", "text": "With documents in order, registering a Farmer Producer Company with the MCA usually takes 4 to 8 weeks. We handle the DIN, name approval and ROC filing with you."}}, {"@type": "Question", "name": "How many farmers do we need to form an FPO?", "acceptedAnswer": {"@type": "Answer", "text": "A producer company needs at least 10 farmer members (or 2 producer institutions) and 5 directors. Support under the central 10,000 FPO scheme usually expects around 300 members in the plains and 100 in hill and north-eastern areas, but you can register with fewer and grow."}}, {"@type": "Question", "name": "Does our land qualify for carbon credits?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the carbon standard, what changes on the farm and how much land is pooled. Standards usually need a large area, so FPOs pool their members' land. We check your case against the standard's own rules before you commit to anything."}}, {"@type": "Question", "name": "How long before carbon credits are issued?", "acceptedAnswer": {"@type": "Answer", "text": "Usually more than a year from the baseline, because a standard needs recorded practice change and a check by an independent verifier. Credits, and any income from them, come only after verification. We do not quote income per acre before a baseline exists."}}, {"@type": "Question", "name": "What do your services cost?", "acceptedAnswer": {"@type": "Answer", "text": "We quote each piece of work after a first call, once we know its scope. The first call is free."}}, {"@type": "Question", "name": "Which government schemes can an FPO apply for?", "acceptedAnswer": {"@type": "Answer", "text": "Registered FPOs can apply for the SFAC equity grant (up to ₹15 lakh) and credit guarantee, NABARD support, PM-FME processing subsidies, state FPO schemes and APEDA export support. We help you find the schemes that fit and prepare the applications."}}, {"@type": "Question", "name": "Do you work in Kannada?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Our field work and the Sanchay app are in Kannada and English. Ask us about other languages for a specific project."}}, {"@type": "Question", "name": "Can you help an FPO that already exists?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Much of our work is with existing FPOs: fixing compliance gaps, building their farm and member records, and preparing material for grants and CSR funding. We look at where you stand in the first call."}}]}</script>
 </head>
 <body>
 
@@ -676,7 +700,7 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
       <p class="hero-sub">We survey farms, keep farm records and help farmer producer organisations plan their business. Every figure we report traces back to a farm visit, a photo or a GPS point.</p>
       <div class="hero-btns">
         <a href="enquire.html" class="btn btn-white">Talk to us</a>
-        <a href="#services" class="btn btn-ghost">See Our Services</a>
+        <a href="#services" class="btn btn-ghost">See what we do</a>
       </div>
       <div class="hero-stats-row" style="display:none" data-hidden="unverified, owner 12 Dec 2026">
         <div class="hstat"><div class="num" data-target="25" data-suffix="K+">0</div><div class="lbl">Farmers Connect</div></div>
@@ -705,31 +729,30 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
 <section class="story-section" id="story">
 <div class="container">
   <div class="section-head fu">
-    <span>The Challenge</span>
-    <h2>Thousands of Rural Organisations Exist.<br>Very Few Build Long-Term Sustainability.</h2>
-    <p>FPOs, NGOs and grassroots startups all struggle with the same gap — translating strategic goals into ground-level execution, while missing digital visibility, donor storytelling, governance compliance and carbon revenue along the way. We bridge consulting, media, research and technology into one integrated transformation platform.</p>
+    <span>The problem</span>
+    <h2>Good farm work is hard to prove</h2>
+    <p>FPOs, NGOs and CSR teams do real work in villages, but the records behind it are often thin. Funders ask for evidence, boards ask for numbers, and coffee buyers now ask where each lot was grown. We collect that evidence on the farm and turn it into plans and reports that people can check.</p>
   </div>
   <div class="story-grid">
-    <div class="story-image fu">
-      <div class="story-badge-overlay">🌾 Field-First Approach</div>
-      <div class="overlay-quote">"Impact is not only about numbers. It is about showing transformation stories that donors, farmers and communities emotionally connect with."</div>
+    <div class="story-image fu" role="img" aria-label="A learning session on a Karnataka farm">
+      <div class="story-badge-overlay">On a farm visit, Karnataka</div>
     </div>
     <div class="story-cards fu d2">
       <div class="story-card">
-        <h3>🏛️ FPO Governance Gaps</h3>
-        <p>Most FPOs are formed incorrectly and miss annual filings, losing access to crores in NABARD and SFAC grants simply due to poor governance architecture.</p>
+        <h3>FPO paperwork falls behind</h3>
+        <p>Many FPOs miss annual filings and lose their eligibility for NABARD and SFAC support. A filing calendar and a board that knows its duties fix most of this.</p>
       </div>
       <div class="story-card">
-        <h3>💨 Carbon Credits Go Unclaimed</h3>
-        <p>Indian farmland holds massive carbon sequestration potential. Yet fewer than 1% of eligible farms are enrolled in any carbon credit program due to lack of awareness.</p>
+        <h3>Carbon talk runs ahead of the data</h3>
+        <p>A carbon programme needs a measured baseline and years of records. Farm groups are often offered income figures before anyone has measured a single field.</p>
       </div>
       <div class="story-card">
-        <h3>🎯 Capacity Built Without Focus</h3>
-        <p>NGOs and startups often try to do everything at once. Without defining the "vital few" leverage points, teams burn time and budget on activities that never translate into outcomes.</p>
+        <h3>Programmes try to do everything</h3>
+        <p>Teams spread themselves across many activities. Choosing a few indicators that matter keeps time and money on the work that changes outcomes.</p>
       </div>
       <div class="story-card">
-        <h3>🎥 Stories Go Untold</h3>
-        <p>Profound rural transformation stories remain undocumented — leaving NGOs and FPOs unable to attract donors, CSR funding, or institutional investment.</p>
+        <h3>Good work goes unrecorded</h3>
+        <p>Results that are not written down, photographed and dated cannot be shown to a donor, a CSR committee or a buyer.</p>
       </div>
     </div>
   </div>
@@ -742,7 +765,7 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
   <div class="section-head fu">
     <span>Services</span>
     <h2>What we do</h2>
-    <p>Designed for FPOs, NGOs, sustainability startups, climate initiatives, grant organisations and CSR programs across India.</p>
+    <p>For FPOs, NGOs, CSR teams, startups and coffee buyers. Pick one piece of work or several.</p>
   </div>
   <div class="services-grid" id="services-container">
     
@@ -782,30 +805,31 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
   <div class="container carbon-grid">
     <div class="fu">
       <div class="section-head" style="margin-bottom:38px">
-        <span>Carbon Credits Explained</span>
-        <h2>Your Soil Is a Carbon Sink.<br>It Should Pay You.</h2>
-        <p>When farmers adopt reduced tillage, cover cropping, agroforestry, or composting, their soil absorbs CO₂. Companies worldwide pay for this sequestration to meet climate targets.</p>
+        <span>Carbon programmes</span>
+        <h2>Measure first, then talk about credits</h2>
+        <p>Soil and trees store more carbon when a farm changes how it works, for example with less tillage, cover crops, agroforestry or compost. A carbon standard pays only for what is measured and verified over several years, so we start with the measuring.</p>
       </div>
       <div class="carbon-steps">
         <div class="carbon-step">
           <div class="step-num">01</div>
-          <div class="step-content"><h4>Eligibility Assessment</h4><p>We evaluate your land, farming practices and region to determine carbon credit potential and income per hectare.</p></div>
+          <div class="step-content"><h4>Fit check</h4><p>We compare your land, practices and region with the rules of a carbon standard before anyone signs anything.</p></div>
         </div>
         <div class="carbon-step">
           <div class="step-num">02</div>
-          <div class="step-content"><h4>Baseline Measurement</h4><p>Soil testing and satellite data establish your carbon baseline — the foundation for registry submission.</p></div>
+          <div class="step-content"><h4>Baseline</h4><p>Soil samples, tree counts and satellite images set the starting point.</p></div>
         </div>
         <div class="carbon-step">
           <div class="step-num">03</div>
-          <div class="step-content"><h4>Registry Enrollment</h4><p>We register your project under established carbon registries in your FPO's name, protecting your credits legally.</p></div>
+          <div class="step-content"><h4>Registration</h4><p>If the project fits, we help prepare the documents to register it in your FPO's name.</p></div>
         </div>
         <div class="carbon-step">
           <div class="step-num">04</div>
-          <div class="step-content"><h4>Annual Verification & Payment</h4><p>Credits verified yearly. We connect you to buyers and ensure income flows directly to your FPO account.</p></div>
+          <div class="step-content"><h4>Yearly monitoring</h4><p>Each year we collect the records a verifier asks for. Credits are issued only after verification.</p></div>
         </div>
       </div>
     </div>
     <div class="fu d2">
+      <div class="carbon-note"><h4>What we will not do</h4><p>We do not quote carbon income per acre before a baseline exists. Ask us for a standard's own rules and we will go through them with you.</p></div>
       <div class="carbon-panel" style="display:none" data-hidden="unverified, owner 12 Dec 2026">
         <div class="big-num">₹18K–35K</div>
         <div class="big-label">Estimated annual carbon income per hectare for verified agroforestry and soil carbon projects in India</div>
@@ -837,22 +861,22 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
 <section class="tool-banner farm-banner">
   <div class="container tool-banner-inner">
     <div class="tool-banner-text">
-      <span class="tool-banner-tag">🚜 New · Master Farmer Network</span>
-      <h3>Book a day on a farm that actually works</h3>
-      <p>Spend a day on a working Karnataka farm learning what the farmer actually does — bees, compost and biogas, medicinal plants, livestock, coffee. Small groups, a coordinator on call, and 70% of what you pay goes straight to the farmer.</p>
+      <span class="tool-banner-tag">New · Farm visits</span>
+      <h3>Spend a day on a working farm</h3>
+      <p>Learn from a Karnataka farmer on their own land: bees, compost and biogas, medicinal plants, livestock and coffee. Small groups, a coordinator on call, and 70% of what you pay goes to the farmer.</p>
     </div>
-    <a href="farm-visits/index.html" class="tool-banner-btn">Browse Farm Visits →</a>
+    <a href="farm-visits/index.html" class="tool-banner-btn">Browse farm visits →</a>
   </div>
 </section>
 
 <section class="tool-banner">
   <div class="container tool-banner-inner">
     <div class="tool-banner-text">
-      <span class="tool-banner-tag">🌱 Free Tool</span>
-      <h3>What's Your Farm's Regenerative Readiness Score?</h3>
-      <p>Answer 4 quick questions about your cropping, tillage, residue and water practices to get a personalised Soil Organic Carbon (SOC) score and action plan.</p>
+      <span class="tool-banner-tag">Free tool</span>
+      <h3>How ready is your farm for regenerative practice?</h3>
+      <p>Four questions on cropping, tillage, crop residue and water. You get a soil organic carbon readiness score and a list of next steps.</p>
     </div>
-    <a href="soc-readiness-quiz.html" class="tool-banner-btn">Take the 2-Minute Quiz →</a>
+    <a href="soc-readiness-quiz.html" class="tool-banner-btn">Take the quiz →</a>
   </div>
 </section>
 
@@ -862,7 +886,7 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
   <div class="section-head fu">
     <span>Team</span>
     <h2>The people you will work with</h2>
-    <p>A leadership team combining strategic systems thinking and on-the-ground execution across India's rural development, agri-value chains, and digital transformation sectors.</p>
+    <p>Four founders with backgrounds in rural development, farm value chains, engineering and film.</p>
   </div>
   <div class="team-grid">
 
@@ -874,10 +898,10 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
           <div class="team-role">Founder & CEO</div>
         </div>
       </div>
-      <p>Drives the "Vital Few" approach, specialising in bridging the gap between organisational vision and grassroots execution by simplifying complex technology and facilitating localized solutions.</p>
+      <p>Leads Mujanti's work with FPOs, NGOs and CSR teams. Ashok turns a programme's goals into a few things a field team can do and measure, and keeps the technology simple enough to use in a village.</p>
       <div class="expertise">
-        <span class="exp-tag">Org Design</span>
-        <span class="exp-tag">Tech Simplification</span>
+        <span class="exp-tag">Programme design</span>
+        <span class="exp-tag">Simple technology</span>
         <span class="exp-tag">Field Execution</span>
       </div>
     </div>
@@ -890,11 +914,11 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
           <div class="team-role">Co Founder & COO</div>
         </div>
       </div>
-      <p>An engineer, filmmaker, and entrepreneur championing the "Soil to Shelf" philosophy. Created the Farmer Manufacturing Unit (FMU) model that increases family income by up to 5x.</p>
+      <p>Engineer and filmmaker. Puttaradhya designed the Farmer Manufacturing Unit (FMU) model, in which farm families process what they grow before they sell it.</p>
       <div class="expertise">
         <span class="exp-tag">FMU Model</span>
         <span class="exp-tag">Filmmaking</span>
-        <span class="exp-tag">Soil to Shelf</span>
+        <span class="exp-tag">Farm to market</span>
       </div>
     </div>
 
@@ -906,7 +930,7 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
           <div class="team-role">Co Founder</div>
         </div>
       </div>
-      <p>Brings deep expertise in rural systems, field operations and stakeholder engagement — driving ground-level execution across Mujanti's FPO and regenerative agriculture programs.</p>
+      <p>Runs field operations: surveys, farmer meetings and the day-to-day work with FPOs and regenerative agriculture programmes.</p>
       <div class="expertise">
         <span class="exp-tag">Field Operations</span>
         <span class="exp-tag">FPO Systems</span>
@@ -922,11 +946,11 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
           <div class="team-role">Co Founder</div>
         </div>
       </div>
-      <p>Combines strategic insight with implementation discipline to translate organisational vision into measurable outcomes for NGOs, startups and farming collectives across India.</p>
+      <p>Works on strategy and delivery, turning a client's goals into plans with clear outcomes for NGOs, startups and farmer groups.</p>
       <div class="expertise">
         <span class="exp-tag">Strategy</span>
         <span class="exp-tag">Implementation</span>
-        <span class="exp-tag">Impact Outcomes</span>
+        <span class="exp-tag">Outcomes</span>
       </div>
     </div>
   </div>
@@ -937,15 +961,15 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
 <section class="process-section" id="process">
 <div class="container">
   <div class="section-head centered fu">
-    <span>How We Work</span>
-    <h2>From Discovery to Impact Visibility</h2>
-    <p>A transparent, step-by-step transformation flow built for long-term donor engagement and FPO growth.</p>
+    <span>How we work</span>
+    <h2>Four steps, always in this order</h2>
+    <p>Every project follows the same order, so you know what you get at each stage.</p>
   </div>
   <div class="process-track">
-    <div class="p-step fu d1"><div class="p-circle">🔍</div><h4>Research & Discovery</h4><p>Field assessments, stakeholder interviews and ecosystem mapping to understand your unique situation.</p></div>
-    <div class="p-step fu d2"><div class="p-circle">🗺️</div><h4>Strategy & Roadmap</h4><p>Governance planning, carbon strategy and digital architecture tailored specifically to your FPO.</p></div>
-    <div class="p-step fu d3"><div class="p-circle">⚙️</div><h4>Implementation & Media</h4><p>Registrations, carbon enrollment, impact documentaries and transformation archives executed simultaneously.</p></div>
-    <div class="p-step fu d4"><div class="p-circle">📈</div><h4>Visibility & Scale</h4><p>SEO authority, YouTube growth, donor trust publications and year-on-year carbon credit renewals.</p></div>
+    <div class="p-step fu d1"><div class="p-circle">1</div><h4>Visit</h4><p>We go to the field, talk to the people involved and survey what is there today.</p></div>
+    <div class="p-step fu d2"><div class="p-circle">2</div><h4>Plan</h4><p>A written plan with activities, budget, indicators and who does what.</p></div>
+    <div class="p-step fu d3"><div class="p-circle">3</div><h4>Do the work</h4><p>Registrations, training, farm records, films or software, as the plan says.</p></div>
+    <div class="p-step fu d4"><div class="p-circle">4</div><h4>Report</h4><p>A report that shows what changed and how each figure was collected.</p></div>
   </div>
 </div>
 </section>
@@ -963,35 +987,26 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
 </div>
 </section>
 
-<!-- ════ MEDIA ENGINE ════ -->
+<!-- ════ FILMS AND REPORTS ════ -->
 <section class="media-section" id="media">
 <div class="container">
   <div class="section-head fu">
-    <span>Media Engine</span>
-    <h2>Impact Media Designed For Donors,<br>NGOs & Communities</h2>
-    <p>A premium storytelling layer that builds emotional engagement and long-term donor relationships.</p>
+    <span>Films and reports</span>
+    <h2>Evidence people can see</h2>
+    <p>We film, photograph and write up field work so that funders and partners can see it for themselves.</p>
   </div>
   <div class="media-grid">
-    <div class="media-card fu d1"><h3>🎥 Documentary Storytelling</h3><p>Cinematic rural transformation stories with drone visuals, farmer interviews, environmental footage and before-after evidence in Hindi, Tamil, Odia and English.</p></div>
-    <div class="media-card fu d2"><h3>📺 YouTube & Social Growth</h3><p>SEO-driven impact media optimised for YouTube visibility, long-term discoverability, donor outreach and authority in the FPO and carbon credit ecosystem.</p></div>
-    <div class="media-card fu d3"><h3>📑 Whitepapers & Research</h3><p>Authority-building publications, policy explainers and sustainability intelligence reports aligned with ESG frameworks, FPO governance and India's carbon markets.</p></div>
-    <div class="media-card fu d4"><h3>🌐 NGO & CSR Visibility</h3><p>Build institutional trust using measurable impact dashboards, transformation archives, donor communication packages and certified sustainability storytelling campaigns.</p></div>
-     <div class="media-card fu d1" style="grid-column:1/-1">
-        <h3>🎬 Featured Impact Films</h3>
-        <p style="margin-bottom:20px">Regenerative agriculture in action — documented by field practitioners.</p>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
-          <a href="https://youtu.be/LE5asITc1ng?si=H7fqMYu1mATL1QJn" target="_blank" style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);border-radius:14px;padding:18px;display:block;color:white;transition:.3s" onmouseover="this.style.background='rgba(255,255,255,0.14)'" onmouseout="this.style.background='rgba(255,255,255,0.08)'">
-            <div style="font-size:1.5rem;margin-bottom:8px">▶</div>
-            <div style="font-weight:700;font-size:0.95rem;margin-bottom:4px">IDH–HUL–JDE Peet's Impact</div>
-            <div style="font-size:0.8rem;color:rgba(255,255,255,0.5)">Regenerative Agriculture · Watch on YouTube →</div>
-          </a>
-          <a href="https://youtu.be/ePE8BwYf05Y?si=30BejUdCN6-Y8-PK" target="_blank" style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);border-radius:14px;padding:18px;display:block;color:white;transition:.3s" onmouseover="this.style.background='rgba(255,255,255,0.14)'" onmouseout="this.style.background='rgba(255,255,255,0.08)'">
-            <div style="font-size:1.5rem;margin-bottom:8px">▶</div>
-            <div style="font-weight:700;font-size:0.95rem;margin-bottom:4px">Wild Life Film – Parisara</div>
-            <div style="font-size:0.8rem;color:rgba(255,255,255,0.5)">Regenerative Agriculture · Watch on YouTube →</div>
-          </a>
-     </div>
-   </div>
+    <div class="media-card fu d1"><h3>Documentary films</h3><p>Short films with farmers, field footage and drone shots, made in the language of the people on screen.</p></div>
+    <div class="media-card fu d2"><h3>Video for YouTube and social media</h3><p>Films cut for each channel, with titles and descriptions that match what people search for.</p></div>
+    <div class="media-card fu d3"><h3>Reports and explainers</h3><p>Research notes and plain explainers on FPO rules, CSR spending and carbon markets.</p></div>
+    <div class="media-card fu d4"><h3>Material for CSR teams and donors</h3><p>Dashboards, photo records and summaries for CSR committees and donor reports.</p></div>
+    <div class="media-card fu d1" style="grid-column:1/-1">
+      <h3>Films from our field work</h3>
+      <div class="film-grid">
+        <a class="film-link" href="https://youtu.be/LE5asITc1ng" target="_blank" rel="noopener"><b>Regenerative coffee farming</b><small>Watch on YouTube →</small></a>
+        <a class="film-link" href="https://youtu.be/ePE8BwYf05Y" target="_blank" rel="noopener"><b>Parisara: a wildlife film</b><small>Watch on YouTube →</small></a>
+      </div>
+    </div>
   </div>
 </div>
 </section>
@@ -1023,8 +1038,8 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
 <div class="container">
   <div class="section-head centered fu">
     <span>FAQ</span>
-    <h2>Common Questions Answered</h2>
-    <p>Everything you need to know before getting started with FPO formation or carbon credits.</p>
+    <h2>Common questions</h2>
+    <p>Short answers on FPO registration, schemes, carbon programmes and how we charge.</p>
   </div>
   <div class="faq-grid fu" id="faq-container">  
       <!-- JavaScript will inject FAQ here -->
@@ -1039,71 +1054,37 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
 
     <div class="fu">
       <div class="section-head" style="margin-bottom:34px">
-        <span>Get In Touch</span>
-        <h2>Book a Free<br>Consultation</h2>
-        <p>Whether you are starting your first FPO or looking to unlock carbon credits for an existing one — a 30-minute call will clarify exactly what is possible for you.</p>
+        <span>Talk to us</span>
+        <h2>Tell us what you are working on</h2>
+        <p>The first call is free. Tell us about your FPO, programme or farms, and we will tell you plainly what we can and cannot do.</p>
       </div>
       <div class="contact-methods">
-        <a href="https://wa.me/919480356357" class="cmethod" target="_blank">
-          <div class="cmethod-icon">💬</div>
-          <div><h5>WhatsApp Us</h5><span>Quick questions answered within 2 hours</span></div>
+        <a href="https://wa.me/919480356357" class="cmethod" target="_blank" rel="noopener">
+          <div class="cmethod-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg></div>
+          <div><h5>WhatsApp</h5><span>+91 94803 56357</span></div>
         </a>
         <a href="mailto:ashok@mujanti.com" class="cmethod">
-          <div class="cmethod-icon">📧</div>
-          <div><h5>Email Enquiry</h5><span>ashok@mujanti.com · Reply within 24 hours</span></div>
+          <div class="cmethod-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div>
+          <div><h5>Email Ashok</h5><span>ashok@mujanti.com</span></div>
         </a>
         <a href="tel:+919480356357" class="cmethod">
-          <div class="cmethod-icon">📞</div>
-          <div><h5>Call Us Directly</h5><span>Mon–Sat · 9 AM – 6 PM IST</span></div>
+          <div class="cmethod-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg></div>
+          <div><h5>Call</h5><span>+91 94803 56357</span></div>
         </a>
         <a href="https://calendly.com/aradhya-mujanti/new-meeting" class="cmethod" target="_blank" rel="noopener">
-          <div class="cmethod-icon">📅</div>
-          <div><h5>Schedule via Calendly</h5><span>Pick a time slot — instant calendar confirmation</span></div>
+          <div class="cmethod-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>
+          <div><h5>Book a call</h5><span>Pick a time on Calendly</span></div>
         </a>
       </div>
     </div>
 
     <div class="appt-form fu d2">
-      <h3>Send an Enquiry</h3>
-      <div class="form-row">
-        <div class="form-group"><label>Your Name</label><input type="text" placeholder="Ramesh Patil"></div>
-        <div class="form-group"><label>Mobile Number</label><input type="tel" placeholder="+91 98765 43210"></div>
-      </div>
-      <div class="form-group"><label>Email Address</label><input type="email" placeholder="ramesh@example.com"></div>
-      <div class="form-group"><label>State / District</label><input type="text" placeholder="e.g. Wardha, Maharashtra"></div>
-      <div class="form-group">
-        <label>Service You Are Interested In</label>
-        <select>
-          <option value="">Select a service...</option>
-          <option>FPO Formation & Registration</option>
-          <option>Carbon Credit Consulting</option>
-          <option>FPO Compliance & Governance</option>
-          <option>Impact Storytelling / Documentary</option>
-          <option>Website or Software Development</option>
-          <option>SEO & Digital Visibility</option>
-          <option>Drone & Visual Documentation</option>
-          <option>Sanchay App for our FPO</option>
-          <option>Multiple Services / Not Sure Yet</option>
-        </select>
-      </div>
-      <div class="form-group"><label>Tell Us About Your Situation</label><textarea placeholder="e.g. We have 200 farmers and want to form an FPO. We also have 400 acres and want to explore carbon credits..."></textarea></div>
-      <button class="btn-submit" id="submitBtn" onclick="handleSubmit(this)">Send Enquiry →</button>
+      <h3>Send an enquiry</h3>
+      <form data-enquiry></form>
     </div>
 
   </div>
 </section>
-
-
-<!-- ════ NEWSLETTER ════ -->
-<div class="newsletter-row">
-<div class="container newsletter-inner">
-  <h3>Stay ahead of India's <span>FPO & Carbon Credit</span> ecosystem — get our monthly intelligence brief.</h3>
-  <div class="newsletter-form">
-    <input type="email" placeholder="your@email.com" id="nlEmail">
-    <button class="newsletter-btn" onclick="handleNewsletter(this)">Subscribe →</button>
-  </div>
-</div>
-</div>
 
 <!-- ════ FOOTER ════ -->
 <footer>
@@ -1113,42 +1094,36 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
       <a href="#home" class="logo">
         <img src="assets/logo-wordmark.png" alt="Mujanti Logo" style="height: 52px; max-width: 230px; object-fit: contain;">
       </a>
-      <p>Mujanti's dedicated FPO services, carbon credit consulting, and sustainability media platform. Every farmer deserves access to the systems, knowledge, and markets to thrive.</p>
+      <p>Mujanti Services Pvt. Ltd. works with FPOs, NGOs, CSR teams and coffee buyers in Karnataka on field surveys, FPO plans, farm records and films.</p>
           </div>
     <div class="footer-col">
-      <h4>Capabilities</h4>
+      <h4>What we do</h4>
       <ul>
-        <li><a href="#services">Capacity Building</a></li>
-        <li><a href="#services">FPO & Farmer Empowerment</a></li>
-        <li><a href="#carbon">Carbon Credits</a></li>
-        <li><a href="#services">Regenerative Agriculture</a></li>
-        <li><a href="#services">Digital Transformation</a></li>
+        <li><a href="#services">Services</a></li>
         <li><a href="sanchay.html">Sanchay app</a></li>
-        <li><a href="#media">Impact Storytelling</a></li>
-        <li><a href="knowledge/index.html">Knowledge Hub</a></li>
-        <li><a href="tools/index.html">Free Tools</a></li>
+        <li><a href="farm-visits/index.html">Farm visits</a></li>
+        <li><a href="#carbon">Carbon programmes</a></li>
+        <li><a href="#media">Films and reports</a></li>
+        <li><a href="tools/index.html">Free tools</a></li>
       </ul>
     </div>
     <div class="footer-col">
-      <h4>Research Areas</h4>
+      <h4>Read</h4>
       <ul>
-        <li>ESG Frameworks</li>
-        <li>MRV Systems</li>
-        <li>Soil Organic Carbon (SOC)</li>
-        <li>Leadership & SOP Systems</li>
-        <li>Sustainability Reporting</li>
-        <li>Carbon Markets India</li>
+        <li><a href="knowledge/fpo-compliance-calendar.html">FPO compliance calendar</a></li>
+        <li><a href="knowledge/nabard-fpo-scheme-guide.html">NABARD FPO scheme guide</a></li>
+        <li><a href="knowledge/section-135-csr-spend-explained.html">CSR spending under Section 135</a></li>
+        <li><a href="knowledge/soil-organic-carbon-basics.html">Soil organic carbon basics</a></li>
+        <li><a href="knowledge/index.html">All articles</a></li>
       </ul>
     </div>
     <div class="footer-col">
-      <h4>Connect</h4>
+      <h4>Contact</h4>
       <ul>
         <li><a href="mailto:ashok@mujanti.com">ashok@mujanti.com</a></li>
-        <li><a href="#">LinkedIn Page</a></li>
-        <li><a href="#">YouTube Channel</a></li>
-        <li><a href="#">Instagram</a></li>
-        <li><a href="#">WhatsApp Community</a></li>
-        <li><a href="#contact">Book Consultation</a></li>
+        <li><a href="https://wa.me/919480356357" target="_blank" rel="noopener">WhatsApp +91 94803 56357</a></li>
+        <li><a href="enquire.html">Enquiry form</a></li>
+        <li><a href="https://calendly.com/aradhya-mujanti/new-meeting" target="_blank" rel="noopener">Book a call</a></li>
       </ul>
     </div>
   </div>
@@ -1158,14 +1133,14 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
       <a href="privacy.html">Privacy Policy</a>
       <a href="terms.html">Terms & Conditions</a>
       <a href="terms.html#refund">Refund Policy</a>
-      <a href="terms.html#disclaimer">Disclaimer</a>
+      <a href="terms.html#disclaimer">Carbon disclaimer</a>
     </div>
   </div>
 </div>
 </footer>
 
 <!-- ════ FLOATING BUTTONS ════ -->
-<a href="https://wa.me/919480356357" class="wa-btn" target="_blank" title="Chat on WhatsApp">💬</a>
+<a href="https://wa.me/919480356357" class="wa-btn" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" title="Chat on WhatsApp"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg></a>
 <button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top">↑</button>
 
 <!-- ════ SCRIPTS ════ -->
@@ -1335,9 +1310,9 @@ document.addEventListener("DOMContentLoaded", () => {
         const open = srv.link ? `<a href="${srv.link}" style="display:block;color:inherit">` : '';
         const close = srv.link ? `</a>` : '';
         html += `
-        <div class="service-card fu" style="transition-delay:${i * 0.1}s">
+        <div class="service-card">
           ${open}
-          <div class="svc-icon">${srv.icon}</div>
+          <div class="svc-num">${String(i + 1).padStart(2, '0')}</div>
           <h3>${srv.title}${badge}</h3>
           <p>${srv.description}</p>
           <ul>${bulletHtml}</ul>
@@ -1413,72 +1388,7 @@ window.toggleFaq = function(el) {
   if (!isOpen) item.classList.add('open');
 }
 
-window.handleSubmit = async function(btn) {
-  const form = btn.closest('.appt-form');
-
-  const name      = form.querySelector('input[type="text"]')?.value?.trim();
-  const mobile    = form.querySelector('input[type="tel"]')?.value?.trim();
-  const email     = form.querySelector('input[type="email"]')?.value?.trim();
-  const state     = form.querySelectorAll('input[type="text"]')[1]?.value?.trim();
-  const service   = form.querySelector('select')?.value;
-  const situation = form.querySelector('textarea')?.value?.trim();
-
-  if (!name || !email) {
-    alert('Please enter your name and email before submitting.');
-    return;
-  }
-
-  btn.innerHTML = 'Sending...';
-  btn.disabled  = true;
-
-  try {
-    const res = await fetch('https://formspree.io/f/xkolbzlv', {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        'Accept': 'application/json'
-      },
-      body: JSON.stringify({
-        name, mobile, email, state, service, situation,
-        _subject: `New Mujanti Enquiry — ${name}${state ? ' (' + state + ')' : ''}`
-      })
-    });
-
-    if (res.ok) {
-      btn.innerHTML        = '✓ Sent! Ashok will reply within 24 hours.';
-      btn.style.background = 'var(--g3)';
-      form.querySelectorAll('input, select, textarea').forEach(el => el.value = '');
-      setTimeout(() => {
-        btn.innerHTML        = 'Send Enquiry →';
-        btn.style.background = '';
-        btn.disabled         = false;
-      }, 6000);
-    } else {
-      throw new Error('failed');
-    }
-  } catch(e) {
-    btn.innerHTML        = '✗ Failed — please WhatsApp us instead';
-    btn.style.background = '#C0392B';
-    btn.disabled         = false;
-    setTimeout(() => {
-      btn.innerHTML        = 'Send Enquiry →';
-      btn.style.background = '';
-    }, 5000);
-  }
-}
-
-window.handleNewsletter = function(btn) {
-  const emailInput = document.getElementById('nlEmail');
-  if (!emailInput || !emailInput.value) return;
-  
-  btn.textContent = '✓ Subscribed!';
-  btn.style.background = 'var(--g4)';
-  setTimeout(() => { 
-    btn.textContent = 'Subscribe →'; 
-    btn.style.background = ''; 
-    emailInput.value = ''; 
-  }, 3000);
-}
 </script>
+<script src="assets/enquiry.js"></script>
 </body>
 </html>

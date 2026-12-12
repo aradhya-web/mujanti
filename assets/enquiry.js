@@ -12,6 +12,9 @@
  */
 (function () {
   var API = 'https://api.mujanti.com/api/enquiries';
+  // A second copy goes by email through Formspree, so a person is told at once. The Leads inbox keeps the record.
+  // The email goes to whoever owns this Formspree form: set it to Ashok's address in Formspree's settings.
+  var EMAIL_COPY = 'https://formspree.io/f/xkolbzlv';
   var WHATSAPP = '919480356357';
   var OFFERS = {
     'fpo-plan': { name: 'FPO business plan with Board and CEO training', interest: 'TRAINING' },
@@ -80,6 +83,7 @@
     var org = field(form, p + 'org', 'Organisation (FPO, company, NGO)', { name: 'organisation', required: '', maxlength: '120', autocomplete: 'organization' });
     if (def.size) size = field(form, p + 'size', def.size, { name: 'size', type: 'number', min: '1', max: '1000000', inputmode: 'numeric' });
     var phone = field(form, p + 'phone', 'Mobile number', { name: 'phone', type: 'tel', required: '', maxlength: '16', autocomplete: 'tel', inputmode: 'tel' }, '10 digits. We call or WhatsApp you on this number.');
+    var email = field(form, p + 'email', 'Email (optional)', { name: 'email', type: 'email', maxlength: '120', autocomplete: 'email' }, 'Add it if you would like a reply by email.');
     var place = field(form, p + 'place', 'District or town (optional)', { name: 'place', maxlength: '80', autocomplete: 'address-level2' });
     var note = field(form, p + 'note', 'What would you like help with? (optional)', { name: 'note', rows: '3', maxlength: '400' });
 
@@ -123,25 +127,27 @@
       var interest = offer.interest, members = size && parseInt(size.value, 10) > 0 ? parseInt(size.value, 10) : undefined;
       if (who) { var w = offer.who.filter(function (o) { return o[0] === who.value; })[0]; if (w) { text += ' I am: ' + w[1] + '.'; interest = w[2]; } }
       if (members) text += ' Farmers or members: ' + members + '.';
+      if (email.value.trim()) text += ' Email: ' + email.value.trim() + '.';
       if (note.value.trim()) text += ' ' + note.value.trim();
       send.disabled = true;
       say('Sending…');
-      fetch(API, {
-        method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ source: 'WEBSITE', interest: interest, size: members, name: name.value.trim(), organisation: org.value.trim(),
-          phone: digits(phone.value), place: place.value.trim(), note: text.slice(0, 500) })
-      }).then(function (res) {
-        return res.json().catch(function () { return {}; }).then(function (j) { return { ok: res.ok, body: j }; });
-      }).then(function (r) {
-        if (r.ok && r.body.received) {
+      var lead = { source: 'WEBSITE', interest: interest, size: members, name: name.value.trim(), organisation: org.value.trim(),
+        phone: digits(phone.value), place: place.value.trim(), note: text.slice(0, 500) };
+      var toLeads = fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(lead) })
+        .then(function (res) { return res.json().catch(function () { return {}; }).then(function (j) { return res.ok && j.received ? true : (j.error || false); }); })
+        .catch(function () { return false; });
+      var mail = { name: lead.name, organisation: lead.organisation, phone: lead.phone, place: lead.place, offer: offer.name, message: text,
+        _subject: 'Website enquiry: ' + offer.name + ' from ' + lead.name + (lead.place ? ' (' + lead.place + ')' : '') };
+      if (email.value.trim()) { mail.email = email.value.trim(); mail._replyto = email.value.trim(); }
+      var toEmail = fetch(EMAIL_COPY, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(mail) })
+        .then(function (res) { return res.ok; }).catch(function () { return false; });
+      Promise.all([toLeads, toEmail]).then(function (r) {
+        if (r[0] === true || r[1] === true) {
           form.textContent = '';
           form.appendChild(el('p', { 'class': 'eq-msg eq-ok' }, 'Thank you, ' + name.value.trim().split(' ')[0] + '. We have your enquiry about "' + offer.name + '" and will call you within 2 working days.'));
           return;
         }
-        say((r.body && r.body.error) || 'Your enquiry was not sent. Please try again, or message us on WhatsApp.', 'err');
-        send.disabled = false;
-      }).catch(function () {
-        say('We could not reach our server. Please message us on WhatsApp instead. The message is already typed for you.', 'err');
+        say(typeof r[0] === 'string' ? r[0] : 'Your enquiry was not sent. Please message us on WhatsApp instead. The message is already typed for you.', 'err');
         send.disabled = false;
       });
     });

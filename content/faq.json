@@ -1,34 +1,34 @@
 [
   {
     "question": "How long does FPO registration take?",
-    "answer": "With all documents in order, MCA registration for a Farmer Producer Company typically takes 4–8 weeks. Our team handles the entire process, including DIN procurement, name approval, and ROC filing, so you don't have to navigate it alone."
+    "answer": "With documents in order, registering a Farmer Producer Company with the MCA usually takes 4 to 8 weeks. We handle the DIN, name approval and ROC filing with you."
   },
   {
-    "question": "What is the minimum number of farmers to form an FPO?",
-    "answer": "A Farmer Producer Company under the Companies Act 2013 requires a minimum of 10 farmer members and 2 directors. For NABARD equity grant eligibility, a minimum of 300 members (500 in hilly areas) is preferred, but formation can begin with fewer."
+    "question": "How many farmers do we need to form an FPO?",
+    "answer": "A producer company needs at least 10 farmer members (or 2 producer institutions) and 5 directors. Support under the central 10,000 FPO scheme usually expects around 300 members in the plains and 100 in hill and north-eastern areas, but you can register with fewer and grow."
   },
   {
-    "question": "Does my farm qualify for carbon credits?",
-    "answer": "Most Indian farmland practising or willing to adopt reduced tillage, cover cropping, agroforestry, or composting is eligible. A minimum contiguous area of 100–200 hectares aggregated across FPO members is generally required for Verra VCS registration. We do a free eligibility assessment."
+    "question": "Does our land qualify for carbon credits?",
+    "answer": "It depends on the carbon standard, what changes on the farm and how much land is pooled. Standards usually need a large area, so FPOs pool their members' land. We check your case against the standard's own rules before you commit to anything."
   },
   {
-    "question": "How much do your services cost?",
-    "answer": "FPO formation and compliance services are priced as fixed packages starting from ₹35,000. Carbon credit consulting operates on a success-fee model — we charge no upfront fees and earn only when your FPO earns. Digital and media services are quoted per project scope."
+    "question": "How long before carbon credits are issued?",
+    "answer": "Usually more than a year from the baseline, because a standard needs recorded practice change and a check by an independent verifier. Credits, and any income from them, come only after verification. We do not quote income per acre before a baseline exists."
   },
   {
-    "question": "Which government schemes can FPOs access?",
-    "answer": "Registered FPOs can access SFAC equity grants (up to ₹15 lakh), NABARD refinance and capital grants, PM-FME processing subsidies, PM-KISAN benefits for member farmers, state-level FPO promotion schemes, and APEDA export support. We identify and apply for all applicable schemes on your behalf."
+    "question": "What do your services cost?",
+    "answer": "We quote each piece of work after a first call, once we know its scope. The first call is free."
   },
   {
-    "question": "What is the carbon credit payment timeline?",
-    "answer": "From application to first credit issuance typically takes 6–12 months, covering baseline surveys, project documentation, registry enrollment and third-party verification. After that, credits are issued and sold annually. Payments go directly into the FPO's bank account."
+    "question": "Which government schemes can an FPO apply for?",
+    "answer": "Registered FPOs can apply for the SFAC equity grant (up to ₹15 lakh) and credit guarantee, NABARD support, PM-FME processing subsidies, state FPO schemes and APEDA export support. We help you find the schemes that fit and prepare the applications."
   },
   {
-    "question": "Do you produce content in regional languages?",
-    "answer": "Yes. Our media and training content is produced in Hindi, Marathi, Tamil, Telugu, Kannada, Odia, and Bengali on request. All farmer-facing digital tools (apps, bots, portals) are also built with regional language support as standard."
+    "question": "Do you work in Kannada?",
+    "answer": "Yes. Our field work and the Sanchay app are in Kannada and English. Ask us about other languages for a specific project."
   },
   {
-    "question": "Can you help an existing FPO, not just new formations?",
-    "answer": "Absolutely. A large portion of our work is with existing FPOs — fixing compliance gaps, enrolling them in carbon programs, building their digital presence, and producing impact media that helps them attract grants and CSR funding. We audit your current situation in the free consultation call."
+    "question": "Can you help an FPO that already exists?",
+    "answer": "Yes. Much of our work is with existing FPOs: fixing compliance gaps, building their farm and member records, and preparing material for grants and CSR funding. We look at where you stand in the first call."
   }
 ]
