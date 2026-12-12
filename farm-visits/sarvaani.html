@@ -25,10 +25,10 @@
 <style>
 :root{
   --bg:#F4FAF5; --white:#fff;
-  --g1:#1B5E20; --g2:#2E7D32; --g3:#43A047; --g4:#66BB6A; --g5:#A5D6A7;
+  --g1:#1B5E20; --g2:#2E7D32; --g3:#2E7D32; --g4:#66BB6A; --g5:#A5D6A7;
   --soft:#E8F5E9; --dark:#07110A; --dark2:#0D1F12;
   --text:#1A2B1E; --muted:#5A7A63; --border:#DCE8DE;
-  --gold:#C8A84B; --gold2:#F5E9C2;
+  --gold:#B8924B; --gold2:#F5E9C2;
   --r:26px; --r-sm:14px;
   --shadow-sm:0 2px 12px rgba(27,94,32,0.07);
   --shadow-md:0 8px 32px rgba(27,94,32,0.12);
@@ -71,8 +71,8 @@ header{background:var(--dark);position:sticky;top:0;z-index:80;border-bottom:1px
 .fhero{background:var(--dark2);color:#fff;padding:40px 0 0}
 .fhero .crumbs{font-size:.84rem;color:var(--g5);margin-bottom:18px}
 .fhero .crumbs a:hover{color:#fff;text-decoration:underline}
-.pill{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:#2A2205;font-size:.72rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;padding:6px 13px;border-radius:999px;margin-bottom:16px}
-.fhero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,4.4vw,3.3rem);font-weight:900;letter-spacing:-1.4px;line-height:1.08;margin-bottom:14px}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:#2A2205;font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;padding:6px 13px;border-radius:999px;margin-bottom:16px}
+.fhero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,4.4vw,3.3rem);font-weight:700;letter-spacing:-1.4px;line-height:1.08;margin-bottom:14px}
 .fhero .sub{color:rgba(255,255,255,.82);font-size:1.04rem;max-width:640px;margin-bottom:22px}
 .facts{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:28px}
 .fact{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:9px 14px;font-size:.84rem;color:rgba(255,255,255,.88);font-weight:600}
@@ -88,7 +88,7 @@ header{background:var(--dark);position:sticky;top:0;z-index:80;border-bottom:1px
 
 section{padding:64px 0}
 .section-head{max-width:720px;margin-bottom:34px}
-.section-head .tag{color:var(--g3);font-weight:800;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:10px}
+.section-head .tag{color:var(--g3);font-weight:700;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:10px}
 .section-head h2{font-family:'Playfair Display',serif;font-size:clamp(1.7rem,3vw,2.5rem);letter-spacing:-1px;margin-bottom:12px}
 .section-head p{color:var(--muted)}
 
@@ -96,11 +96,11 @@ section{padding:64px 0}
 .modules{display:grid;gap:18px}
 .module{background:var(--white);border:1px solid var(--border);border-radius:var(--r-sm);padding:26px;display:grid;grid-template-columns:56px 1fr;gap:20px;box-shadow:var(--shadow-sm);transition:.25s}
 .module:hover{box-shadow:var(--shadow-md);transform:translateY(-3px)}
-.module .num{width:56px;height:56px;border-radius:16px;background:var(--soft);color:var(--g1);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.25rem}
+.module .num{width:56px;height:56px;border-radius:16px;background:var(--soft);color:var(--g1);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1.25rem}
 .module h3{font-size:1.12rem;margin-bottom:6px;color:var(--g1)}
 .module .ov{font-size:.93rem;color:var(--text);margin-bottom:12px}
 .module dl{display:grid;gap:10px}
-.module dt{font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.module dt{font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
 .module dd{font-size:.92rem;color:var(--muted);line-height:1.65}
 .kn{font-family:'Noto Sans Kannada','Inter',sans-serif}
 /* language switch — sessions are run in Kannada, so the page speaks it too */
@@ -154,24 +154,15 @@ footer a:hover{text-decoration:underline}
   .module .num{width:46px;height:46px;font-size:1.05rem}
 }
 </style>
+<link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
 
-<header>
-  <div class="container header-inner">
-    <a class="brand" href="../index.html" aria-label="Mujanti home">
-      <img src="../assets/logo-wordmark.png" alt="Mujanti" width="393" height="181">
-      <span class="divider" aria-hidden="true"></span>
-      <span class="brand-sub"><b>Farm Visits</b><small>Master Farmer Network</small></span>
-    </a>
-    <nav class="header-nav" aria-label="Sections">
-      <a href="index.html" data-i18n="nav_all">All farm visits</a>
+<div class="mj-header" role="banner"><div class="mj-in"><a class="mj-logo" href="../index.html"><img src="../assets/logo-wordmark.png" alt="Mujanti" width="83" height="38"></a><div class="mj-links" role="navigation" aria-label="Main"><a href="../index.html#services">Services</a><a href="../sanchay.html">Sanchay</a><a href="../farm-visits/index.html" aria-current="page">Farm visits</a><a href="../knowledge/index.html">Resources</a><a href="../index.html#team">About</a></div><a class="mj-cta" href="../enquire.html">Talk to us</a><details class="mj-menu"><summary>Menu</summary><div class="mj-drop"><a href="../index.html#services">Services</a><a href="../sanchay.html">Sanchay</a><a href="../farm-visits/index.html" aria-current="page">Farm visits</a><a href="../knowledge/index.html">Resources</a><a href="../index.html#team">About</a><a class="mj-cta" href="../enquire.html">Talk to us</a></div></details></div></div><div class="mj-sub"><div class="mj-in"><b>Farm visits</b><a href="index.html" data-i18n="nav_all">All farm visits</a>
       <a href="#modules" data-i18n="nav_modules">Modules</a>
       <a href="#practical" data-i18n="nav_practical">Practical</a>
-      <a href="#book" class="hbtn" data-i18n="nav_cta">Request a visit</a>
-    </nav>
-  </div>
-</header>
+      <a href="#book" class="hbtn" data-i18n="nav_cta">Request a visit</a></div></div>
+
 
 <!-- ══ HERO ══ -->
 <section class="fhero">

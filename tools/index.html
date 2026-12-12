@@ -14,10 +14,10 @@
 <style>
 :root{
   --bg:#F4FAF5; --white:#fff;
-  --g1:#1B5E20; --g2:#2E7D32; --g3:#43A047; --g4:#66BB6A; --g5:#A5D6A7;
+  --g1:#1B5E20; --g2:#2E7D32; --g3:#2E7D32; --g4:#66BB6A; --g5:#A5D6A7;
   --soft:#E8F5E9; --dark:#07110A;
   --text:#1A2B1E; --muted:#5A7A63; --border:#DCE8DE;
-  --gold:#C8A84B; --gold2:#F5E9C2;
+  --gold:#B8924B; --gold2:#F5E9C2;
   --r:26px; --r-sm:14px;
   --shadow-sm:0 2px 12px rgba(27,94,32,0.07);
   --shadow-md:0 8px 32px rgba(27,94,32,0.12);
@@ -33,12 +33,12 @@ header{padding:22px 0;background:var(--dark)}
 .back-link:hover{color:var(--white)}
 .intro{padding:56px 0 36px;text-align:center}
 .eyebrow{display:inline-block;background:var(--soft);color:var(--g1);font-weight:700;font-size:.8rem;letter-spacing:.04em;text-transform:uppercase;padding:8px 18px;border-radius:99px;margin-bottom:18px}
-.intro h1{font-family:'Playfair Display',serif;font-size:2.4rem;font-weight:800;color:var(--g1);letter-spacing:-1px;margin-bottom:12px}
+.intro h1{font-family:'Playfair Display',serif;font-size:2.4rem;font-weight:700;color:var(--g1);letter-spacing:-1px;margin-bottom:12px}
 .intro p{color:var(--muted);max-width:680px;margin:0 auto;font-size:1.05rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;padding-bottom:40px}
 .card{display:block;background:var(--white);border:1px solid var(--border);border-radius:var(--r-sm);box-shadow:var(--shadow-sm);padding:28px;color:var(--text);transition:.2s}
 .card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md)}
-.card h3{font-weight:800;font-size:1.15rem;color:var(--g1);margin:10px 0 8px}
+.card h3{font-weight:700;font-size:1.15rem;color:var(--g1);margin:10px 0 8px}
 .card p{color:var(--muted);font-size:.95rem;margin-bottom:16px;line-height:1.65}
 .card-footer{color:var(--g3);font-weight:700;font-size:.88rem;margin-top:14px}
 .callout-band{background:var(--soft);border-radius:var(--r);padding:28px;text-align:center;margin-bottom:70px}
@@ -52,15 +52,11 @@ footer a:hover{text-decoration:underline}
   .grid{grid-template-columns:1fr}
 }
 </style>
+<link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
 
-<header>
-  <div class="container header-inner">
-    <a href="../index.html"><img src="../assets/logo-wordmark.png" alt="Mujanti Logo"></a>
-    <a href="../index.html#services" class="back-link">← Back to Mujanti.com</a>
-  </div>
-</header>
+<div class="mj-header" role="banner"><div class="mj-in"><a class="mj-logo" href="../index.html"><img src="../assets/logo-wordmark.png" alt="Mujanti" width="83" height="38"></a><div class="mj-links" role="navigation" aria-label="Main"><a href="../index.html#services">Services</a><a href="../sanchay.html">Sanchay</a><a href="../farm-visits/index.html">Farm visits</a><a href="../knowledge/index.html" aria-current="page">Resources</a><a href="../index.html#team">About</a></div><a class="mj-cta" href="../enquire.html">Talk to us</a><details class="mj-menu"><summary>Menu</summary><div class="mj-drop"><a href="../index.html#services">Services</a><a href="../sanchay.html">Sanchay</a><a href="../farm-visits/index.html">Farm visits</a><a href="../knowledge/index.html" aria-current="page">Resources</a><a href="../index.html#team">About</a><a class="mj-cta" href="../enquire.html">Talk to us</a></div></details></div></div><div class="mj-sub"><div class="mj-in"><b>Free tools</b><a href="../tools/index.html">All tools</a><a href="../knowledge/index.html">Knowledge Hub</a></div></div>
 
 <section class="intro">
   <div class="container">
