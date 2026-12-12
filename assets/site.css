@@ -27,3 +27,12 @@
 .mj-sub .lang-btns{margin-left:auto}
 .mj-header a:focus-visible,.mj-sub a:focus-visible,.mj-menu summary:focus-visible{outline:3px solid var(--mj-gold);outline-offset:3px}
 @media(max-width:920px){.mj-links,.mj-in>.mj-cta{display:none}.mj-menu{display:block}}
+
+/* r3 */
+.tag-carbon,.tag-regen{color:#1B5E20!important}.tag-csr{color:#6B5113!important}
+.hub ul li{color:#fff!important}.node.hub{background:#1B5E20!important;border-color:#1B5E20!important}
+.topic-tag,.svc-new,.step-num,.exp-tag,.chip,.verified,.mini,.art-credit{font-size:max(.8rem,12.5px)!important}
+.wa-btn{width:52px!important;height:52px!important}
+@media(max-width:600px){.wa-btn{width:46px!important;height:46px!important;bottom:16px!important;right:14px!important}}
+:focus-visible{outline:3px solid #B8924B;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
