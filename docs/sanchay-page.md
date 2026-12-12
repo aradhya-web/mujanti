@@ -1,0 +1,32 @@
+# Sanchay product page (mujanti.com/sanchay.html)
+
+Built 12 Dec 2026 on branch `feat/sanchay-page` (from `feat/discovery`). Shipped to `main` (live) on 12 Dec 2026 on the owner's go, without the `feat/discovery` pages: on main, offer links go to `enquire.html?offer=…`, and there is no sitemap or "ways to start" card.
+
+## Files
+| File | What |
+|---|---|
+| `sanchay.html` | The product page. Self-contained CSS; no framework. |
+| `assets/sanchay/*.svg` | Tile icons copied from `design/sanchay-icons-v2/svg/tile/` (C2PA metadata stripped). Add more the same way. |
+| `assets/sanchay/hero.jpg`, `season.jpg` | Canva illustrations (no people, no text). Source links below. |
+| `index.html` | Sanchay band after Services (`#sanchay`), nav + footer link, 4th "ways to start" card, form option. |
+| `assets/enquiry.js` | Offer `sanchay`: adds an "I am" select (FPO / grower / exporter / input company / NGO / other) and a members count. |
+| `enquire.html`, `sitemap.xml` | Offer list and sitemap entry. |
+
+## Rules for this page
+- Claim only what the Sanchay app does today. Every workflow card has a status chip: `chip live` (In the app), `chip soon` (Coming for the pilot), `chip plan` (Planned). Check `code/krivoro` and `HANDOFF.md` before moving a card to "In the app". "In the app" = merged and deployed to krivo.mujanti.com, not just on a branch.
+- No testimonials, farmer counts or usage numbers until real pilot farmers exist and agree.
+- Farmer names in examples are illustrative ("Ramesh", "Lakshmi"); never real member data.
+- Wording that needs the owner's OK before going live: "₹99 a year, planned for 2027", "Free pilot with one coffee FPO planned for January 2027", "Mujanti does not sell farmer data".
+- Workflow cards carry `data-for="farmer fpo exporter inputs"`; the audience buttons and filter chips use these keys, and the audience button also preselects the form's "I am" value. Card counts are computed in JS.
+
+## Where interest lands
+Form posts to `api.mujanti.com/api/enquiries` (source WEBSITE). Admin > More > Leads in app.mujanti.com shows it. Interest = FPO_OFFICE when "An FPO office or board" is picked, else OTHER; the note reads `Offer: Sanchay app for our FPO ... I am: <who>. Farmers or members: <n>.` and `size` holds the member count. Lead statuses include DEMO, so mark a lead DEMO once shown the app.
+
+## Demo
+The live web app already has a sample FPO: krivo.mujanti.com > "FPO office sign in" > "Try the demo FPO (sample data)" (`app/lib/screens/office/office_demo.dart`, DemoGateway, no real data). There is no farmer-side demo yet. See the research doc linked in HANDOFF.md before building one.
+
+## Illustrations (Canva, 12 Dec 2026)
+- `assets/sanchay/hero.jpg` (1456×819): Canva design DAHdgbpYkmY https://canva.link/mre4rt4a92o74mp (media MAHdgXLvbxs). Used as the hero background on `sanchay.html` and the homepage Sanchay band, under a dark green gradient so text stays readable.
+- `assets/sanchay/season.jpg` (640×640): Canva design DAHdgT8uggo https://canva.link/mi2itkernxqch17 (media MAHdgXVO05I). Blossom, green and red cherries, dried beans.
+- Both are AI illustrations with no people or text. Replace with real estate photos (with consent) when the pilot has them.
+- Export note: the cloud container and the Mac VM cannot reach export-download.canva.com; the files were captured through the Claude built-in browser.
