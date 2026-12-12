@@ -22,10 +22,10 @@
 <style>
 :root{
   --bg:#F4FAF5; --white:#fff;
-  --g1:#1B5E20; --g2:#2E7D32; --g3:#43A047; --g4:#66BB6A; --g5:#A5D6A7;
+  --g1:#1B5E20; --g2:#2E7D32; --g3:#2E7D32; --g4:#66BB6A; --g5:#A5D6A7;
   --soft:#E8F5E9; --dark:#07110A; --dark2:#0D1F12;
   --text:#1A2B1E; --muted:#5A7A63; --border:#DCE8DE;
-  --gold:#C8A84B; --gold2:#F5E9C2;
+  --gold:#B8924B; --gold2:#F5E9C2;
   --red:#C8543B; --red-soft:#FBEAE5;
   --r:26px; --r-sm:14px;
   --shadow-sm:0 2px 12px rgba(27,94,32,0.07);
@@ -48,7 +48,7 @@ header{padding:22px 0;background:var(--dark)}
 /* Intro */
 .intro{padding:56px 0 36px;text-align:center}
 .eyebrow{display:inline-block;background:var(--soft);color:var(--g1);font-weight:700;font-size:.8rem;letter-spacing:.04em;text-transform:uppercase;padding:8px 18px;border-radius:99px;margin-bottom:18px}
-.intro h1{font-family:'Playfair Display',serif;font-size:2.4rem;font-weight:800;color:var(--g1);margin-bottom:14px;letter-spacing:-0.5px}
+.intro h1{font-family:'Playfair Display',serif;font-size:2.4rem;font-weight:700;color:var(--g1);margin-bottom:14px;letter-spacing:-0.5px}
 .intro p{color:var(--muted);font-size:1.05rem;max-width:680px;margin:0 auto 10px}
 .intro .privacy-note{font-size:.85rem;color:var(--g2);background:var(--soft);display:inline-block;padding:8px 16px;border-radius:99px;margin-top:14px;font-weight:600}
 
@@ -101,7 +101,7 @@ header{padding:22px 0;background:var(--dark)}
   padding:24px; text-align:center; margin-bottom:22px;
 }
 .headline .hl-label{font-size:.78rem; font-weight:700; letter-spacing:.05em; text-transform:uppercase; color:var(--g5); margin-bottom:8px}
-.headline .hl-num{font-family:'Playfair Display',serif; font-weight:800; font-size:2.4rem; color:var(--white); line-height:1.1}
+.headline .hl-num{font-family:'Playfair Display',serif; font-weight:700; font-size:2.4rem; color:var(--white); line-height:1.1}
 .headline .hl-interp{margin-top:10px; font-size:.92rem; color:#C9DDCC; line-height:1.5}
 
 /* Cost vs. Social Value comparison bars */
@@ -109,7 +109,7 @@ header{padding:22px 0;background:var(--dark)}
 .compare-row{margin-bottom:14px}
 .compare-row:last-child{margin-bottom:0}
 .compare-row .compare-label{display:flex;justify-content:space-between;align-items:baseline;font-size:.82rem;font-weight:700;color:#C9DDCC;margin-bottom:6px}
-.compare-row .compare-label .compare-value{color:var(--white);font-weight:800}
+.compare-row .compare-label .compare-value{color:var(--white);font-weight:700}
 .compare-track{background:var(--soft);border-radius:99px;height:26px;overflow:hidden;position:relative}
 .compare-fill{height:100%;border-radius:99px;background:var(--muted);transition:width .4s ease;min-width:2%}
 .compare-fill.value-fill{background:var(--g3)}
@@ -153,15 +153,11 @@ footer a{color:var(--gold);font-weight:600}
   .compare-row .compare-label{flex-direction:column;align-items:flex-start;gap:2px}
 }
 </style>
+<link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
 
-<header>
-  <div class="container header-inner">
-    <a href="../index.html" class="logo-link"><img src="../assets/logo-wordmark.png" alt="Mujanti Logo"></a>
-    <a href="../index.html#services" class="back-link">← Back to Mujanti.com</a>
-  </div>
-</header>
+<div class="mj-header" role="banner"><div class="mj-in"><a class="mj-logo" href="../index.html"><img src="../assets/logo-wordmark.png" alt="Mujanti" width="83" height="38"></a><div class="mj-links" role="navigation" aria-label="Main"><a href="../index.html#services">Services</a><a href="../sanchay.html">Sanchay</a><a href="../farm-visits/index.html">Farm visits</a><a href="../knowledge/index.html" aria-current="page">Resources</a><a href="../index.html#team">About</a></div><a class="mj-cta" href="../enquire.html">Talk to us</a><details class="mj-menu"><summary>Menu</summary><div class="mj-drop"><a href="../index.html#services">Services</a><a href="../sanchay.html">Sanchay</a><a href="../farm-visits/index.html">Farm visits</a><a href="../knowledge/index.html" aria-current="page">Resources</a><a href="../index.html#team">About</a><a class="mj-cta" href="../enquire.html">Talk to us</a></div></details></div></div><div class="mj-sub"><div class="mj-in"><b>Free tools</b><a href="../tools/index.html">All tools</a><a href="../knowledge/index.html">Knowledge Hub</a></div></div>
 
 <section class="intro">
   <div class="container">

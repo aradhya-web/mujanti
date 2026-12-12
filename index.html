@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mujanti — Your Strategic Capacity Partner</title>
+<title>Mujanti | Field surveys, FPO plans and coffee EUDR evidence in Karnataka</title>
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<meta name="description" content="Mujanti drives precise, mentorship-led transitions for lasting rural development success. FPO empowerment, carbon credits, capacity building and impact storytelling across India.">
+<meta name="description" content="Mujanti is a rural-development team in Karnataka. We run farm surveys with photo and GPS evidence, coffee climate and EUDR checks, FPO business plans with board training, and the Sanchay farm money app.">
 <link rel="canonical" href="https://mujanti.com/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Mujanti Services Pvt. Ltd.","url":"https://mujanti.com/","logo":"https://mujanti.com/assets/logo.png","email":"ashok@mujanti.com","telephone":"+91 94803 56357","areaServed":{"@type":"Country","name":"India"},"contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"ashok@mujanti.com","telephone":"+91 94803 56357","areaServed":"IN"}}</script>
-<meta property="og:title" content="Mujanti — Your Strategic Capacity Partner">
-<meta property="og:description" content="FPO empowerment, carbon credits, regenerative agriculture and farm visits across India — mentorship-led transitions for lasting rural development.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Mujanti Services Pvt. Ltd.","url":"https://mujanti.com/","logo":"https://mujanti.com/assets/logo.png","email":"ashok@mujanti.com","telephone":"+91 94803 56357","description":"Rural-development consultancy in Karnataka: farm surveys and impact evidence, coffee climate and EUDR readiness, FPO business plans, and the Sanchay farm money app.","areaServed":[{"@type":"State","name":"Karnataka"},{"@type":"Country","name":"India"}],"knowsAbout":["Farmer producer organisations","EUDR","Coffee","Impact assessment","Field surveys"],"contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"ashok@mujanti.com","telephone":"+91 94803 56357","areaServed":"IN"}}</script>
+<meta property="og:title" content="Mujanti | Field evidence and FPO plans from Karnataka">
+<meta property="og:description" content="Farm surveys with photo and GPS evidence, coffee climate and EUDR checks, FPO business plans and the Sanchay app, from a rural-development team in Karnataka.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mujanti.com/">
 <meta property="og:image" content="https://mujanti.com/assets/og-image.jpg">
@@ -25,10 +25,10 @@
 ══════════════════════════════════════════ */
 :root {
   --bg:#F4FAF5; --white:#fff;
-  --g1:#1B5E20; --g2:#2E7D32; --g3:#43A047; --g4:#66BB6A; --g5:#A5D6A7;
+  --g1:#1B5E20; --g2:#2E7D32; --g3:#2E7D32; --g4:#66BB6A; --g5:#A5D6A7;
   --soft:#E8F5E9; --dark:#07110A; --dark2:#0D1F12;
   --text:#1A2B1E; --muted:#5A7A63; --border:#DCE8DE;
-  --gold:#C8A84B; --gold2:#F5E9C2;
+  --gold:#B8924B; --gold2:#F5E9C2;
   --r:26px; --r-sm:14px;
   --nav-h:110px;
   --shadow-sm:0 2px 12px rgba(27,94,32,0.07);
@@ -64,7 +64,7 @@ nav.scrolled{
 }
 nav.top{background:transparent}
 .nav-inner{display:flex;justify-content:space-between;align-items:center;padding:18px 0;height:var(--nav-h)}
-.logo{font-size:1.4rem;font-weight:800;letter-spacing:-0.5px;display:flex;align-items:center;gap:8px;transition:color .2s}
+.logo{font-size:1.4rem;font-weight:700;letter-spacing:-0.5px;display:flex;align-items:center;gap:8px;transition:color .2s}
 nav.top .logo{color:white}
 nav.scrolled .logo{color:var(--g1)}
 .logo span{color:var(--g3)}
@@ -80,7 +80,7 @@ nav.scrolled .nav-links a:hover{color:var(--g1)}
   border-radius:10px;font-weight:700;font-size:0.88rem;
   transition:.25s;white-space:nowrap;
 }
-.nav-cta:hover{background:var(--g2);transform:translateY(-2px);box-shadow:0 6px 20px rgba(67,160,71,0.4)}
+.nav-cta:hover{background:var(--g2);transform:translateY(-2px);box-shadow:0 6px 20px rgba(46,125,50,0.4)}
 /* hamburger */
 .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px}
 .hamburger span{width:24px;height:2px;background:white;border-radius:2px;transition:.3s}
@@ -130,18 +130,18 @@ nav.scrolled .hamburger span{background:var(--g1)}
 
 /* ══════ HERO ══════ */
 .hero{
-  min-height:100vh;display:flex;align-items:center;
+  min-height:min(calc(100vh - 68px),820px);display:flex;align-items:center;
   position:relative;overflow:hidden;color:white;
-  padding-top:var(--nav-h);
+  padding:56px 0;
   background:
     linear-gradient(160deg,rgba(5,20,8,.68) 0%,rgba(5,18,8,.78) 100%),
-    url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1920&auto=format&fit=crop');
+    url('assets/farm-visits/sarvaani-apiculture-03.jpg') center/cover;
   background-size:cover;background-position:center;
   background-attachment:fixed;
 }
 .hero-glow{
   position:absolute;width:900px;height:900px;border-radius:50%;
-  background:radial-gradient(circle,rgba(67,160,71,.2),transparent 65%);
+  background:radial-gradient(circle,rgba(46,125,50,.2),transparent 65%);
   top:-300px;right:-200px;pointer-events:none;animation:glow-drift 8s ease-in-out infinite alternate;
 }
 @keyframes glow-drift{from{transform:translate(0,0)}to{transform:translate(-40px,60px)}}
@@ -160,7 +160,7 @@ nav.scrolled .hamburger span{background:var(--g1)}
 @keyframes pulse-dot{0%,100%{box-shadow:0 0 0 0 rgba(102,187,106,.6)}50%{box-shadow:0 0 0 6px rgba(102,187,106,0)}}
 .hero h1{
   font-family:'Playfair Display',serif;
-  font-size:clamp(3rem,5.5vw,5.2rem);font-weight:900;
+  font-size:clamp(3rem,5.5vw,5.2rem);font-weight:700;
   letter-spacing:-2px;margin-bottom:24px;line-height:1.04;
 }
 .hero h1 em{color:var(--g4);font-style:normal}
@@ -172,7 +172,7 @@ nav.scrolled .hamburger span{background:var(--g1)}
   display:flex;gap:32px;margin-top:52px;padding-top:40px;
   border-top:1px solid rgba(255,255,255,0.14);flex-wrap:wrap;
 }
-.hstat .num{font-family:'Playfair Display',serif;font-size:2.2rem;font-weight:900;color:var(--g4);line-height:1}
+.hstat .num{font-family:'Playfair Display',serif;font-size:2.2rem;font-weight:700;color:var(--g4);line-height:1}
 .hstat .lbl{font-size:0.78rem;color:rgba(255,255,255,0.55);margin-top:4px;line-height:1.4;max-width:110px}
 /* hero card */
 .hero-card{
@@ -188,7 +188,7 @@ nav.scrolled .hamburger span{background:var(--g1)}
   text-align:center;border:1px solid rgba(255,255,255,0.1);transition:.3s;
 }
 .istat:hover{background:rgba(255,255,255,0.14);transform:translateY(-2px)}
-.istat .n{font-family:'Playfair Display',serif;font-size:2rem;font-weight:900;margin-bottom:4px;color:white}
+.istat .n{font-family:'Playfair Display',serif;font-size:2rem;font-weight:700;margin-bottom:4px;color:white}
 .istat .l{color:rgba(255,255,255,0.7);font-size:0.8rem;line-height:1.4}
 /* scroll indicator */
 .scroll-down{
@@ -277,7 +277,7 @@ nav.scrolled .hamburger span{background:var(--g1)}
 .service-card ul li::before{content:'→';position:absolute;left:0;color:var(--g3);font-size:0.75rem}
 .svc-link{display:inline-flex;align-items:center;gap:7px;margin-top:18px;font-weight:700;font-size:0.86rem;color:var(--g1);position:relative;z-index:2}
 .svc-link:hover{color:var(--g3)}
-.svc-new{display:inline-block;background:var(--gold);color:#2A2205;font-size:0.66rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:99px;margin-left:8px;vertical-align:middle}
+.svc-new{display:inline-block;background:var(--gold);color:#2A2205;font-size:0.66rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:99px;margin-left:8px;vertical-align:middle}
 .farm-banner .tool-banner-inner{background:linear-gradient(135deg,var(--dark2),var(--g1));border-color:transparent;color:#fff}
 .farm-banner .tool-banner-tag{background:var(--gold);color:#2A2205}
 .farm-banner .tool-banner-text h3{color:#fff}
@@ -289,7 +289,7 @@ nav.scrolled .hamburger span{background:var(--g1)}
 .carbon-section{background:var(--dark);color:white;overflow:hidden}
 .carbon-glow{
   position:absolute;width:700px;height:700px;border-radius:50%;
-  background:radial-gradient(circle,rgba(67,160,71,.1),transparent 70%);
+  background:radial-gradient(circle,rgba(46,125,50,.1),transparent 70%);
   right:-200px;top:-150px;pointer-events:none;
 }
 .carbon-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;position:relative;z-index:2}
@@ -304,7 +304,7 @@ nav.scrolled .hamburger span{background:var(--g1)}
 .step-content p{color:rgba(255,255,255,.52);font-size:0.86rem;line-height:1.62}
 /* carbon panel */
 .carbon-panel{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:var(--r);padding:36px}
-.big-num{font-family:'Playfair Display',serif;font-size:3.6rem;font-weight:900;color:var(--g4);line-height:1}
+.big-num{font-family:'Playfair Display',serif;font-size:3.6rem;font-weight:700;color:var(--g4);line-height:1}
 .big-label{color:rgba(255,255,255,.52);font-size:0.88rem;margin:10px 0 28px;line-height:1.55}
 /* progress bar animation */
 .carbon-bar-wrap{margin-bottom:22px}
@@ -314,7 +314,7 @@ nav.scrolled .hamburger span{background:var(--g1)}
 .carbon-mini{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px}
 .c-mini{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:18px;transition:.25s}
 .c-mini:hover{background:rgba(255,255,255,.1)}
-.c-mini .cn{font-size:1.5rem;font-weight:800;color:var(--gold);margin-bottom:4px}
+.c-mini .cn{font-size:1.5rem;font-weight:700;color:var(--gold);margin-bottom:4px}
 .c-mini .cl{font-size:0.76rem;color:rgba(255,255,255,.45);line-height:1.4}
 
 /* ══════ PROCESS ══════ */
@@ -335,7 +335,7 @@ nav.scrolled .hamburger span{background:var(--g1)}
   background:white;border:2.5px solid var(--g3);
   display:flex;align-items:center;justify-content:center;
   margin:0 auto 22px;font-size:1.8rem;
-  box-shadow:0 4px 22px rgba(67,160,71,.18);transition:.3s;cursor:default;
+  box-shadow:0 4px 22px rgba(46,125,50,.18);transition:.3s;cursor:default;
 }
 .p-step:hover .p-circle{background:var(--g1);border-color:var(--g1);transform:scale(1.1);box-shadow:0 8px 30px rgba(27,94,32,.3)}
 .p-step h4{font-size:0.96rem;font-weight:700;color:var(--g1);margin-bottom:8px}
@@ -375,7 +375,7 @@ nav.scrolled .hamburger span{background:var(--g1)}
   width:56px;height:56px;border-radius:50%;
   background:linear-gradient(135deg,var(--g3),var(--gold));
   display:flex;align-items:center;justify-content:center;
-  font-weight:900;color:#fff;font-size:1.3rem;flex-shrink:0;
+  font-weight:700;color:#fff;font-size:1.3rem;flex-shrink:0;
   border:2px solid rgba(200,168,75,.35);
 }
 .team-name{font-size:1.05rem;font-weight:700;color:#fff;margin-bottom:4px}
@@ -463,7 +463,7 @@ nav.scrolled .hamburger span{background:var(--g1)}
 .contact-section{background:var(--g1);color:white;overflow:hidden}
 .contact-glow{
   position:absolute;inset:0;
-  background:radial-gradient(circle at 65% 40%,rgba(67,160,71,.18),transparent 55%);
+  background:radial-gradient(circle at 65% 40%,rgba(46,125,50,.18),transparent 55%);
   pointer-events:none;
 }
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start;position:relative;z-index:2}
@@ -491,7 +491,7 @@ nav.scrolled .hamburger span{background:var(--g1)}
   font-size:0.91rem;font-family:'Inter',sans-serif;color:var(--text);
   background:var(--bg);transition:.2s;outline:none;
 }
-.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--g3);background:white;box-shadow:0 0 0 3px rgba(67,160,71,.1)}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--g3);background:white;box-shadow:0 0 0 3px rgba(46,125,50,.1)}
 .form-group textarea{resize:vertical;min-height:96px}
 .btn-submit{
   width:100%;padding:15px;background:var(--g1);color:white;
@@ -645,7 +645,7 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
 .sanchay-inner .sb-brand{display:flex;align-items:center;gap:12px;margin-bottom:18px}
 .sanchay-inner .sb-mark{width:48px;height:48px;border-radius:14px;background:#23864A;display:grid;place-items:center;font-size:1.6rem;font-weight:700;color:#fff;position:relative}
 .sanchay-inner .sb-mark::after{content:"";position:absolute;right:8px;top:8px;width:10px;height:7px;background:#A6D65A;border-radius:10px 0 10px 0}
-.sanchay-inner .sb-tag{font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#A6D65A}
+.sanchay-inner .sb-tag{font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#A6D65A}
 .sanchay-inner h2{font-family:'Playfair Display',serif;font-size:clamp(1.9rem,3.6vw,2.7rem);line-height:1.12;margin-bottom:14px;color:#fff}
 .sanchay-inner p{color:rgba(255,255,255,.82);font-size:1.02rem;margin-bottom:22px;max-width:520px}
 .sanchay-inner .sb-btns{display:flex;flex-wrap:wrap;gap:12px}
@@ -664,46 +664,12 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
 @media(max-width:480px){.sb-flows{grid-template-columns:1fr}}
 
 </style>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 
 <!-- ════ NAV ════ -->
-<nav id="navbar" class="top">
-<div class="container nav-inner">
-  <a href="#home" class="logo">
-     <img src="assets/logo-wordmark.png" alt="Mujanti Logo" style="height: 52px; max-width: 230px; object-fit: contain;">
-  </a>
-  <div class="nav-links">
-    <a href="#services">Services</a>
-    <a href="sanchay.html">Sanchay</a>
-    <a href="#carbon">Carbon Credits</a>
-    <a href="#team">Our Team</a>
-    <a href="#projects">Projects</a>
-    <a href="#media">Media</a>
-    <a href="farm-visits/index.html">Farm Visits</a>
-    <a href="knowledge/index.html">Knowledge Hub</a>
-    <a href="tools/index.html">Tools</a>
-    <a href="#faq">FAQ</a>
-    <a href="#contact">Contact</a>
-  </div>
-  <a href="#contact" class="nav-cta">Book Free Consultation</a>
-  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
-    <span></span><span></span><span></span>
-  </div>
-</div>
-</nav>
-<div class="mobile-menu" id="mobileMenu">
-  <a href="#services" onclick="closeMenu()">Services</a>
-  <a href="sanchay.html" onclick="closeMenu()">Sanchay app</a>
-  <a href="#carbon" onclick="closeMenu()">Carbon Credits</a>
-  <a href="#projects" onclick="closeMenu()">Projects</a>
-  <a href="#media" onclick="closeMenu()">Media</a>
-  <a href="farm-visits/index.html" onclick="closeMenu()">Farm Visits</a>
-  <a href="knowledge/index.html" onclick="closeMenu()">Knowledge Hub</a>
-  <a href="tools/index.html" onclick="closeMenu()">Free Tools</a>
-  <a href="#faq" onclick="closeMenu()">FAQ</a>
-  <a href="#contact" onclick="closeMenu()">Contact</a>
-</div>
+<div class="mj-header" role="banner"><div class="mj-in"><a class="mj-logo" href="index.html"><img src="assets/logo-wordmark.png" alt="Mujanti" width="83" height="38"></a><div class="mj-links" role="navigation" aria-label="Main"><a href="index.html#services">Services</a><a href="sanchay.html">Sanchay</a><a href="farm-visits/index.html">Farm visits</a><a href="knowledge/index.html">Resources</a><a href="index.html#team">About</a></div><a class="mj-cta" href="enquire.html">Talk to us</a><details class="mj-menu"><summary>Menu</summary><div class="mj-drop"><a href="index.html#services">Services</a><a href="sanchay.html">Sanchay</a><a href="farm-visits/index.html">Farm visits</a><a href="knowledge/index.html">Resources</a><a href="index.html#team">About</a><a class="mj-cta" href="enquire.html">Talk to us</a></div></details></div></div>
 
 <!-- ════ HERO ════ -->
 <section class="hero" id="home">
@@ -713,16 +679,16 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
     <div class="fu">
       <div class="badge">
         <span class="badge-dot"></span>
-        Mentorship-Led · Vital Few Approach · Rural Development
+        Rural development · Karnataka
       </div>
-      <h1>Your <span class="gold">Strategic</span><br>Capacity Partner</h1>
-      <p class="hero-sub" style="font-size:1.2rem;font-weight:600;color:rgba(255,255,255,.85);margin-bottom:14px;">Driving precise, mentorship-led transitions for lasting rural development success.</p>
-      <p class="hero-sub">We mentor rural organisations through transitions by defining precise problem statements and targeting the vital few leverage points — driving NGO efficiency, clarifying startup challenges, and accelerating FPO growth.</p>
+      <h1>Farm evidence and FPO plans that hold up</h1>
+      <p class="hero-sub" style="font-size:1.2rem;font-weight:600;color:rgba(255,255,255,.85);margin-bottom:14px;">For FPOs, NGOs, CSR teams and coffee buyers.</p>
+      <p class="hero-sub">We survey farms, keep farm records and help farmer producer organisations plan their business. Every figure we report traces back to a farm visit, a photo or a GPS point.</p>
       <div class="hero-btns">
-        <a href="#contact" class="btn btn-white">Book Consultation →</a>
-        <a href="#projects" class="btn btn-ghost">View Impact Stories</a>
+        <a href="enquire.html" class="btn btn-white">Talk to us</a>
+        <a href="#services" class="btn btn-ghost">See what we do</a>
       </div>
-      <div class="hero-stats-row">
+      <div class="hero-stats-row" style="display:none" data-hidden="unverified, owner 12 Dec 2026">
         <div class="hstat"><div class="num" data-target="25" data-suffix="K+">0</div><div class="lbl">Farmers Connect</div></div>
         <div class="hstat"><div class="num" data-target="60" data-suffix="K+ Ha">0</div><div class="lbl">Regen Transition</div></div>
         <div class="hstat"><div class="num" data-target="10" data-suffix="+">0</div><div class="lbl">Strategic Partners</div></div>
@@ -730,7 +696,7 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
       </div>
     </div>
 
-    <div class="hero-card fu d2">
+    <div class="hero-card fu d2" style="display:none" data-hidden="unverified, owner 12 Dec 2026">
       <h3>Live Impact Snapshot</h3>
       <div class="impact-grid">
         <div class="istat"><div class="n">25K+</div><div class="l">Farmers Connect</div><div style="font-size:0.68rem;color:rgba(255,255,255,0.45);margin-top:3px">The Ground Network</div></div>
@@ -744,29 +710,6 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
   <div class="scroll-down"><div class="scroll-arrow"></div>SCROLL</div>
 </section>
 
-<!-- ════ TICKER ════ -->
-<div class="ticker-wrap" aria-hidden="true">
-  <div class="ticker-track">
-    <span class="ticker-item">Strategic Capacity Building</span>
-    <span class="ticker-item">FPO & Farmer Empowerment</span>
-    <span class="ticker-item">Carbon Credit Consulting</span>
-    <span class="ticker-item">Regenerative Agriculture</span>
-    <span class="ticker-item">Digital Agriculture & Transformation</span>
-    <span class="ticker-item">Impact Assessment & Storytelling</span>
-     <span class="ticker-item">Leadership Bootcamps</span>
-    <span class="ticker-item">Environmental, Social & Governance</span>
-    <span class="ticker-item">Mentorship-Led Transitions</span>
-    <span class="ticker-item">Strategic Capacity Building</span>
-    <span class="ticker-item">FPO & Farmer Empowerment</span>
-    <span class="ticker-item">Carbon Credit Consulting</span>
-    <span class="ticker-item">Regenerative Agriculture</span>
-    <span class="ticker-item">Digital Agriculture & Transformation</span>
-    <span class="ticker-item">Impact Assessment & Storytelling</span>
-    <span class="ticker-item">Leadership Bootcamps</span>
-    <span class="ticker-item">Environmental, Social & Governance</span>
-    <span class="ticker-item">Mentorship-Led Transitions</span>
-  </div>
-</div>
 
 <!-- ════ PROBLEM / STORY ════ -->
 <section class="story-section" id="story">
@@ -808,7 +751,7 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
 <div class="container">
   <div class="section-head fu">
     <span>Services</span>
-    <h2>Driving precise, mentorship-led transitions for lasting rural development success</h2>
+    <h2>What we do</h2>
     <p>Designed for FPOs, NGOs, sustainability startups, climate initiatives, grant organisations and CSR programs across India.</p>
   </div>
   <div class="services-grid" id="services-container">
@@ -873,7 +816,7 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
       </div>
     </div>
     <div class="fu d2">
-      <div class="carbon-panel">
+      <div class="carbon-panel" style="display:none" data-hidden="unverified, owner 12 Dec 2026">
         <div class="big-num">₹18K–35K</div>
         <div class="big-label">Estimated annual carbon income per hectare for verified agroforestry and soil carbon projects in India</div>
         <div class="carbon-bar-wrap">
@@ -927,8 +870,8 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
 <section class="team-section" id="team">
 <div class="container">
   <div class="section-head fu">
-    <span>The Architects of the Vital Few</span>
-    <h2>Our Team Brings a Balanced Mix of<br>Technical Mastery & Grassroots Pragmatism</h2>
+    <span>Team</span>
+    <h2>The people you will work with</h2>
     <p>A leadership team combining strategic systems thinking and on-the-ground execution across India's rural development, agri-value chains, and digital transformation sectors.</p>
   </div>
   <div class="team-grid">
@@ -1018,7 +961,7 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
 </section>
 
 <!-- ════ CASE STUDIES ════ -->
-<section class="case-studies" id="projects">
+<section class="case-studies" id="projects" style="display:none" data-hidden="unverified, owner 12 Dec 2026">
 <div class="container">
   <div class="section-head fu">
     <span>Case Studies</span>
@@ -1064,7 +1007,7 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
 </section>
 
 <!-- ════ TESTIMONIALS ════ -->
-<section class="testimonials" id="stories">
+<section class="testimonials" id="stories" style="display:none" data-hidden="unverified, owner 12 Dec 2026">
 <div class="container">
   <div class="section-head centered fu">
     <span>Farmer Stories</span>
@@ -1181,14 +1124,6 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
   </div>
 </section>
 
-<!-- ════ CTA BAND ════ -->
-<section class="cta-band">
-<div class="container">
-  <h2>Build a Future-Ready Sustainability Platform</h2>
-  <p>Move beyond a traditional consulting website. Create a cinematic ecosystem combining sustainability intelligence, impact storytelling, media visibility and digital transformation — all in one integrated platform.</p>
-  <a href="#contact" class="btn btn-white">Schedule a Strategic Consultation →</a>
-</div>
-</section>
 
 <!-- ════ NEWSLETTER ════ -->
 <div class="newsletter-row">
@@ -1210,14 +1145,7 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
         <img src="assets/logo-wordmark.png" alt="Mujanti Logo" style="height: 52px; max-width: 230px; object-fit: contain;">
       </a>
       <p>Mujanti's dedicated FPO services, carbon credit consulting, and sustainability media platform. Every farmer deserves access to the systems, knowledge, and markets to thrive.</p>
-      <div class="footer-social">
-        <a href="#" class="social-btn" title="YouTube">▶</a>
-        <a href="#" class="social-btn" title="LinkedIn">in</a>
-        <a href="#" class="social-btn" title="Instagram">📷</a>
-        <a href="#" class="social-btn" title="Facebook">f</a>
-        <a href="#" class="social-btn" title="WhatsApp">💬</a>
-      </div>
-    </div>
+          </div>
     <div class="footer-col">
       <h4>Capabilities</h4>
       <ul>
@@ -1256,7 +1184,7 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
     </div>
   </div>
   <div class="footer-bottom">
-    <p>© 2025 Mujanti Services Pvt. Ltd. · All rights reserved · India</p>
+    <p>© 2026 Mujanti Services Pvt. Ltd. · All rights reserved · India</p>
     <div class="footer-legal">
       <a href="terms.html">Terms &amp; Conditions</a>
       <a href="privacy.html">Privacy Policy</a>
