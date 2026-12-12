@@ -17,6 +17,7 @@
     'fpo-plan': { name: 'FPO business plan with Board and CEO training', interest: 'TRAINING' },
     'coffee-eudr': { name: 'Coffee climate and EUDR readiness', interest: 'OTHER' },
     'field-evidence': { name: 'Field evidence and impact reports', interest: 'SURVEY' },
+    'sanchay': { name: 'Sanchay app for our FPO', interest: 'OTHER' },
     'other': { name: 'Something else', interest: 'OTHER' }
   };
 

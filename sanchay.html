@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sanchay: farm money diary and FPO office for coffee | Mujanti</title>
+<meta name="description" content="Sanchay is a Kannada-first farm money diary for coffee growers, with an office for their FPO: inputs, sale slips, payments, loan files and season reports in one place. Free pilot with one coffee FPO planned for January 2027.">
+<link rel="canonical" href="https://mujanti.com/sanchay.html">
+<meta property="og:title" content="Sanchay: the coffee season, rupee by rupee">
+<meta property="og:description" content="A farm money diary for coffee growers and an office for their FPO. Kannada first, works offline, the farmer confirms every entry.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mujanti.com/sanchay.html">
+<meta property="og:image" content="https://mujanti.com/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700&family=Noto+Sans+Kannada:wght@600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Sanchay","applicationCategory":"FinanceApplication","operatingSystem":"Web, Android (planned)","description":"Farm money diary for coffee growers and an office for their FPO, Kannada first.","url":"https://mujanti.com/sanchay.html","publisher":{"@type":"Organization","name":"Mujanti Services Pvt. Ltd.","url":"https://mujanti.com/"}}</script>
+<style>
+  :root{
+    --g1:#1B5E20; --s1:#1F7A45; --s2:#23864A; --lime:#A6D65A; --leaf:#E6F6D3;
+    --bg:#F4FAF5; --ink:#1A2B1E; --muted:#4E6B57; --line:#DCE8DE; --card:#fff;
+    --soon:#FFF3D6; --soon-ink:#7A5A00; --plan:#EEF1F4; --plan-ink:#4A5563;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px}
+  a{color:var(--s1)}
+  img{max-width:100%;display:block}
+  .wrap{width:90%;max-width:1160px;margin:0 auto}
+  [id]{scroll-margin-top:84px}
+
+  /* nav */
+  nav{background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:68px;gap:16px}
+  .logo{font-size:1.3rem;font-weight:800;color:var(--g1);text-decoration:none}
+  .logo span{color:#43A047}
+  .navlinks{display:flex;gap:22px;align-items:center;font-size:.92rem;font-weight:600}
+  .navlinks a{text-decoration:none;color:var(--muted);white-space:nowrap}
+  .navlinks a.cta{background:var(--s1);color:#fff;padding:9px 16px;border-radius:99px}
+  @media (max-width:760px){.navlinks a:not(.cta){display:none}.navlinks a.cta{padding:8px 14px}}
+
+  /* hero */
+  .hero{background:linear-gradient(150deg,#0D2B17 0%,#14532D 55%,#1F7A45 100%);color:#fff;padding:72px 0 84px;overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+  .brand{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+  .brand-mark{width:56px;height:56px;border-radius:16px;background:var(--s2);display:grid;place-items:center;font-family:'Noto Sans Kannada',sans-serif;font-size:1.9rem;color:#fff;position:relative;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+  .brand-mark::after{content:"";position:absolute;right:9px;top:9px;width:12px;height:8px;background:var(--lime);border-radius:12px 0 12px 0}
+  .brand-name{font-weight:800;font-size:1.25rem;letter-spacing:.01em}
+  .brand-name small{display:block;font-weight:500;font-size:.85rem;opacity:.75}
+  .hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.3rem,5.2vw,3.6rem);line-height:1.08;margin-bottom:18px}
+  .hero h1 em{font-style:normal;color:var(--lime)}
+  .hero p.lead{font-size:1.12rem;color:rgba(255,255,255,.86);max-width:560px;margin-bottom:28px}
+  .btns{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+  .btn{display:inline-block;padding:13px 22px;border-radius:99px;font-weight:700;text-decoration:none;font-size:.97rem}
+  .btn-lime{background:var(--lime);color:#123D20}
+  .btn-ghost{border:1.5px solid rgba(255,255,255,.5);color:#fff}
+  .status-pill{display:inline-flex;gap:10px;align-items:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);padding:8px 14px;border-radius:99px;font-size:.86rem;color:rgba(255,255,255,.9)}
+  .status-pill b{width:8px;height:8px;border-radius:50%;background:#F5C04A;display:inline-block}
+
+  /* phone illustration */
+  .phone{width:280px;margin:0 auto;background:#0A1A0F;border-radius:38px;padding:12px;box-shadow:0 30px 70px rgba(0,0,0,.45);transform:rotate(2deg)}
+  .screen{background:#F7FBF3;border-radius:28px;overflow:hidden;color:var(--ink)}
+  .scr-top{background:var(--s2);color:#fff;padding:18px 18px 16px}
+  .scr-top small{opacity:.8;font-size:.72rem}
+  .scr-top .bal{font-size:1.5rem;font-weight:800;margin-top:2px}
+  .scr-top .row{display:flex;justify-content:space-between;font-size:.72rem;margin-top:8px;opacity:.9}
+  .scr-tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:14px}
+  .scr-tile{background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px;display:flex;align-items:center;gap:8px;font-size:.78rem;font-weight:700}
+  .scr-tile img{width:34px;height:34px}
+  .scr-speak{margin:0 14px 16px;background:var(--s1);color:#fff;border-radius:99px;padding:11px;text-align:center;font-size:.82rem;font-weight:700}
+  .illus-note{text-align:center;font-size:.75rem;color:rgba(255,255,255,.6);margin-top:14px}
+  @media (max-width:900px){.hero .wrap{grid-template-columns:1fr}.phone{transform:none}}
+
+  section{padding:84px 0}
+  .kicker{font-size:.8rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#43A047;margin-bottom:10px}
+  h2{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3.6vw,2.5rem);line-height:1.15;color:var(--g1);margin-bottom:14px}
+  .sub{color:var(--muted);max-width:680px;font-size:1.04rem}
+  .head{margin-bottom:40px}
+
+  /* audiences */
+  .aud-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .aud{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;text-align:left;font:inherit;color:inherit;cursor:pointer;transition:border-color .2s,box-shadow .2s,transform .2s}
+  .aud:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(27,94,32,.1)}
+  .aud[aria-pressed="true"]{border-color:var(--s1);box-shadow:0 0 0 2px var(--s1) inset}
+  .aud img{width:48px;height:48px;margin-bottom:12px}
+  .aud h3{font-size:1.05rem;margin-bottom:6px;color:var(--g1)}
+  .aud p{font-size:.92rem;color:var(--muted)}
+  .aud .go{display:block;margin-top:12px;font-size:.85rem;font-weight:700;color:var(--s1)}
+  @media (max-width:900px){.aud-grid{grid-template-columns:1fr 1fr}}
+  @media (max-width:520px){.aud-grid{grid-template-columns:1fr}}
+
+  /* season strip */
+  .season{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .strip{display:grid;grid-template-columns:repeat(5,1fr);gap:0;position:relative;margin-top:10px}
+  .stage{padding:0 14px 0 0;position:relative}
+  .stage .dot{width:14px;height:14px;border-radius:50%;background:var(--s2);border:3px solid var(--leaf);position:relative;z-index:1;margin-bottom:14px}
+  .strip::before{content:"";position:absolute;left:7px;right:0;top:6px;height:2px;background:linear-gradient(90deg,var(--s2),var(--lime))}
+  .stage .when{font-size:.78rem;font-weight:800;color:#43A047;text-transform:uppercase;letter-spacing:.05em}
+  .stage h3{font-size:1.02rem;color:var(--g1);margin:2px 0 8px}
+  .stage ul{list-style:none;font-size:.88rem;color:var(--muted)}
+  .stage li{display:flex;gap:6px;align-items:baseline;margin-bottom:4px}
+  .stage li i{font-style:normal;width:8px;height:8px;border-radius:50%;flex:none;transform:translateY(-1px)}
+  .i-live{background:var(--s2)} .i-soon{background:#E0A82E} .i-plan{background:#A0AAB5}
+  .always{margin-top:28px;background:var(--leaf);border-radius:14px;padding:14px 18px;font-size:.92rem;color:#244B2F}
+  @media (max-width:900px){.strip{grid-template-columns:1fr;gap:18px}.strip::before{left:6px;right:auto;top:0;bottom:0;width:2px;height:auto}.stage{padding-left:30px}.stage .dot{position:absolute;left:0;top:2px}}
+
+  /* legend + filters */
+  .bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;align-items:center;margin-bottom:22px}
+  .filters{display:flex;flex-wrap:wrap;gap:8px}
+  .filters button{font:600 .88rem 'Inter',sans-serif;border:1px solid var(--line);background:#fff;color:var(--muted);padding:8px 14px;border-radius:99px;cursor:pointer}
+  .filters button[aria-pressed="true"]{background:var(--g1);border-color:var(--g1);color:#fff}
+  .legend{display:flex;gap:14px;font-size:.82rem;color:var(--muted);flex-wrap:wrap}
+  .legend span{display:inline-flex;gap:6px;align-items:center}
+
+  /* workflow cards */
+  .wf-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .wf{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px;display:flex;flex-direction:column}
+  .wf[hidden]{display:none}
+  .wf-top{display:flex;gap:14px;align-items:flex-start;margin-bottom:12px}
+  .wf-top img{width:52px;height:52px;flex:none}
+  .wf h3{font-size:1.06rem;color:var(--g1);line-height:1.3}
+  .chip{display:inline-block;font-size:.72rem;font-weight:800;padding:3px 9px;border-radius:99px;margin-top:6px;letter-spacing:.02em}
+  .chip.live{background:var(--leaf);color:var(--s1)}
+  .chip.soon{background:var(--soon);color:var(--soon-ink)}
+  .chip.plan{background:var(--plan);color:var(--plan-ink)}
+  .flow{list-style:none;border-left:2px solid var(--line);margin:4px 0 0 6px;padding-left:14px;font-size:.9rem;color:var(--muted)}
+  .flow li{position:relative;margin-bottom:9px}
+  .flow li::before{content:"";position:absolute;left:-20px;top:7px;width:10px;height:10px;border-radius:50%;background:#fff;border:2px solid var(--s2)}
+  .flow b{color:var(--ink);font-weight:700}
+  .wf .out{margin-top:auto;padding-top:12px;border-top:1px dashed var(--line);font-size:.86rem;color:#2C5236}
+  .wf .out a{font-weight:700}
+  @media (max-width:980px){.wf-grid{grid-template-columns:1fr 1fr}}
+  @media (max-width:620px){.wf-grid{grid-template-columns:1fr}}
+
+  /* connect diagram */
+  .connect{background:#0F2A18;color:#fff}
+  .connect h2{color:#fff} .connect .sub{color:rgba(255,255,255,.72)} .connect .kicker{color:var(--lime)}
+  .diagram{display:grid;grid-template-columns:1fr 64px 1fr 64px 1fr;align-items:center;gap:0}
+  .node{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:20px;padding:20px}
+  .node.hub{background:var(--s2);border-color:var(--s2)}
+  .node img{width:44px;height:44px;margin-bottom:10px}
+  .node h3{font-size:1.05rem;margin-bottom:6px}
+  .node ul{list-style:none;font-size:.88rem;color:rgba(255,255,255,.8)}
+  .node li{margin-bottom:4px}
+  .node li.soon::after{content:" · coming";color:#F5C04A;font-weight:700}
+  .stack{display:grid;gap:12px}
+  .stack .node{padding:14px 16px;display:grid;grid-template-columns:38px 1fr;gap:12px;align-items:center}
+  .stack .node img{width:38px;height:38px;margin:0}
+  .stack .node h3{font-size:.95rem;margin:0}
+  .stack .node p{font-size:.82rem;color:rgba(255,255,255,.75)}
+  .arrow{height:2px;background:var(--lime);position:relative;margin:0 8px}
+  .arrow::after{content:"";position:absolute;right:-2px;top:-5px;border-left:9px solid var(--lime);border-top:6px solid transparent;border-bottom:6px solid transparent}
+  .diagram-note{margin-top:22px;font-size:.88rem;color:rgba(255,255,255,.7)}
+  @media (max-width:900px){.diagram{grid-template-columns:1fr}.arrow{width:2px;height:34px;margin:6px auto}.arrow::after{right:-5px;top:auto;bottom:-2px;border-top:9px solid var(--lime);border-left:6px solid transparent;border-right:6px solid transparent;border-bottom:0}}
+
+  /* promises */
+  .promise-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .promise{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}
+  .promise img{width:40px;height:40px;margin-bottom:10px}
+  .promise h3{font-size:1rem;color:var(--g1);margin-bottom:4px}
+  .promise p{font-size:.9rem;color:var(--muted)}
+  @media (max-width:900px){.promise-grid{grid-template-columns:1fr 1fr}}
+  @media (max-width:520px){.promise-grid{grid-template-columns:1fr}}
+
+  /* plans */
+  .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .plan{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column}
+  .plan.feature{border:2px solid var(--s1)}
+  .plan .who{font-size:.8rem;font-weight:800;color:#43A047;text-transform:uppercase;letter-spacing:.06em}
+  .plan h3{font-size:1.25rem;color:var(--g1);margin:4px 0 2px}
+  .plan .price{font-size:1.7rem;font-weight:800;color:var(--ink);margin:6px 0 12px}
+  .plan .price small{font-size:.85rem;font-weight:600;color:var(--muted)}
+  .plan ul{font-size:.92rem;color:var(--muted);padding-left:18px;margin-bottom:16px}
+  .plan li{margin-bottom:5px}
+  .plan .foot{margin-top:auto;font-size:.82rem;color:var(--muted)}
+  @media (max-width:900px){.plans{grid-template-columns:1fr}}
+
+  /* fit */
+  .fit{background:#fff;border-top:1px solid var(--line)}
+  .fit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .fit-card{display:block;text-decoration:none;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:22px}
+  .fit-card:hover{border-color:var(--s1)}
+  .fit-card .for{font-size:.78rem;font-weight:800;color:#43A047;text-transform:uppercase;letter-spacing:.05em}
+  .fit-card h3{font-size:1.02rem;color:var(--g1);margin:6px 0}
+  .fit-card p{font-size:.9rem;color:var(--muted)}
+  .fit-card .go{display:block;margin-top:10px;font-weight:700;color:var(--s1);font-size:.88rem}
+  @media (max-width:900px){.fit-grid{grid-template-columns:1fr}}
+
+  /* honest status + ask */
+  .honest{background:var(--soon);border-radius:18px;padding:22px 24px;color:#4D3A00;font-size:.95rem;margin-bottom:40px}
+  .honest h3{font-size:1.02rem;margin-bottom:6px;color:#4D3A00}
+  .honest ul{padding-left:18px} .honest li{margin-bottom:4px}
+  .ask{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+  @media (max-width:900px){.ask{grid-template-columns:1fr}}
+
+  .eq-form{background:#fff;border-radius:16px;padding:22px 22px 14px;border:1px solid var(--line)}
+  .eq-field{margin-bottom:14px}
+  .eq-field label{display:block;font-size:.88rem;font-weight:600;color:var(--g1);margin-bottom:4px}
+  .eq-field input,.eq-field select,.eq-field textarea{width:100%;padding:11px 12px;border:1px solid #BFD3C3;border-radius:8px;font:inherit;background:#fff;color:var(--ink)}
+  .eq-field input:focus,.eq-field select:focus,.eq-field textarea:focus{outline:2px solid #43A047;outline-offset:1px;border-color:#43A047}
+  .eq-hint,.eq-small{font-size:.83rem;color:var(--muted);margin-top:4px}
+  .eq-trap{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+  .eq-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-top:6px}
+  .eq-send{background:var(--g1);color:#fff;border:0;border-radius:8px;padding:12px 20px;font:600 .95rem 'Inter',sans-serif;cursor:pointer}
+  .eq-send:hover{background:#174f1b}.eq-send:disabled{opacity:.6;cursor:default}
+  .eq-wa{font-weight:600}
+  .eq-msg{margin:12px 0 4px;font-weight:600}.eq-err{color:#9B2C2C}.eq-ok{color:var(--g1);font-size:1.02rem}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 40px;text-align:center;font-size:.83rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a href="index.html" class="logo">🌾 <span>Mujanti</span></a>
+    <div class="navlinks">
+      <a href="#workflows">Workflows</a>
+      <a href="#connect">How it connects</a>
+      <a href="#plans">Plans</a>
+      <a href="index.html" class="back">← Back to site</a>
+      <a href="#ask" class="cta">Join the pilot</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">ಸ</div>
+        <div class="brand-name">Sanchay <small>ಸಂಚಯ · by Mujanti</small></div>
+      </div>
+      <h1>The coffee season, <em>rupee by rupee.</em></h1>
+      <p class="lead">A farm money diary for coffee growers, and an office for their FPO. Farmers speak or type what happened, in Kannada or English. The FPO sees orders, slips and dues without a register.</p>
+      <div class="btns">
+        <a href="#ask" class="btn btn-lime">Bring Sanchay to your FPO</a>
+        <a href="#workflows" class="btn btn-ghost">See the workflows</a>
+      </div>
+      <span class="status-pill"><b></b>Free pilot with one coffee FPO planned for January 2027</span>
+    </div>
+    <div aria-hidden="true">
+      <div class="phone">
+        <div class="screen">
+          <div class="scr-top">
+            <small>This season</small>
+            <div class="bal" style="font-size:1.15rem">Where the money went</div>
+            <div class="row"><span>Money in</span><span>Money out</span><span>Udari</span></div>
+          </div>
+          <div class="scr-tiles">
+            <div class="scr-tile"><img src="assets/sanchay/diary.svg" alt="">Diary</div>
+            <div class="scr-tile"><img src="assets/sanchay/udari.svg" alt="">Udari</div>
+            <div class="scr-tile"><img src="assets/sanchay/inputs_bag.svg" alt="">Inputs</div>
+            <div class="scr-tile"><img src="assets/sanchay/report.svg" alt="">Report</div>
+          </div>
+          <div class="scr-speak">Speak what happened</div>
+        </div>
+      </div>
+      <p class="illus-note">Illustration of the home screen, not a real farm</p>
+    </div>
+  </div>
+</header>
+
+<section id="who">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Who it is for</p>
+      <h2>One record, four people who need it</h2>
+      <p class="sub">The farmer keeps the diary. The FPO runs its office on the same records. Buyers, banks and input companies get what the farmer chooses to share. Pick one to see its workflows.</p>
+    </div>
+    <div class="aud-grid" role="group" aria-label="Show workflows for">
+      <button class="aud" data-aud="farmer" aria-pressed="false">
+        <img src="assets/sanchay/farm.svg" alt="">
+        <h3>Coffee growers</h3>
+        <p>Know what the season cost, who owes you, and what each kilo earned.</p>
+        <span class="go">See workflows →</span>
+      </button>
+      <button class="aud" data-aud="fpo" aria-pressed="false">
+        <img src="assets/sanchay/fpo.svg" alt="">
+        <h3>FPO offices</h3>
+        <p>Run member shares, input orders, procurement slips, payments and meetings in one place.</p>
+        <span class="go">See workflows →</span>
+      </button>
+      <button class="aud" data-aud="exporter" aria-pressed="false">
+        <img src="assets/sanchay/truck.svg" alt="">
+        <h3>Exporters and buyers</h3>
+        <p>Plot records for EUDR and lot records from the FPO, kept up through the year.</p>
+        <span class="go">See workflows →</span>
+      </button>
+      <button class="aud" data-aud="inputs" aria-pressed="false">
+        <img src="assets/sanchay/store.svg" alt="">
+        <h3>Input companies</h3>
+        <p>Pooled demand from FPO members before the season, instead of door-to-door sales.</p>
+        <span class="go">See workflows →</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="season" id="season">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">The coffee year in Sanchay</p>
+      <h2>Built around the season, not a spreadsheet</h2>
+      <p class="sub">Each stage of the Karnataka coffee year has its own job in the app. Months are typical for Chikkamagaluru, Hassan and Kodagu.</p>
+    </div>
+    <div class="strip">
+      <div class="stage"><div class="dot"></div><span class="when">Mar – Apr</span><h3>Blossom</h3>
+        <ul><li><i class="i-plan"></i>Blossom and irrigation log</li><li><i class="i-live"></i>Money diary</li></ul></div>
+      <div class="stage"><div class="dot"></div><span class="when">May – Oct</span><h3>Inputs and care</h3>
+        <ul><li><i class="i-live"></i>Input orders through the FPO</li><li><i class="i-live"></i>Spray and field-work log</li><li><i class="i-plan"></i>Coffee Board subsidy helper</li></ul></div>
+      <div class="stage"><div class="dot"></div><span class="when">Nov – Feb</span><h3>Picking</h3>
+        <ul><li><i class="i-soon"></i>Picker and labour book</li><li><i class="i-soon"></i>Village safety alerts</li></ul></div>
+      <div class="stage"><div class="dot"></div><span class="when">Jan – Apr</span><h3>Drying and sale</h3>
+        <ul><li><i class="i-live"></i>FPO slips and daily prices</li><li><i class="i-soon"></i>Sale check: moisture and out-turn</li><li><i class="i-soon"></i>EUDR plot record</li></ul></div>
+      <div class="stage"><div class="dot"></div><span class="when">Season end</span><h3>Report and loan</h3>
+        <ul><li><i class="i-live"></i>Season report, cost per kg</li><li><i class="i-live"></i>KCC loan file</li></ul></div>
+    </div>
+    <p class="always"><b>All year:</b> udari (credit given and taken), FPO notices and meetings, and asking the app about your own records.</p>
+  </div>
+</section>
+
+<section id="workflows">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Workflows</p>
+      <h2>What happens, step by step</h2>
+      <p class="sub">Each card shows who does what. We mark plainly what works in the app today and what is still being built.</p>
+    </div>
+    <div class="bar">
+      <div class="filters" role="group" aria-label="Filter workflows">
+        <button data-filter="all" aria-pressed="true">All</button>
+        <button data-filter="farmer" aria-pressed="false">Coffee growers</button>
+        <button data-filter="fpo" aria-pressed="false">FPO offices</button>
+        <button data-filter="exporter" aria-pressed="false">Exporters</button>
+        <button data-filter="inputs" aria-pressed="false">Input companies</button>
+      </div>
+      <div class="legend"><span><i class="i-live" style="width:9px;height:9px;border-radius:50%;display:inline-block"></i>In the app</span><span><i class="i-soon" style="width:9px;height:9px;border-radius:50%;display:inline-block"></i>Coming for the pilot</span><span><i class="i-plan" style="width:9px;height:9px;border-radius:50%;display:inline-block"></i>Planned</span></div>
+    </div>
+
+    <div class="wf-grid" id="wf-grid">
+      <article class="wf" data-for="farmer fpo">
+        <div class="wf-top"><img src="assets/sanchay/diary.svg" alt=""><div><h3>Money diary and udari</h3><span class="chip live">In the app</span></div></div>
+        <ol class="flow">
+          <li><b>Farmer</b> speaks or types: "gave Ramesh 2,000 for fertiliser".</li>
+          <li><b>Sanchay</b> shows a card with the amount, purpose and person.</li>
+          <li><b>Farmer</b> taps Yes. Nothing is saved until then.</li>
+        </ol>
+        <p class="out">You get: a season balance, who owes you and whom you owe, and a statement. Typed entries work offline.</p>
+      </article>
+
+      <article class="wf" data-for="farmer fpo inputs">
+        <div class="wf-top"><img src="assets/sanchay/inputs_bag.svg" alt=""><div><h3>Input orders through the FPO</h3><span class="chip live">In the app</span></div></div>
+        <ol class="flow">
+          <li><b>Farmer</b> lists the fertiliser and sprays needed this season.</li>
+          <li><b>FPO office</b> sees demand added up across members and takes supplier quotes.</li>
+          <li><b>FPO office</b> orders, receives stock, issues to members and tracks dues.</li>
+        </ol>
+        <p class="out">You get: one bulk order instead of many small ones, with every bag accounted for.</p>
+      </article>
+
+      <article class="wf" data-for="fpo exporter">
+        <div class="wf-top"><img src="assets/sanchay/receipt.svg" alt=""><div><h3>Procurement slips, sales and daily prices</h3><span class="chip live">In the app</span> <span class="chip soon">Farmer sale check: coming</span></div></div>
+        <ol class="flow">
+          <li><b>FPO office</b> records the day's price and each member's slip as coffee comes in.</li>
+          <li><b>FPO office</b> records sales to buyers and payments to members in the cash book.</li>
+          <li><b>Farmer</b> (coming) checks a slip's moisture, out-turn and bags before selling.</li>
+        </ol>
+        <p class="out">You get: what came in, from whom, at what price, and what is still to be paid.</p>
+      </article>
+
+      <article class="wf" data-for="farmer">
+        <div class="wf-top"><img src="assets/sanchay/report.svg" alt=""><div><h3>Season report and cost per kg</h3><span class="chip live">In the app</span></div></div>
+        <ol class="flow">
+          <li><b>Sanchay</b> adds up the diary, harvest and sales for the season.</li>
+          <li><b>Farmer</b> sees cost per kilo, margin and where the money went.</li>
+        </ol>
+        <p class="out">You get: a clear answer to "did this season pay?", worked out by fixed rules, not by AI.</p>
+      </article>
+
+      <article class="wf" data-for="farmer">
+        <div class="wf-top"><img src="assets/sanchay/loan_card.svg" alt=""><div><h3>KCC loan file</h3><span class="chip live">In the app</span></div></div>
+        <ol class="flow">
+          <li><b>Sanchay</b> builds a loan file from the farm profile and season records.</li>
+          <li><b>Farmer</b> shares it with the bank for a Kisan Credit Card loan or renewal.</li>
+        </ol>
+        <p class="out">You get: a file that shows the farm's real income and costs. Bank statement PDF is planned.</p>
+      </article>
+
+      <article class="wf" data-for="fpo farmer">
+        <div class="wf-top"><img src="assets/sanchay/members.svg" alt=""><div><h3>Members, shares, notices and meetings</h3><span class="chip live">In the app</span></div></div>
+        <ol class="flow">
+          <li><b>Farmer</b> joins the FPO in the app and chooses what to share with it.</li>
+          <li><b>FPO office</b> keeps shareholders, shares, meetings and a compliance calendar.</li>
+          <li><b>FPO office</b> sends notices that members see in the app.</li>
+        </ol>
+        <p class="out">You get: a member register and meeting record the board can show to NABARD or an auditor.</p>
+      </article>
+
+      <article class="wf" data-for="farmer fpo">
+        <div class="wf-top"><img src="assets/sanchay/sprayer.svg" alt=""><div><h3>Spray and field-work log</h3><span class="chip live">In the app</span></div></div>
+        <ol class="flow">
+          <li><b>Farmer</b> notes each spray, manure and field job with its cost.</li>
+          <li><b>FPO office</b> records its own field visits to members.</li>
+        </ol>
+        <p class="out">You get: a care history for each farm, ready for buyers who ask how the coffee was grown.</p>
+      </article>
+
+      <article class="wf" data-for="farmer">
+        <div class="wf-top"><img src="assets/sanchay/ask.svg" alt=""><div><h3>Ask your own records</h3><span class="chip live">In the app, typed</span></div></div>
+        <ol class="flow">
+          <li><b>Farmer</b> asks: "How much does Suresh owe me?" or "What did I spend on labour?"</li>
+          <li><b>Sanchay</b> answers from that farm's own records, in Kannada or English.</li>
+        </ol>
+        <p class="out">You get: an answer without scrolling screens. Asking by voice is coming.</p>
+      </article>
+
+      <article class="wf" data-for="farmer">
+        <div class="wf-top"><img src="assets/sanchay/picker.svg" alt=""><div><h3>Picker and labour book</h3><span class="chip soon">Coming for the pilot</span></div></div>
+        <ol class="flow">
+          <li><b>Farmer</b> says at day's end: "Lakshmi 3 baskets, Ravi 4".</li>
+          <li><b>Sanchay</b> lists each picker, the day's count and the wage due.</li>
+          <li><b>Farmer</b> confirms, and pays from the list.</li>
+        </ol>
+        <p class="out">You get: no more lost notebooks or wage disputes at the end of picking.</p>
+      </article>
+
+      <article class="wf" data-for="exporter farmer fpo">
+        <div class="wf-top"><img src="assets/sanchay/plot_map.svg" alt=""><div><h3>EUDR plot record</h3><span class="chip soon">Coming</span></div></div>
+        <ol class="flow">
+          <li><b>Farmer or field officer</b> records the plot boundary on a phone at the plot.</li>
+          <li><b>FPO office</b> links each lot of coffee to the plots it came from.</li>
+          <li><b>Exporter</b> receives the plot records for its due-diligence file.</li>
+        </ol>
+        <p class="out">Need it before then? Our field team does this today: <a href="coffee-eudr-readiness.html">Coffee climate and EUDR readiness</a>.</p>
+      </article>
+
+      <article class="wf" data-for="farmer fpo">
+        <div class="wf-top"><img src="assets/sanchay/elephant.svg" alt=""><div><h3>Village safety alerts</h3><span class="chip soon">Coming</span></div></div>
+        <ol class="flow">
+          <li><b>Farmer</b> reports an elephant or theft with one button.</li>
+          <li><b>Sanchay</b> passes it to the forest helpline and the FPO's duty person.</li>
+          <li><b>Pickers</b> working that farm get a call to stay clear.</li>
+        </ol>
+        <p class="out">Alerts are for the village, never a farmer's exact location.</p>
+      </article>
+
+      <article class="wf" data-for="farmer fpo">
+        <div class="wf-top"><img src="assets/sanchay/subsidy.svg" alt=""><div><h3>Coffee Board subsidy helper</h3><span class="chip plan">Planned</span></div></div>
+        <ol class="flow">
+          <li><b>Sanchay</b> shows which schemes the farm may qualify for.</li>
+          <li><b>Farmer</b> gets the papers ready from records already in the app.</li>
+        </ol>
+        <p class="out">Planned after the pilot, with the FPO office helping members apply.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="connect" id="connect">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">How it connects</p>
+      <h2>The farmer's diary feeds the FPO office</h2>
+      <p class="sub">Records start on the farmer's phone. The FPO sees what members share with it. Others get only what the farmer or FPO sends them.</p>
+    </div>
+    <div class="diagram">
+      <div class="node">
+        <img src="assets/sanchay/farm.svg" alt="">
+        <h3>Farmer's phone</h3>
+        <ul><li>Money diary and udari</li><li>Input needs</li><li>Spray and field work</li><li class="soon">Picker book</li></ul>
+      </div>
+      <div class="arrow" aria-hidden="true"></div>
+      <div class="node hub">
+        <img src="assets/sanchay/fpo.svg" alt="">
+        <h3>FPO office</h3>
+        <ul><li>Members and shares</li><li>Orders, stock and dues</li><li>Slips, sales and payments</li><li>Notices and meetings</li></ul>
+      </div>
+      <div class="arrow" aria-hidden="true"></div>
+      <div class="stack">
+        <div class="node"><img src="assets/sanchay/loan_card.svg" alt=""><div><h3>Banks</h3><p>KCC loan file, sent by the farmer</p></div></div>
+        <div class="node"><img src="assets/sanchay/store.svg" alt=""><div><h3>Input companies</h3><p>Pooled orders from the FPO</p></div></div>
+        <div class="node"><img src="assets/sanchay/truck.svg" alt=""><div><h3>Exporters</h3><p>Plot and lot records, coming</p></div></div>
+      </div>
+    </div>
+    <p class="diagram-note">Mujanti does not sell farmer data. Names, phone numbers and plot locations leave the app only when the farmer or the FPO sends them.</p>
+  </div>
+</section>
+
+<section id="promises">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Made for the people who use it</p>
+      <h2>Four things Sanchay will not compromise on</h2>
+    </div>
+    <div class="promise-grid">
+      <div class="promise"><img src="assets/sanchay/speak.svg" alt=""><h3>Kannada first</h3><p>Speak or type in Kannada, English or a mix of both. One language on screen at a time.</p></div>
+      <div class="promise"><img src="assets/sanchay/offline.svg" alt=""><h3>Works offline</h3><p>Typed entries save on the phone and send when the network returns. Voice needs a network for now.</p></div>
+      <div class="promise"><img src="assets/sanchay/lock.svg" alt=""><h3>You confirm every entry</h3><p>AI can suggest an entry. It never changes your books until you tap Yes.</p></div>
+      <div class="promise"><img src="assets/sanchay/scale.svg" alt=""><h3>Sums by rules, not AI</h3><p>Balances, totals and cost per kg are worked out by fixed rules you can check.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="plans" style="padding-top:20px">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Plans</p>
+      <h2>Free for farmers. FPOs and companies pay.</h2>
+      <p class="sub">The core diary stays free. The pilot FPO and its members pay nothing in the pilot.</p>
+    </div>
+    <div class="plans">
+      <div class="plan">
+        <span class="who">Coffee growers</span>
+        <h3>Diary</h3>
+        <div class="price">Free</div>
+        <ul><li>Money diary and udari</li><li>Input requests to your FPO</li><li>Spray and field-work log</li><li>Season report and KCC loan file</li></ul>
+        <p class="foot">Free for good, not a trial.</p>
+      </div>
+      <div class="plan feature">
+        <span class="who">Coffee growers</span>
+        <h3>Diary Plus</h3>
+        <div class="price">₹99 <small>a year · planned for 2027</small></div>
+        <ul><li>Picker book beyond 5 workers</li><li>Reports across several seasons</li><li>Bank statement PDF for loans</li><li>EUDR plot record</li><li>Help on the phone in Kannada</li></ul>
+        <p class="foot">Not on sale yet. We will switch it on after the pilot.</p>
+      </div>
+      <div class="plan">
+        <span class="who">FPOs, exporters, input companies</span>
+        <h3>Office and partners</h3>
+        <div class="price">Quote</div>
+        <ul><li>FPO office for members, orders, slips and payments</li><li>Plot and lot records for exporters</li><li>Pooled input orders for companies</li><li>Setup and training by our field team</li></ul>
+        <p class="foot">Depends on the number of members. Ask us below.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="fit" id="fit">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Where Sanchay fits</p>
+      <h2>Sanchay is the everyday tool. Our field teams build around it.</h2>
+      <p class="sub">Most FPOs start with one of our services. Sanchay keeps the records going after our team leaves.</p>
+    </div>
+    <div class="fit-grid">
+      <a class="fit-card" href="fpo-business-plan.html"><span class="for">FPO boards, CBBOs, NGOs</span><h3>FPO business plan with Board and CEO training</h3><p>The plan sets the targets. Sanchay's office records show each month how the FPO is doing against them.</p><span class="go">Read more →</span></a>
+      <a class="fit-card" href="coffee-eudr-readiness.html"><span class="for">Coffee exporters and programmes</span><h3>Coffee climate and EUDR readiness</h3><p>Our team records plots and a climate baseline now. Sanchay will keep those records up to date each season.</p><span class="go">Read more →</span></a>
+      <a class="fit-card" href="field-evidence.html"><span class="for">CSR and impact partners</span><h3>Field evidence and impact reports</h3><p>Surveys measure change at a point in time. Sanchay adds the farm's own year-round money records, with consent.</p><span class="go">Read more →</span></a>
+    </div>
+  </div>
+</section>
+
+<section id="ask">
+  <div class="wrap">
+    <div class="honest">
+      <h3>Where Sanchay stands today</h3>
+      <ul>
+        <li>The farmer app and FPO office work on the web. An Android app is being prepared.</li>
+        <li>No farmers use it yet. We are looking for one coffee FPO, about 100 members, for a free pilot planned for January 2027.</li>
+        <li>Cards above marked "Coming" or "Planned" are not in the app yet.</li>
+      </ul>
+    </div>
+    <div class="ask">
+      <div>
+        <p class="kicker">Join the pilot</p>
+        <h2>Bring Sanchay to your FPO</h2>
+        <p class="sub">Tell us about your FPO or company. We will call you within 2 working days and show you the app on a call or at your office.</p>
+      </div>
+      <div>
+        <form data-enquiry data-offer="sanchay" id="eq-form">
+          <noscript><p>Please write to <a href="mailto:ashok@mujanti.com">ashok@mujanti.com</a> or WhatsApp +91 94803 56357.</p></noscript>
+        </form>
+        <p class="eq-small">Prefer email? Write to <a href="mailto:ashok@mujanti.com">ashok@mujanti.com</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Mujanti Services Pvt. Ltd. · <a href="index.html">Home</a>
+  <div class="legal-links"><a href="terms.html">Terms &amp; Conditions</a> · <a href="privacy.html">Privacy Policy</a> · <a href="refund.html">Cancellation &amp; Refunds</a> · <a href="pricing.html">Pricing</a> · <a href="contact.html">Contact Us</a> · <a href="delivery.html">Delivery</a></div>
+</footer>
+
+<script>
+  (function () {
+    var cards = document.querySelectorAll('#wf-grid .wf');
+    var filterBtns = document.querySelectorAll('.filters button');
+    var audBtns = document.querySelectorAll('.aud');
+    function show(key) {
+      cards.forEach(function (c) { c.hidden = key !== 'all' && c.getAttribute('data-for').split(' ').indexOf(key) < 0; });
+      filterBtns.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-filter') === key ? 'true' : 'false'); });
+      audBtns.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-aud') === key ? 'true' : 'false'); });
+    }
+    audBtns.forEach(function (b) {
+      var k = b.getAttribute('data-aud'), n = 0;
+      cards.forEach(function (c) { if (c.getAttribute('data-for').split(' ').indexOf(k) >= 0) n++; });
+      b.querySelector('.go').textContent = n + (n === 1 ? ' workflow' : ' workflows') + ' →';
+    });
+    filterBtns.forEach(function (b) { b.addEventListener('click', function () { show(b.getAttribute('data-filter')); }); });
+    audBtns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        show(b.getAttribute('data-aud'));
+        document.getElementById('workflows').scrollIntoView({ behavior: 'smooth' });
+        try { window.MujantiTrack && window.MujantiTrack('sanchay-audience-' + b.getAttribute('data-aud')); } catch (e) {}
+      });
+    });
+  })();
+</script>
+<script src="assets/enquiry.js"></script>
+<script src="assets/analytics.js" defer></script>
+</body>
+</html>

@@ -639,6 +639,30 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
 .start-card p{font-size:.95rem;color:#3A5A44}
 .start-card .for{font-size:.78rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--g3)}
 .start-card .go{display:inline-block;margin-top:12px;font-weight:700;color:var(--g1)}
+/* ══════ SANCHAY PRODUCT BAND ══════ */
+.sanchay-band{padding:40px 0 96px}
+.sanchay-inner{background:linear-gradient(150deg,#0D2B17 0%,#14532D 55%,#1F7A45 100%);border-radius:var(--r);padding:56px;color:#fff;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;overflow:hidden}
+.sanchay-inner .sb-brand{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.sanchay-inner .sb-mark{width:48px;height:48px;border-radius:14px;background:#23864A;display:grid;place-items:center;font-size:1.6rem;font-weight:700;color:#fff;position:relative}
+.sanchay-inner .sb-mark::after{content:"";position:absolute;right:8px;top:8px;width:10px;height:7px;background:#A6D65A;border-radius:10px 0 10px 0}
+.sanchay-inner .sb-tag{font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#A6D65A}
+.sanchay-inner h2{font-family:'Playfair Display',serif;font-size:clamp(1.9rem,3.6vw,2.7rem);line-height:1.12;margin-bottom:14px;color:#fff}
+.sanchay-inner p{color:rgba(255,255,255,.82);font-size:1.02rem;margin-bottom:22px;max-width:520px}
+.sanchay-inner .sb-btns{display:flex;flex-wrap:wrap;gap:12px}
+.sanchay-inner .sb-btn{display:inline-block;padding:13px 22px;border-radius:99px;font-weight:700;font-size:.95rem}
+.sanchay-inner .sb-btn.main{background:#A6D65A;color:#123D20}
+.sanchay-inner .sb-btn.alt{border:1.5px solid rgba(255,255,255,.5);color:#fff}
+.sanchay-inner .sb-note{margin-top:16px;font-size:.82rem;color:rgba(255,255,255,.6)}
+.sb-flows{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.sb-flow{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:18px;padding:16px;display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center;color:#fff;transition:background .2s}
+.sb-flow:hover{background:rgba(255,255,255,.13)}
+.sb-flow img{width:44px;height:44px}
+.sb-flow b{display:block;font-size:.95rem;line-height:1.3}
+.sb-flow small{font-size:.78rem;color:rgba(255,255,255,.7)}
+.sb-flow small.soon{color:#F5C04A}
+@media(max-width:900px){.sanchay-inner{grid-template-columns:1fr;padding:36px 24px}}
+@media(max-width:480px){.sb-flows{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
@@ -651,6 +675,7 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
   </a>
   <div class="nav-links">
     <a href="#services">Services</a>
+    <a href="sanchay.html">Sanchay</a>
     <a href="#carbon">Carbon Credits</a>
     <a href="#team">Our Team</a>
     <a href="#projects">Projects</a>
@@ -669,6 +694,7 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
 </nav>
 <div class="mobile-menu" id="mobileMenu">
   <a href="#services" onclick="closeMenu()">Services</a>
+  <a href="sanchay.html" onclick="closeMenu()">Sanchay app</a>
   <a href="#carbon" onclick="closeMenu()">Carbon Credits</a>
   <a href="#projects" onclick="closeMenu()">Projects</a>
   <a href="#media" onclick="closeMenu()">Media</a>
@@ -789,6 +815,32 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
     
   </div>
 </div>
+</section>
+
+<!-- ════ SANCHAY ════ -->
+<section class="sanchay-band" id="sanchay">
+  <div class="container">
+    <div class="sanchay-inner">
+      <div>
+        <div class="sb-brand"><div class="sb-mark" aria-hidden="true">ಸ</div><span class="sb-tag">Our product · Sanchay</span></div>
+        <h2>The coffee season, rupee by rupee</h2>
+        <p>Sanchay is a farm money diary for coffee growers and an office for their FPO. Farmers speak or type in Kannada or English. The FPO runs orders, slips, payments and meetings on the same records.</p>
+        <div class="sb-btns">
+          <a href="sanchay.html#workflows" class="sb-btn main">See the workflows →</a>
+          <a href="sanchay.html#ask" class="sb-btn alt">Join the FPO pilot</a>
+        </div>
+        <p class="sb-note">Free for farmers. Pilot with one coffee FPO planned for January 2027.</p>
+      </div>
+      <div class="sb-flows">
+        <a class="sb-flow" href="sanchay.html#workflows"><img src="assets/sanchay/diary.svg" alt=""><span><b>Money diary and udari</b><small>Coffee growers · in the app</small></span></a>
+        <a class="sb-flow" href="sanchay.html#workflows"><img src="assets/sanchay/inputs_bag.svg" alt=""><span><b>Input orders through the FPO</b><small>FPOs, input companies · in the app</small></span></a>
+        <a class="sb-flow" href="sanchay.html#workflows"><img src="assets/sanchay/receipt.svg" alt=""><span><b>Slips, sales and daily prices</b><small>FPO offices · in the app</small></span></a>
+        <a class="sb-flow" href="sanchay.html#workflows"><img src="assets/sanchay/loan_card.svg" alt=""><span><b>Season report and KCC file</b><small>Coffee growers · in the app</small></span></a>
+        <a class="sb-flow" href="sanchay.html#workflows"><img src="assets/sanchay/picker.svg" alt=""><span><b>Picker and labour book</b><small class="soon">Coming for the pilot</small></span></a>
+        <a class="sb-flow" href="sanchay.html#workflows"><img src="assets/sanchay/plot_map.svg" alt=""><span><b>EUDR plot record</b><small class="soon">Coming · for exporters</small></span></a>
+      </div>
+    </div>
+  </div>
 </section>
 
 <!-- ════ CARBON ════ -->
@@ -1053,12 +1105,13 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
   <div class="container">
     <div class="section-head">
       <span>Where to begin</span>
-      <h2>Three ways to start with Mujanti</h2>
+      <h2>Four ways to start with Mujanti</h2>
       <p>If you know what you need, these pages say what you get and how it works. Each ends with a short form.</p>
     </div>
     <div class="start-grid">
       <a class="start-card" href="fpo-business-plan.html"><span class="for">CBBOs, NGOs, FPO boards</span><h3>FPO business plan with Board and CEO training</h3><p>An 18-month plan and budget for each FPO, made with its own Board and CEO.</p><span class="go">Read more →</span></a>
       <a class="start-card" href="coffee-eudr-readiness.html"><span class="for">Coffee exporters and programmes</span><h3>Coffee climate and EUDR readiness</h3><p>Plot locations and a greenhouse-gas baseline for each farm, collected in the field.</p><span class="go">Read more →</span></a>
+      <a class="start-card" href="sanchay.html"><span class="for">Coffee FPOs and their members</span><h3>Sanchay: farm money diary and FPO office</h3><p>Free for farmers. One coffee FPO joins a free pilot from January 2027.</p><span class="go">See the workflows →</span></a>
       <a class="start-card" href="field-evidence.html"><span class="for">CSR and impact consultancies, NGOs</span><h3>Field evidence and impact reports</h3><p>Farm surveys by trained field teams, with every figure traceable to its record.</p><span class="go">Read more →</span></a>
     </div>
   </div>
@@ -1112,6 +1165,7 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
           <option value="fpo-plan" data-interest="TRAINING">FPO business plan with Board and CEO training</option>
           <option value="coffee-eudr" data-interest="OTHER">Coffee climate and EUDR readiness</option>
           <option value="field-evidence" data-interest="SURVEY">Field evidence and impact reports</option>
+          <option value="sanchay" data-interest="OTHER">Sanchay app for our FPO</option>
           <option value="other" data-interest="OTHER">FPO formation and registration</option>
           <option value="other" data-interest="OTHER">Carbon credit consulting</option>
           <option value="other" data-interest="OTHER">Something else, or not sure yet</option>
@@ -1172,6 +1226,7 @@ footer{background:var(--dark);padding:72px 0 36px;color:white}
         <li><a href="#carbon">Carbon Credits</a></li>
         <li><a href="#services">Regenerative Agriculture</a></li>
         <li><a href="#services">Digital Transformation</a></li>
+        <li><a href="sanchay.html">Sanchay app</a></li>
         <li><a href="#media">Impact Storytelling</a></li>
         <li><a href="knowledge/index.html">Knowledge Hub</a></li>
         <li><a href="tools/index.html">Free Tools</a></li>
