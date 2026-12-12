@@ -17,7 +17,11 @@
     'fpo-plan': { name: 'FPO business plan with Board and CEO training', interest: 'TRAINING' },
     'coffee-eudr': { name: 'Coffee climate and EUDR readiness', interest: 'OTHER' },
     'field-evidence': { name: 'Field evidence and impact reports', interest: 'SURVEY' },
-    'sanchay': { name: 'Sanchay app for our FPO', interest: 'OTHER' },
+    'sanchay': { name: 'Sanchay app for our FPO', interest: 'OTHER',
+      // Who is asking, so the Leads inbox can tell farmers, FPOs, exporters and input companies apart.
+      who: [['fpo', 'An FPO office or board', 'FPO_OFFICE'], ['farmer', 'A coffee grower', 'OTHER'], ['exporter', 'An exporter or coffee buyer', 'OTHER'],
+            ['inputs', 'An input company', 'OTHER'], ['ngo', 'An NGO, CBBO or programme', 'OTHER'], ['other', 'Someone else', 'OTHER']],
+      size: 'How many farmers or members? (optional)' },
     'other': { name: 'Something else', interest: 'OTHER' }
   };
 
@@ -63,7 +67,18 @@
       form.appendChild(wrap);
     }
     var name = field(form, p + 'name', 'Your name', { name: 'name', required: '', maxlength: '80', autocomplete: 'name' });
+    var who = null, size = null, def = OFFERS[fixed] || {};
+    if (def.who) {
+      var ww = el('div', { 'class': 'eq-field' });
+      ww.appendChild(el('label', { 'for': p + 'who' }, 'I am'));
+      who = el('select', { id: p + 'who', name: 'who' });
+      def.who.forEach(function (o) { who.appendChild(el('option', { value: o[0] }, o[1])); });
+      ww.appendChild(who);
+      form.appendChild(ww);
+      form.mujantiWho = who;
+    }
     var org = field(form, p + 'org', 'Organisation (FPO, company, NGO)', { name: 'organisation', required: '', maxlength: '120', autocomplete: 'organization' });
+    if (def.size) size = field(form, p + 'size', def.size, { name: 'size', type: 'number', min: '1', max: '1000000', inputmode: 'numeric' });
     var phone = field(form, p + 'phone', 'Mobile number', { name: 'phone', type: 'tel', required: '', maxlength: '16', autocomplete: 'tel', inputmode: 'tel' }, '10 digits. We call or WhatsApp you on this number.');
     var place = field(form, p + 'place', 'District or town (optional)', { name: 'place', maxlength: '80', autocomplete: 'address-level2' });
     var note = field(form, p + 'note', 'What would you like help with? (optional)', { name: 'note', rows: '3', maxlength: '400' });
@@ -105,18 +120,21 @@
       if (problem) { say(problem, 'err'); return; }
       var offer = OFFERS[offerKey()];
       var text = 'Offer: ' + offer.name + '. From mujanti.com' + (location.pathname ? ' (' + location.pathname.split('/').pop() + ')' : '') + '.';
+      var interest = offer.interest, members = size && parseInt(size.value, 10) > 0 ? parseInt(size.value, 10) : undefined;
+      if (who) { var w = offer.who.filter(function (o) { return o[0] === who.value; })[0]; if (w) { text += ' I am: ' + w[1] + '.'; interest = w[2]; } }
+      if (members) text += ' Farmers or members: ' + members + '.';
       if (note.value.trim()) text += ' ' + note.value.trim();
       send.disabled = true;
       say('Sending…');
       fetch(API, {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ source: 'WEBSITE', interest: offer.interest, name: name.value.trim(), organisation: org.value.trim(),
+        body: JSON.stringify({ source: 'WEBSITE', interest: interest, size: members, name: name.value.trim(), organisation: org.value.trim(),
           phone: digits(phone.value), place: place.value.trim(), note: text.slice(0, 500) })
       }).then(function (res) {
         return res.json().catch(function () { return {}; }).then(function (j) { return { ok: res.ok, body: j }; });
       }).then(function (r) {
         if (r.ok && r.body.received) {
-          try { window.MujantiTrack && window.MujantiTrack('enquiry-' + offerKey()); } catch (e) {}
+          try { window.MujantiTrack && window.MujantiTrack('enquiry-' + offerKey() + (who ? '-' + who.value : '')); } catch (e) {}
           form.textContent = '';
           form.appendChild(el('p', { 'class': 'eq-msg eq-ok' }, 'Thank you, ' + name.value.trim().split(' ')[0] + '. We have your enquiry about "' + offer.name + '" and will call you within 2 working days.'));
           return;
