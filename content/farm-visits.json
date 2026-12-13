@@ -53,24 +53,24 @@
         "../assets/farm-visits/sarvaani-apiculture-05.jpg",
         "../assets/farm-visits/sarvaani-session-01.jpg"
       ],
-      "summary": "Five hands-on modules on one working farm — a medicinal plant walk, a beekeeping workshop covering native stingless bees, vermicompost and biogas, livestock care, and a walk through the coffee estate. Hosted by Kantharaju and his family, with home-cooked meals and estate coffee.",
+      "summary": "Five hands-on modules on one working farm: a medicinal plant walk, a beekeeping workshop covering native stingless bees, vermicompost and biogas, livestock care, and a walk through the coffee estate. Hosted by Kantharaju and his family, with home-cooked meals and estate coffee.",
       "includes": [
         "Five guided modules (pick the ones you need)",
         "Traditional home-cooked farm lunch",
-        "Freshly plucked farm fruit — star fruit, guava, papaya",
+        "Freshly plucked farm fruit: star fruit, guava, papaya",
         "Estate coffee on arrival and departure"
       ],
       "not_included": [
         "Travel to the farm",
         "Overnight stay"
       ],
-      "best_months": "Ask us — the coffee and honey calendars run at different times",
+      "best_months": "Ask us. The coffee and honey calendars run at different times",
       "modules": [
         {
           "n": 1,
           "title": "Medicinal & Herbal Plants Walk",
           "overview": "A guided sensory tour of the farm's medicinal plant life.",
-          "learn": "Identification, taste and human health uses of native medicinal leaves — Kaama Kasturi (sweet basil), lemon grass, Navrangi, mint and Kirataka.",
+          "learn": "Identification, taste and human health uses of native medicinal leaves: Kaama Kasturi (sweet basil), lemon grass, Navrangi, mint and Kirataka.",
           "takeaway": "How to use backyard plants as natural remedies for everyday health."
         },
         {
@@ -83,13 +83,13 @@
           "n": 3,
           "title": "Sustainable Energy & Composting",
           "overview": "Circular farming and waste management as actually practised here.",
-          "learn": "The role of Erehula (earthworms) in building rich compost, and step-by-step guidance on building and running a gobar gas (biogas) plant — including the safety precautions."
+          "learn": "The role of Erehula (earthworms) in building rich compost, and step-by-step guidance on building and running a gobar gas (biogas) plant, including the safety precautions."
         },
         {
           "n": 4,
           "title": "Livestock & Animal Husbandry",
           "overview": "Integrated farm animal management.",
-          "learn": "Care requirements across the farm's livestock — the different cows, sheep and goats, and how they fit the rest of the system."
+          "learn": "Care requirements across the farm's livestock: the different cows, sheep and goats, and how they fit the rest of the system."
         },
         {
           "n": 5,
@@ -100,13 +100,13 @@
       ],
       "amenities": [
         "Hosted by Kantharaju and his family",
-        "Farm-to-table meals — local pulao, rice and sambar",
+        "Farm-to-table meals: local pulao, rice and sambar",
         "Fresh farm fruit tasting",
         "Estate-brewed coffee"
       ],
       "language_note": "All sessions are conducted in Kannada.",
       "title_kn": "ಸರ್ವಾಣಿ ತೋಟ: ಜೇನು, ಔಷಧೀಯ ಸಸ್ಯಗಳು ಮತ್ತು ಕಾಫಿ",
-      "summary_kn": "ಒಂದೇ ತೋಟದಲ್ಲಿ ಐದು ಪ್ರಾಯೋಗಿಕ ತರಬೇತಿ ಮಾಡ್ಯೂಲ್‌ಗಳು — ಔಷಧೀಯ ಸಸ್ಯಗಳ ವೀಕ್ಷಣೆ, ಜೇನುಸಾಕಾಣಿಕೆ ಕಾರ್ಯಾಗಾರ, ಎರೆಗೊಬ್ಬರ ಮತ್ತು ಗೋಬರ್ ಗ್ಯಾಸ್, ಜಾನುವಾರು ಆರೈಕೆ, ಹಾಗೂ ಕಾಫಿ ತೋಟದ ನಡಿಗೆ. ಕಾಂತರಾಜು ಮತ್ತು ಅವರ ಕುಟುಂಬದ ಆತಿಥ್ಯ, ಮನೆಯೂಟ ಮತ್ತು ತೋಟದ ಕಾಫಿಯೊಂದಿಗೆ."
+      "summary_kn": "ಒಂದೇ ತೋಟದಲ್ಲಿ ಐದು ಪ್ರಾಯೋಗಿಕ ತರಬೇತಿ ಮಾಡ್ಯೂಲ್‌ಗಳು: ಔಷಧೀಯ ಸಸ್ಯಗಳ ವೀಕ್ಷಣೆ, ಜೇನುಸಾಕಾಣಿಕೆ ಕಾರ್ಯಾಗಾರ, ಎರೆಗೊಬ್ಬರ ಮತ್ತು ಗೋಬರ್ ಗ್ಯಾಸ್, ಜಾನುವಾರು ಆರೈಕೆ, ಹಾಗೂ ಕಾಫಿ ತೋಟದ ನಡಿಗೆ. ಕಾಂತರಾಜು ಮತ್ತು ಅವರ ಕುಟುಂಬದ ಆತಿಥ್ಯ, ಮನೆಯೂಟ ಮತ್ತು ತೋಟದ ಕಾಫಿಯೊಂದಿಗೆ."
     }
   ]
 }

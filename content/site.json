@@ -1,43 +1,14 @@
 {
   "brand": {
     "name": "Mujanti",
-    "tagline": "Strategic Capacity Partner for NGOs, Startups, FPOs & Carbon Credits",
-    "description": "Mujanti — India's Strategic Capacity Partner, driving precise, mentorship-led transitions for NGOs, startups and FPOs through carbon credit consulting, regenerative agriculture, and impact-driven digital transformation.",
-    "logo_emoji": "🌾",
+    "tagline": "Farm evidence and FPO plans that hold up",
+    "description": "Mujanti is a rural-development consultancy in Karnataka: farm surveys and impact evidence, FPO business plans, coffee climate and EUDR readiness, and the Sanchay farm money app.",
+    "logo_emoji": "",
     "established": "2025"
   },
   "hero": {
-    "badge_text": "Your Strategic Capacity Partner",
-    "headline_line1": "Empowering",
-    "headline_highlight": "Farmers",
-    "headline_line2": "Unlocking",
-    "headline_gold": "Carbon Revenue",
-    "subheadline": "India's dedicated Strategic Capacity Partner — driving precise, mentorship-led transitions for NGOs, startups, and FPOs. We define the \"vital few\" leverage points that drive efficiency, clarify challenges, and accelerate growth, backed by end-to-end carbon credit, digital, and regenerative agriculture expertise.",
-    "cta_primary": "Book Free Consultation",
-    "cta_secondary": "View Impact Stories",
-    "stats": [
-      {
-        "number": 500,
-        "suffix": "+",
-        "label": "Farmers Reached"
-      },
-      {
-        "number": 20,
-        "suffix": "+",
-        "label": "Impact Films Produced"
-      },
-      {
-        "number": 28,
-        "prefix": "₹",
-        "suffix": "L+",
-        "label": "Carbon Income Unlocked"
-      },
-      {
-        "number": 10,
-        "suffix": "K+",
-        "label": "FPO Ecosystem Reach"
-      }
-    ]
+    "headline": "Farm evidence and FPO plans that hold up",
+    "stats": []
   },
   "contact": {
     "whatsapp": "+919480356357",
@@ -58,7 +29,7 @@
     "company_name": "Mujanti Services Pvt. Ltd.",
     "cin": "",
     "gst": "",
-    "year": "2025"
+    "year": "2026"
   },
   "seo": {
     "google_analytics_id": "G-XXXXXXXXXX",
