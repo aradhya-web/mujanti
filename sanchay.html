@@ -114,6 +114,17 @@
   .legend{display:flex;gap:14px;font-size:.82rem;color:var(--muted);flex-wrap:wrap}
   .legend span{display:inline-flex;gap:6px;align-items:center}
 
+
+  /* screenshots */
+  .shots-row{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:8px}
+  .shots-row.office{grid-template-columns:repeat(3,1fr);margin-top:26px}
+  .shot{margin:0}
+  .shot img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:18px;background:#fff;box-shadow:0 6px 18px rgba(20,50,30,.08)}
+  .shots-row:not(.office) .shot img{max-width:240px;margin:0 auto}
+  .shot figcaption{font-size:.86rem;color:var(--muted);margin-top:10px;text-align:center}
+  .shots-note{font-size:.84rem;color:var(--muted);margin-top:18px}
+  @media (max-width:900px){.shots-row{grid-template-columns:repeat(2,1fr)}.shots-row.office{grid-template-columns:1fr}}
+
   /* workflow cards */
   .wf-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
   .wf{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px;display:flex;flex-direction:column}
@@ -300,11 +311,11 @@
       <div class="stage"><div class="dot"></div><span class="when">May – Oct</span><h3>Inputs and care</h3>
         <ul><li><i class="i-live"></i>Input orders through the FPO</li><li><i class="i-live"></i>Spray and field-work log</li><li><i class="i-plan"></i>Coffee Board subsidy helper</li></ul></div>
       <div class="stage"><div class="dot"></div><span class="when">Nov – Feb</span><h3>Picking</h3>
-        <ul><li><i class="i-soon"></i>Picker and labour book</li><li><i class="i-soon"></i>Village safety alerts</li></ul></div>
+        <ul><li><i class="i-live"></i>Picker book</li><li><i class="i-soon"></i>Village safety alerts</li></ul></div>
       <div class="stage"><div class="dot"></div><span class="when">Jan – Apr</span><h3>Drying and sale</h3>
-        <ul><li><i class="i-live"></i>FPO slips and daily prices</li><li><i class="i-soon"></i>Sale check: moisture and out-turn</li><li><i class="i-soon"></i>EUDR plot record</li></ul></div>
+        <ul><li><i class="i-live"></i>FPO slips and daily prices</li><li><i class="i-live"></i>Sale check before you sign</li><li><i class="i-soon"></i>EUDR plot record</li></ul></div>
       <div class="stage"><div class="dot"></div><span class="when">Season end</span><h3>Report and loan</h3>
-        <ul><li><i class="i-live"></i>Season report, cost per kg</li><li><i class="i-live"></i>KCC loan file</li></ul></div>
+        <ul><li><i class="i-live"></i>Season report, cost per kg</li><li><i class="i-soon"></i>KCC loan file</li></ul></div>
     </div>
     <p class="always"><b>All year:</b> udari (credit given and taken), FPO notices and meetings, and asking the app about your own records.</p>
   </div>
@@ -347,29 +358,30 @@
         <p class="out">You get: one bulk order instead of many small ones, with every bag accounted for.</p>
       </article>
 
-      <article class="wf" data-for="fpo exporter"><div class="wf-top"><img src="assets/sanchay/receipt.svg" alt=""><div><h3>Procurement slips, sales and daily prices</h3><span class="chip live">In the app</span> <span class="chip soon">Farmer sale check: coming</span></div></div>
+      <article class="wf" data-for="fpo exporter"><div class="wf-top"><img src="assets/sanchay/receipt.svg" alt=""><div><h3>Procurement slips, sales and daily prices</h3><span class="chip live">In the app</span></div></div>
         <ol class="flow">
           <li><b>FPO office</b> records the day's price and each member's slip as coffee comes in.</li>
           <li><b>FPO office</b> records sales to buyers and payments to members in the cash book.</li>
-          <li><b>Farmer</b> (coming) checks a slip's moisture, out-turn and bags before selling.</li>
+          <li><b>Farmer</b> checks a sale slip on the phone: weight, price per 50 kg bag and moisture. Sanchay works out what the sale should pay.</li>
         </ol>
         <p class="out">You get: what came in, from whom, at what price, and what is still to be paid.</p>
       </article>
 
       <article class="wf" data-for="farmer"><div class="wf-top"><img src="assets/sanchay/report.svg" alt=""><div><h3>Season report and cost per kg</h3><span class="chip live">In the app</span></div></div>
         <ol class="flow">
+          <li><b>Farmer</b> records each harvest. Sanchay shows the yield per acre.</li>
           <li><b>Sanchay</b> adds up the diary, harvest and sales for the season.</li>
           <li><b>Farmer</b> sees cost per kilo, margin and where the money went.</li>
         </ol>
         <p class="out">You get: a clear answer to "did this season pay?", worked out by fixed rules, not by AI.</p>
       </article>
 
-      <article class="wf" data-for="farmer"><div class="wf-top"><img src="assets/sanchay/loan_card.svg" alt=""><div><h3>KCC loan file</h3><span class="chip live">In the app</span></div></div>
+      <article class="wf" data-for="farmer"><div class="wf-top"><img src="assets/sanchay/loan_card.svg" alt=""><div><h3>KCC loan file</h3><span class="chip soon">Coming</span></div></div>
         <ol class="flow">
-          <li><b>Sanchay</b> builds a loan file from the farm profile and season records.</li>
+          <li><b>Sanchay</b> will build a loan file from the farm profile and season records.</li>
           <li><b>Farmer</b> shares it with the bank for a Kisan Credit Card loan or renewal.</li>
         </ol>
-        <p class="out">You get: a file that shows the farm's real income and costs. Bank statement PDF is planned.</p>
+        <p class="out">You get: a file that shows the farm's real income and costs. The season report is in the app today.</p>
       </article>
 
       <article class="wf" data-for="fpo farmer"><div class="wf-top"><img src="assets/sanchay/members.svg" alt=""><div><h3>Members, shares, notices and meetings</h3><span class="chip live">In the app</span></div></div>
@@ -389,19 +401,27 @@
         <p class="out">You get: a care history for each farm, ready for buyers who ask how the coffee was grown.</p>
       </article>
 
-      <article class="wf" data-for="farmer"><div class="wf-top"><img src="assets/sanchay/ask.svg" alt=""><div><h3>Ask your own records</h3><span class="chip live">In the app</span></div></div>
+      <article class="wf" data-for="farmer"><div class="wf-top"><img src="assets/sanchay/farm.svg" alt=""><div><h3>Cow feed plan</h3><span class="chip live">In the app</span></div></div>
         <ol class="flow">
-          <li><b>Farmer</b> asks: "How much does Suresh owe me?" or "What did I spend on labour?"</li>
-          <li><b>Sanchay</b> answers from that farm's own records, in Kannada or English.</li>
+          <li><b>Farmer</b> adds the cows and the fodder and feed at hand this month.</li>
+          <li><b>Sanchay</b> makes a 7-day feed plan and shows how long each fodder lasts.</li>
         </ol>
-        <p class="out">You get: an answer without scrolling screens, read aloud if you like. Asking by voice is coming.</p>
+        <p class="out">You get: a feed plan for the farm's cows, for growers who keep dairy beside coffee.</p>
       </article>
 
-      <article class="wf" data-for="farmer"><div class="wf-top"><img src="assets/sanchay/picker.svg" alt=""><div><h3>Picker and labour book</h3><span class="chip soon">Coming for the pilot</span></div></div>
+      <article class="wf" data-for="farmer"><div class="wf-top"><img src="assets/sanchay/ask.svg" alt=""><div><h3>Ask your own records</h3><span class="chip live">In the app</span></div></div>
         <ol class="flow">
-          <li><b>Farmer</b> says at day's end: "Lakshmi 3 baskets, Ravi 4".</li>
-          <li><b>Sanchay</b> lists each picker, the day's count and the wage due.</li>
-          <li><b>Farmer</b> confirms, and pays from the list.</li>
+          <li><b>Farmer</b> taps Speak on the home screen, or types: "How much does Suresh owe me?" or "What did I spend on labour?"</li>
+          <li><b>Sanchay</b> answers from that farm's own records, in Kannada or English.</li>
+        </ol>
+        <p class="out">You get: an answer without scrolling screens, read aloud if you like. Voice needs a network.</p>
+      </article>
+
+      <article class="wf" data-for="farmer"><div class="wf-top"><img src="assets/sanchay/picker.svg" alt=""><div><h3>Picker book</h3><span class="chip live">In the app</span></div></div>
+        <ol class="flow">
+          <li><b>Farmer</b> adds each picker with a rate per kg, then the kilos picked each day.</li>
+          <li><b>Sanchay</b> shows what was picked this week and the wages owed to each picker.</li>
+          <li><b>Farmer</b> pays and marks each picker paid.</li>
         </ol>
         <p class="out">You get: no more lost notebooks or wage disputes at the end of picking.</p>
       </article>
@@ -435,6 +455,28 @@
   </div>
 </section>
 
+<section id="screens">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Screens</p>
+      <h2>What it looks like today</h2>
+      <p class="sub">Screens from the live app on 14 December 2026. The farmer screens are in Kannada, as farmers see them. The office screens use the demo FPO, with sample names and figures.</p>
+    </div>
+    <div class="shots-row">
+      <figure class="shot"><img src="assets/sanchay/screens/app-start.webp" width="390" height="760" loading="lazy" alt="Sanchay first screen in Kannada: Saha greets the farmer and offers three things to try: picker wages, a sale slip, cash in hand"><figcaption>First screen: try it before signing up</figcaption></figure>
+      <figure class="shot"><img src="assets/sanchay/screens/app-picker-confirm.webp" width="390" height="470" loading="lazy" alt="Kannada confirm card: Ravi, 3 days at 400 rupees, 1,200 rupees, with Yes and Change buttons"><figcaption>Picker wages: nothing is saved until you tap Yes</figcaption></figure>
+      <figure class="shot"><img src="assets/sanchay/screens/app-slip-check.webp" width="390" height="470" loading="lazy" alt="Kannada sale slip check: 120 kg at 210 rupees is 25,200 rupees, the slip says 24,700"><figcaption>Sale slip check: Sanchay does the sum</figcaption></figure>
+      <figure class="shot"><img src="assets/sanchay/screens/app-slip-result.webp" width="390" height="470" loading="lazy" alt="Kannada result: the slip is 500 rupees short, ask once"><figcaption>The slip is ₹500 short: ask the buyer</figcaption></figure>
+    </div>
+    <div class="shots-row office">
+      <figure class="shot"><img src="assets/sanchay/screens/office-today.webp" width="960" height="600" loading="lazy" alt="FPO office Today screen in the demo FPO: cash and bank, member dues, requests the FPO can fill, and a to-do list for orders, stock and dues"><figcaption>FPO office: today's numbers and to-do list</figcaption></figure>
+      <figure class="shot"><img src="assets/sanchay/screens/office-demand.webp" width="960" height="600" loading="lazy" alt="FPO office Demand screen: inputs asked for by shareholders, bags per input, with Purchase sheet and Send a notice buttons"><figcaption>Input demand added up across members</figcaption></figure>
+      <figure class="shot"><img src="assets/sanchay/screens/office-members.webp" width="960" height="600" loading="lazy" alt="FPO office Members screen: members on the list, joined and not joined, import from Excel and print join slips"><figcaption>Member list from Excel, with join slips</figcaption></figure>
+    </div>
+    <p class="shots-note">Demo FPO: sample data only, nothing is saved to a real FPO.</p>
+  </div>
+</section>
+
 <section class="connect" id="connect">
   <div class="wrap">
     <div class="head">
@@ -456,7 +498,7 @@
       </div>
       <div class="arrow" aria-hidden="true"></div>
       <div class="stack">
-        <div class="node"><img src="assets/sanchay/loan_card.svg" alt=""><div><h3>Banks</h3><p>KCC loan file, sent by the farmer</p></div></div>
+        <div class="node"><img src="assets/sanchay/loan_card.svg" alt=""><div><h3>Banks</h3><p>KCC loan file, coming</p></div></div>
         <div class="node"><img src="assets/sanchay/store.svg" alt=""><div><h3>Input companies</h3><p>Pooled orders from the FPO</p></div></div>
         <div class="node"><img src="assets/sanchay/truck.svg" alt=""><div><h3>Exporters</h3><p>Plot and lot records, coming</p></div></div>
       </div>
@@ -492,7 +534,7 @@
         <span class="who">Coffee growers</span>
         <h3>Diary</h3>
         <div class="price">Free</div>
-        <ul><li>Money diary and udari</li><li>Input requests to your FPO</li><li>Spray and field-work log</li><li>Season report and KCC loan file</li></ul>
+        <ul><li>Money diary and udari</li><li>Input requests to your FPO</li><li>Spray and field-work log</li><li>Picker book and sale check</li><li>Season report and cost per kg</li></ul>
         <p class="foot">Free for good, not a trial.</p>
       </div>
       <div class="plan feature">
@@ -533,7 +575,7 @@
     <div class="honest">
       <h3>Where Sanchay stands today</h3>
       <ul>
-        <li>The farmer app and FPO office work on the web. An Android app is in testing.</li>
+        <li>The farmer app and FPO office work on the web at <a href="https://krivo.mujanti.com/">krivo.mujanti.com</a>. You can try the first screens without signing up, and the office has a demo FPO with sample data. An Android app is in testing.</li>
         <li>No farmers use it yet. We are looking for one coffee FPO, about 100 members, for a free pilot planned for January 2027.</li>
         <li>Cards above marked "Coming" or "Planned" are not in the app yet.</li>
       </ul>

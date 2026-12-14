@@ -30,3 +30,7 @@ The live web app already has a sample FPO: krivo.mujanti.com > "FPO office sign 
 - `assets/sanchay/season.jpg` (640×640): Canva design DAHdgT8uggo https://canva.link/mi2itkernxqch17 (media MAHdgXVO05I). Blossom, green and red cherries, dried beans.
 - Both are AI illustrations with no people or text. Replace with real estate photos (with consent) when the pilot has them.
 - Export note: the cloud container and the Mac VM cannot reach export-download.canva.com; the files were captured through the Claude built-in browser.
+
+## Screenshots (14 Dec 2026)
+`assets/sanchay/screens/*.webp`, shown in the `#screens` section. Taken from the live app (krivo.mujanti.com, release e11bc17) in the Claude built-in browser: farmer screens from the no-sign-up try-out (390 px phone view, Kannada), office screens from "Try the demo FPO (sample data)" (1280×800, scaled to 960×600). Sources and script: `design/website-redesign/sanchay-shots/`. Retake them when the app's screens change; never use a real farm's screens without consent.
+Status check on 14 Dec: picker book, sale check, Speak and cow feed plan are live for farm owners; the KCC loan file sheet exists in code but no screen opens it, so it is marked Coming.
