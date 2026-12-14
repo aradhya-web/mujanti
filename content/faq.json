@@ -25,7 +25,11 @@
   },
   {
     "question": "Do you work in Kannada?",
-    "answer": "Yes. Our field work and the Sanchay app are in Kannada and English. Ask us about other languages for a specific project."
+    "answer": "Yes. Our field work and the Sanchay screens are in Kannada and English. By voice, Sanchay also hears and answers in 9 more Indian languages, including Hindi, Tamil and Telugu. Ask us about other languages for a specific project."
+  },
+  {
+    "question": "Does Mujanti use AI?",
+    "answer": "Yes, for listening and explaining in the Sanchay app: it turns what a farmer says into a draft entry and answers questions about the farm's own records. Amounts, balances and report figures come from fixed rules that a person can check, and nothing is saved without the farmer's Yes."
   },
   {
     "question": "Can you help an FPO that already exists?",
