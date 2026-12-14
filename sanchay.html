@@ -179,6 +179,8 @@
   .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
   .plan{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column}
   .plan.feature{border:2px solid var(--s1)}
+  .plan{overflow:hidden}
+  .plan .art{display:block;width:calc(100% + 52px);max-width:none;margin:-26px -26px 18px;aspect-ratio:16/9;object-fit:cover;height:auto}
   .plan .who{font-size:.8rem;font-weight:700;color:#2E7D32;text-transform:uppercase;letter-spacing:.06em}
   .plan h3{font-size:1.25rem;color:var(--g1);margin:4px 0 2px}
   .plan .price{font-size:1.7rem;font-weight:700;color:var(--ink);margin:6px 0 12px}
@@ -526,11 +528,12 @@
   <div class="wrap">
     <div class="head">
       <p class="kicker">Plans</p>
-      <h2>Free for farmers. FPOs and companies pay.</h2>
-      <p class="sub">The core diary stays free. The pilot FPO and its members pay nothing in the pilot.</p>
+      <h2>Free for farmers. FPOs, NGOs and companies pay.</h2>
+      <p class="sub">The core diary stays free. Our first coffee FPO pilot is free.</p>
     </div>
     <div class="plans">
       <div class="plan">
+        <img class="art" src="assets/sanchay/plans/plan-diary.webp" alt="A notebook, a phone and a basket of coffee cherries on an estate veranda" width="800" height="450" loading="lazy">
         <span class="who">Coffee growers</span>
         <h3>Diary</h3>
         <div class="price">Free</div>
@@ -538,6 +541,7 @@
         <p class="foot">Free for good, not a trial.</p>
       </div>
       <div class="plan feature">
+        <img class="art" src="assets/sanchay/plans/plan-plus.webp" alt="Pickers with cane baskets in rows of coffee at harvest" width="800" height="450" loading="lazy">
         <span class="who">Coffee growers</span>
         <h3>Diary Plus</h3>
         <div class="price">₹99 <small>a year · planned for 2027</small></div>
@@ -545,11 +549,12 @@
         <p class="foot">Not on sale yet. We will switch it on after the pilot.</p>
       </div>
       <div class="plan">
-        <span class="who">FPOs, exporters, input companies</span>
+        <img class="art" src="assets/sanchay/plans/plan-office.webp" alt="A village FPO office with a weighing scale and sacks of coffee" width="800" height="450" loading="lazy">
+        <span class="who">FPOs, NGOs, exporters, input companies</span>
         <h3>Office and partners</h3>
         <div class="price">Quote</div>
-        <ul><li>FPO office for members, orders, slips and payments</li><li>Plot and lot records for exporters</li><li>Pooled input orders for companies</li><li>Setup and training by our field team</li></ul>
-        <p class="foot">Depends on the number of members. Ask us below.</p>
+        <ul><li>FPO office for members, orders, slips and payments</li><li>Program dashboard: farmers, land and crops</li><li>Plot and lot records for exporters</li><li>Pooled input orders for companies</li><li>Setup and training by our field team, quoted separately</li></ul>
+        <p class="foot">Priced per member, plus a one-time setup. Ask us below.</p>
       </div>
     </div>
   </div>

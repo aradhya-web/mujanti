@@ -29,6 +29,7 @@ The live web app already has a sample FPO: krivo.mujanti.com > "FPO office sign 
 - `assets/sanchay/hero.jpg` (1456×819): Canva design DAHdgbpYkmY https://canva.link/mre4rt4a92o74mp (media MAHdgXLvbxs). Used as the hero background on `sanchay.html` and the homepage Sanchay band, under a dark green gradient so text stays readable.
 - `assets/sanchay/season.jpg` (640×640): Canva design DAHdgT8uggo https://canva.link/mi2itkernxqch17 (media MAHdgXVO05I). Blossom, green and red cherries, dried beans.
 - Both are AI illustrations with no people or text. Replace with real estate photos (with consent) when the pilot has them.
+- `assets/sanchay/plans/plan-diary.webp`, `plan-plus.webp`, `plan-office.webp` (800×450, 15 Dec 2026): plan card illustrations, Canva media MAHdv33_ecU, MAHdv45AS0I, MAHdv6PPdfE. The harvest and office pictures show illustrated people at a distance, no real persons. Copies: `design/website-redesign/sanchay-plans/`.
 - Export note: the cloud container and the Mac VM cannot reach export-download.canva.com; the files were captured through the Claude built-in browser.
 
 ## Screenshots (14 Dec 2026)
