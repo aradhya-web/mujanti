@@ -42,3 +42,12 @@ Status check on 14 Dec: picker book, sale check, Speak and cow feed plan are liv
 - `#ngo` block: every line carries a chip. Farmers, women and men, acres, crops and villages come from the office Plan screen (`/v1/org/profile`). Livestock and a multi-FPO view are Planned.
 - `#faq`: 10 questions with FAQPage JSON-LD. Keep the visible answers and the JSON-LD identical. Do not say where the server is until the droplet region is confirmed, and do not promise in-app export or deletion.
 - The main heading carries the search words in `.h1-kw`; the tagline stays as the visible headline.
+
+## Round 3 and 4 (15 Dec 2026)
+
+- Coffee year strip pictures: `assets/sanchay/season/{blossom,care,picking,drying,report}.webp` (Canva media MAHdv00v-d0, MAHdv-uu5Tg, MAHdv-E5G5k, MAHdv4hROMo, MAHdvzKKMME). Audience cards: `assets/sanchay/aud/{exporter,inputs}.webp` (MAHdv63bPnk, MAHdv0KGBNc); growers and FPO cards reuse the plan pictures. All made with AI, no people, no text.
+- Real screenshots now sit in CSS frames (phone border, office window bar). The screenshots themselves are unchanged.
+- New pages: `sanchay-fpo.html`, `sanchay-ngo.html`. They reuse the workflow cards, chips and FAQ answers from `sanchay.html` word for word. When a chip or answer changes on `sanchay.html`, change it on these pages too. Each page's FAQPage JSON-LD must match its visible questions.
+- New guides: `knowledge/coffee-cost-per-kg.html`, `knowledge/coffee-picker-book.html`. All rupee figures in them are labelled as made-up examples.
+- Build script and copies: `design/website-redesign/sanchay-round3/`.
+- Kannada page: draft text only, waiting for Ashok's read. Not on the site.
