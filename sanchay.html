@@ -9,7 +9,7 @@
 <meta property="og:description" content="A farm money diary for coffee growers and an office for their FPO. Kannada first, works offline, the farmer confirms every entry.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mujanti.com/sanchay.html">
-<meta property="og:image" content="https://mujanti.com/assets/og-image.jpg">
+<meta property="og:image" content="https://mujanti.com/assets/sanchay/og-sanchay.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700&family=Noto+Sans+Kannada:wght@600&display=swap" rel="stylesheet"><script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Sanchay","applicationCategory":"FinanceApplication","operatingSystem":"Web, Android (planned)","description":"Farm money diary for coffee growers and an office for their FPO, Kannada first.","url":"https://mujanti.com/sanchay.html","publisher":{"@type":"Organization","name":"Mujanti Services Pvt. Ltd.","url":"https://mujanti.com/"}}</script>
 <style>
@@ -179,6 +179,32 @@
   .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
   .plan{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column}
   .plan.feature{border:2px solid var(--s1)}
+  .h1-kw{display:block;font-family:'Inter',sans-serif;font-size:.86rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.82);margin-bottom:12px;line-height:1.4}
+  .btn-wa{background:#fff;color:#123D20}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:34px;padding:20px 22px;background:#fff;border:1px solid var(--line);border-radius:18px}
+  .cta-row p{flex:1 1 260px;font-weight:600;color:var(--ink)}
+  .cta-row .btn{font-size:.92rem;padding:11px 18px}
+  .btn-solid{background:var(--s1);color:#fff}
+  .btn-line{border:1.5px solid var(--s1);color:var(--s1);background:#fff}
+  .ngo{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .ngo-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+  .ngo-grid img.art{width:100%;height:auto;border-radius:22px;display:block}
+  .ngo-list{list-style:none;margin:0 0 20px}
+  .ngo-list li{padding:10px 0;border-bottom:1px solid var(--line);font-size:.97rem;color:var(--ink)}
+  .ngo-list li .chip{display:inline-block;vertical-align:middle;margin-left:8px;font-size:.72rem;padding:2px 9px;border:0;border-radius:99px;font-weight:700;white-space:nowrap}
+  .ngo-note{font-size:.84rem;color:var(--muted);margin-top:14px}
+  .steps{list-style:none;counter-reset:st;margin-top:22px}
+  .steps li{counter-increment:st;position:relative;padding:0 0 14px 44px;font-size:.95rem;color:var(--muted)}
+  .steps li::before{content:counter(st);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--leaf);color:var(--g1);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+  .steps b{color:var(--ink)}
+  .faq-list{max-width:820px}
+  .faq-list details{background:#fff;border:1px solid var(--line);border-radius:16px;margin-bottom:10px;padding:0 20px}
+  .faq-list summary{cursor:pointer;font-weight:700;padding:16px 0;color:var(--g1);font-size:1rem}
+  .faq-list details p{padding:0 0 16px;color:var(--muted);font-size:.96rem}
+  .ai-note{font-size:.8rem;color:var(--muted);margin-top:18px}
+  .wa-fab{display:none}
+  @media (max-width:900px){.ngo-grid{grid-template-columns:1fr}.wa-fab{display:inline-flex;position:fixed;right:14px;bottom:14px;z-index:60;background:#1F7A45;color:#fff;font-weight:700;font-size:.9rem;padding:12px 18px;border-radius:99px;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.25)}body{padding-bottom:64px}}
+
   .plan{overflow:hidden}
   .plan .art{display:block;width:calc(100% + 52px);max-width:none;margin:-26px -26px 18px;aspect-ratio:16/9;object-fit:cover;height:auto}
   .plan .who{font-size:.8rem;font-weight:700;color:#2E7D32;text-transform:uppercase;letter-spacing:.06em}
@@ -223,6 +249,7 @@
 
   footer{border-top:1px solid var(--line);padding:30px 0 40px;text-align:center;font-size:.83rem;color:var(--muted)}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Sanchay?", "acceptedAnswer": {"@type": "Answer", "text": "Sanchay is a farm money diary for coffee growers, with an office for their FPO. Mujanti builds it. It works on the web today at krivo.mujanti.com, and an Android app is in testing."}}, {"@type": "Question", "name": "What does Sanchay cost?", "acceptedAnswer": {"@type": "Answer", "text": "The diary is free for farmers, for good. Diary Plus at ₹99 a year is planned for 2027 and is not on sale yet. FPOs, NGOs and companies get a quote based on the number of members, plus a one-time setup. Training is quoted separately. Our first coffee FPO pilot is free."}}, {"@type": "Question", "name": "Does an NGO get a dashboard for the farmers it brings in?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The office shows the number of farmers, women and men, total land in acres, crops by acres and a village-wise list, built from the farmer list you upload. Livestock numbers and one view across several FPOs are planned and are not in the app yet."}}, {"@type": "Question", "name": "Who owns the data?", "acceptedAnswer": {"@type": "Answer", "text": "The farmer's records belong to the farmer, and the farmer chooses what the office can see. Mujanti does not sell farmer data. Names, phone numbers and plot locations leave the app only when the farmer or the FPO sends them. For an NGO or FPO programme we sign a written data agreement."}}, {"@type": "Question", "name": "Where is the data stored, and who can see it?", "acceptedAnswer": {"@type": "Answer", "text": "Records are kept on a cloud server that Mujanti runs. Each office sees only its own farmers. Mujanti's technical team can reach the records to give support. When a farmer speaks an entry, the voice note is sent to a speech service to be turned into text."}}, {"@type": "Question", "name": "What happens to the data if we stop using Sanchay?", "acceptedAnswer": {"@type": "Answer", "text": "This is set out in the data agreement we sign with you before you start. Today our team prepares your export for you on request. A self-service export of everything is not in the app yet."}}, {"@type": "Question", "name": "Does it work without a network?", "acceptedAnswer": {"@type": "Answer", "text": "Typed entries save on the phone and send when the network returns. Voice needs a network for now."}}, {"@type": "Question", "name": "Which languages does it work in?", "acceptedAnswer": {"@type": "Answer", "text": "Kannada and English, or a mix of both. Screens are in the language you choose."}}, {"@type": "Question", "name": "Do farmers use it already?", "acceptedAnswer": {"@type": "Answer", "text": "No farmers use it yet. You can try the first screens without signing up, and the office has a demo FPO with sample data. We are looking for one coffee FPO, about 100 members, for a free pilot planned for January 2027."}}, {"@type": "Question", "name": "How do we start?", "acceptedAnswer": {"@type": "Answer", "text": "Send the form below or message us on WhatsApp. We call within 2 working days and show you the app on a call or at your office."}}]}</script>
 <link rel="stylesheet" href="assets/site.css"><style id="mj-width">.container,.wrap{width:auto!important;max-width:1200px!important;padding-left:max(4vw,16px)!important;padding-right:max(4vw,16px)!important;margin-left:auto!important;margin-right:auto!important;box-sizing:border-box}</style>
 </head>
 <body><div class="mj-header" role="banner"><div class="mj-in"><a class="mj-logo" href="index.html"><img src="assets/logo-wordmark.png" alt="Mujanti" width="83" height="38"></a><div class="mj-links" role="navigation" aria-label="Main"><a href="index.html#services">Services</a><a href="sanchay.html" aria-current="page">Sanchay</a><a href="farm-visits/index.html">Farm visits</a><a href="knowledge/index.html">Resources</a><a href="index.html#team">About</a></div><a class="mj-cta" href="enquire.html">Talk to us</a><details class="mj-menu"><summary>Menu</summary><div class="mj-drop"><a href="index.html#services">Services</a><a href="sanchay.html" aria-current="page">Sanchay</a><a href="farm-visits/index.html">Farm visits</a><a href="knowledge/index.html">Resources</a><a href="index.html#team">About</a><a class="mj-cta" href="enquire.html">Talk to us</a></div></details></div></div><div class="mj-sub"><div class="mj-in"><b>Sanchay</b><a href="#workflows">Workflows</a><a href="#connect">How it connects</a><a href="#plans">Plans</a><a href="#ask">Join the pilot</a></div></div>
@@ -234,10 +261,11 @@
         <div class="brand-mark" aria-hidden="true">ಸ</div>
         <div class="brand-name">Sanchay <small>ಸಂಚಯ · by Mujanti</small></div>
       </div>
-      <h1>The coffee season, <em>rupee by rupee.</em></h1>
+      <h1><span class="h1-kw">Sanchay: farm money diary for coffee growers and their FPO office</span>The coffee season, <em>rupee by rupee.</em></h1>
       <p class="lead">A farm money diary for coffee growers, and an office for their FPO. Farmers speak or type what happened, in Kannada or English. The FPO sees orders, slips and dues without a register.</p>
       <div class="btns">
         <a href="#ask" class="btn btn-lime">Bring Sanchay to your FPO</a>
+        <a href="https://wa.me/919480356357?text=Hello%20Mujanti%2C%20I%20would%20like%20to%20know%20more%20about%20Sanchay." class="btn btn-wa" target="_blank" rel="noopener" data-track="hero-whatsapp">Message us on WhatsApp</a>
         <a href="#workflows" class="btn btn-ghost">See the workflows</a>
       </div>
       <span class="status-pill"><b></b>Free pilot with one coffee FPO planned for January 2027</span>
@@ -269,8 +297,8 @@
   <div class="wrap">
     <div class="head">
       <p class="kicker">Who it is for</p>
-      <h2>One record, four people who need it</h2>
-      <p class="sub">The farmer keeps the diary. The FPO runs its office on the same records. Buyers, banks and input companies get what the farmer chooses to share. Pick one to see its workflows.</p>
+      <h2>One record, shared by the people who need it</h2>
+      <p class="sub">The farmer keeps the diary. The FPO runs its office on the same records. Buyers, banks and input companies get what the farmer chooses to share. Pick one to see its workflows. NGOs and CSR programmes have <a href="#ngo">their own section</a>.</p>
     </div>
     <div class="aud-grid" role="group" aria-label="Show workflows for">
       <button class="aud" data-aud="farmer" aria-pressed="false"><img src="assets/sanchay/farm.svg" alt="">
@@ -476,6 +504,7 @@
       <figure class="shot"><img src="assets/sanchay/screens/office-members.webp" width="960" height="600" loading="lazy" alt="FPO office Members screen: members on the list, joined and not joined, import from Excel and print join slips"><figcaption>Member list from Excel, with join slips</figcaption></figure>
     </div>
     <p class="shots-note">Demo FPO: sample data only, nothing is saved to a real FPO.</p>
+    <div class="cta-row"><p>See it yourself: open the app, choose "FPO office sign in", then "Try the demo FPO".</p><a class="btn btn-solid" href="https://krivo.mujanti.com/" target="_blank" rel="noopener" data-track="open-demo">Open the app</a><a class="btn btn-line" href="#ask" data-who="fpo" data-track="screens-ask">Ask for a walk-through</a></div>
   </div>
 </section>
 
@@ -506,6 +535,32 @@
       </div>
     </div>
     <p class="diagram-note">Mujanti does not sell farmer data. Names, phone numbers and plot locations leave the app only when the farmer or the FPO sends them.</p>
+  </div>
+</section>
+
+<section class="ngo" id="ngo">
+  <div class="wrap">
+    <div class="ngo-grid">
+      <div>
+        <p class="kicker">For NGOs and CSR programmes</p>
+        <h2>See your programme's farmers in one place</h2>
+        <p class="sub" style="margin-bottom:22px">If your organisation brings farmers onto Sanchay, your office gets a dashboard built from the farmer list you upload. Farmers keep their own diary free.</p>
+        <ul class="ngo-list">
+          <li>Number of farmers, with women and men <span class="chip live">In the app</span></li>
+          <li>Total land in acres, and crops by acres <span class="chip live">In the app</span></li>
+          <li>Village-wise list of farmers and land <span class="chip live">In the app</span></li>
+          <li>Input requests added up across farmers <span class="chip live">In the app</span></li>
+          <li>Cows and other livestock <span class="chip plan">Planned</span></li>
+          <li>One view across several FPOs <span class="chip plan">Planned</span></li>
+        </ul>
+        <div class="btns" style="display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn btn-solid" href="#ask" data-who="ngo" data-track="ngo-quote">Ask for a programme quote</a>
+          <a class="btn btn-line" href="#faq" data-track="ngo-faq">Data questions answered</a>
+        </div>
+        <p class="ngo-note">Your team signs in through the FPO office today. The farmer chooses what the office can see. Training for your field staff is quoted separately.</p>
+      </div>
+      <div><img class="art" src="assets/sanchay/ngo.webp" alt="A village meeting spot under a tree on a coffee estate, with a register and a tablet on a small table" width="800" height="450" loading="lazy"></div>
+    </div>
   </div>
 </section>
 
@@ -557,6 +612,8 @@
         <p class="foot">Priced per member, plus a one-time setup. Ask us below.</p>
       </div>
     </div>
+    <div class="cta-row"><p>Running an FPO, an NGO programme or a company? Tell us your member count and we will send a quote.</p><a class="btn btn-solid" href="#ask" data-track="plans-quote">Ask for a quote</a><a class="btn btn-line" href="https://wa.me/919480356357?text=Hello%20Mujanti%2C%20I%20would%20like%20to%20know%20more%20about%20Sanchay." target="_blank" rel="noopener" data-track="plans-whatsapp">WhatsApp us</a></div>
+    <p class="ai-note">The painted pictures on this page are illustrations made with AI. The screens shown above are from the real app.</p>
   </div>
 </section>
 
@@ -575,6 +632,27 @@
   </div>
 </section>
 
+<section id="faq">
+  <div class="wrap">
+    <div class="head">
+      <p class="kicker">Questions</p>
+      <h2>What FPOs and NGOs ask us first</h2>
+    </div>
+    <div class="faq-list">
+      <details><summary>What is Sanchay?</summary><p>Sanchay is a farm money diary for coffee growers, with an office for their FPO. Mujanti builds it. It works on the web today at krivo.mujanti.com, and an Android app is in testing.</p></details>
+      <details><summary>What does Sanchay cost?</summary><p>The diary is free for farmers, for good. Diary Plus at ₹99 a year is planned for 2027 and is not on sale yet. FPOs, NGOs and companies get a quote based on the number of members, plus a one-time setup. Training is quoted separately. Our first coffee FPO pilot is free.</p></details>
+      <details><summary>Does an NGO get a dashboard for the farmers it brings in?</summary><p>Yes. The office shows the number of farmers, women and men, total land in acres, crops by acres and a village-wise list, built from the farmer list you upload. Livestock numbers and one view across several FPOs are planned and are not in the app yet.</p></details>
+      <details><summary>Who owns the data?</summary><p>The farmer's records belong to the farmer, and the farmer chooses what the office can see. Mujanti does not sell farmer data. Names, phone numbers and plot locations leave the app only when the farmer or the FPO sends them. For an NGO or FPO programme we sign a written data agreement.</p></details>
+      <details><summary>Where is the data stored, and who can see it?</summary><p>Records are kept on a cloud server that Mujanti runs. Each office sees only its own farmers. Mujanti's technical team can reach the records to give support. When a farmer speaks an entry, the voice note is sent to a speech service to be turned into text.</p></details>
+      <details><summary>What happens to the data if we stop using Sanchay?</summary><p>This is set out in the data agreement we sign with you before you start. Today our team prepares your export for you on request. A self-service export of everything is not in the app yet.</p></details>
+      <details><summary>Does it work without a network?</summary><p>Typed entries save on the phone and send when the network returns. Voice needs a network for now.</p></details>
+      <details><summary>Which languages does it work in?</summary><p>Kannada and English, or a mix of both. Screens are in the language you choose.</p></details>
+      <details><summary>Do farmers use it already?</summary><p>No farmers use it yet. You can try the first screens without signing up, and the office has a demo FPO with sample data. We are looking for one coffee FPO, about 100 members, for a free pilot planned for January 2027.</p></details>
+      <details><summary>How do we start?</summary><p>Send the form below or message us on WhatsApp. We call within 2 working days and show you the app on a call or at your office.</p></details>
+    </div>
+  </div>
+</section>
+
 <section id="ask">
   <div class="wrap">
     <div class="honest">
@@ -589,7 +667,8 @@
       <div>
         <p class="kicker">Join the pilot</p>
         <h2>Bring Sanchay to your FPO</h2>
-        <p class="sub">Tell us about your FPO or company. We will call you within 2 working days and show you the app on a call or at your office.</p>
+        <p class="sub">Tell us about your FPO, NGO or company. We will call you within 2 working days and show you the app on a call or at your office.</p>
+          <ol class="steps"><li><b>You send the form or a WhatsApp message.</b> It takes about a minute.</li><li><b>We call within 2 working days</b> and show you the app on a call or at your office.</li><li><b>If it fits, we agree a start date</b> and a plan to set up your members and train your staff.</li></ol>
       </div>
       <div>
         <form data-enquiry data-offer="sanchay" id="eq-form">
@@ -632,6 +711,22 @@
       });
     });
   })();
+</script>
+<a class="wa-fab" href="https://wa.me/919480356357?text=Hello%20Mujanti%2C%20I%20would%20like%20to%20know%20more%20about%20Sanchay." target="_blank" rel="noopener" data-track="fab-whatsapp">WhatsApp us</a>
+<script>
+(function () {
+  document.querySelectorAll('[data-who]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      var f = document.getElementById('eq-form'), w = f && f.mujantiWho;
+      if (w) w.value = a.getAttribute('data-who');
+    });
+  });
+  document.querySelectorAll('[data-track]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      try { window.MujantiTrack && window.MujantiTrack('sanchay-' + a.getAttribute('data-track')); } catch (e) {}
+    });
+  });
+})();
 </script>
 <script src="assets/enquiry.js"></script>
 </body>

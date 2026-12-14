@@ -30,8 +30,15 @@ The live web app already has a sample FPO: krivo.mujanti.com > "FPO office sign 
 - `assets/sanchay/season.jpg` (640×640): Canva design DAHdgT8uggo https://canva.link/mi2itkernxqch17 (media MAHdgXVO05I). Blossom, green and red cherries, dried beans.
 - Both are AI illustrations with no people or text. Replace with real estate photos (with consent) when the pilot has them.
 - `assets/sanchay/plans/plan-diary.webp`, `plan-plus.webp`, `plan-office.webp` (800×450, 15 Dec 2026): plan card illustrations, Canva media MAHdv33_ecU, MAHdv45AS0I, MAHdv6PPdfE. The harvest and office pictures show illustrated people at a distance, no real persons. Copies: `design/website-redesign/sanchay-plans/`.
+- `assets/sanchay/ngo.webp` (800×450, 15 Dec 2026): NGO block illustration, no people, Canva media MAHdv5m0Cdc. `assets/sanchay/og-sanchay.jpg` (1200×630): share image, built from hero.jpg with the page's own text (`design/website-redesign/sanchay-round1/`).
 - Export note: the cloud container and the Mac VM cannot reach export-download.canva.com; the files were captured through the Claude built-in browser.
 
 ## Screenshots (14 Dec 2026)
 `assets/sanchay/screens/*.webp`, shown in the `#screens` section. Taken from the live app (krivo.mujanti.com, release e11bc17) in the Claude built-in browser: farmer screens from the no-sign-up try-out (390 px phone view, Kannada), office screens from "Try the demo FPO (sample data)" (1280×800, scaled to 960×600). Sources and script: `design/website-redesign/sanchay-shots/`. Retake them when the app's screens change; never use a real farm's screens without consent.
 Status check on 14 Dec: picker book, sale check, Speak and cow feed plan are live for farm owners; the KCC loan file sheet exists in code but no screen opens it, so it is marked Coming.
+
+## Enquiry path and questions (15 Dec 2026)
+- Hero and plans have WhatsApp buttons; phones get a fixed WhatsApp button. Links with `data-who="ngo|fpo"` preselect the form's "I am" value. Links with `data-track` call `window.MujantiTrack` if it exists (it does not yet, so nothing is counted).
+- `#ngo` block: every line carries a chip. Farmers, women and men, acres, crops and villages come from the office Plan screen (`/v1/org/profile`). Livestock and a multi-FPO view are Planned.
+- `#faq`: 10 questions with FAQPage JSON-LD. Keep the visible answers and the JSON-LD identical. Do not say where the server is until the droplet region is confirmed, and do not promise in-app export or deletion.
+- The main heading carries the search words in `.h1-kw`; the tagline stays as the visible headline.
