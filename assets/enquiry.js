@@ -20,6 +20,7 @@
     'fpo-plan': { name: 'FPO business plan with Board and CEO training', interest: 'TRAINING' },
     'coffee-eudr': { name: 'Coffee climate and EUDR readiness', interest: 'OTHER' },
     'field-evidence': { name: 'Field evidence and impact reports', interest: 'SURVEY' },
+    'farm-ghg': { name: 'Farm GHG measurement', interest: 'SURVEY' },
     'sanchay': { name: 'Sanchay app for our FPO', interest: 'OTHER',
       // Who is asking, so the Leads inbox can tell farmers, FPOs, exporters and input companies apart.
       who: [['fpo', 'An FPO office or board', 'FPO_OFFICE'], ['farmer', 'A coffee grower', 'OTHER'], ['exporter', 'An exporter or coffee buyer', 'OTHER'],

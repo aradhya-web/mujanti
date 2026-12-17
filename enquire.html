@@ -53,6 +53,7 @@
     <li><a href="enquire.html?offer=fpo-plan" data-key="fpo-plan">FPO business plan with Board and CEO training</a></li>
     <li><a href="enquire.html?offer=coffee-eudr" data-key="coffee-eudr">Coffee climate and EUDR readiness</a></li>
     <li><a href="enquire.html?offer=field-evidence" data-key="field-evidence">Field evidence and impact reports</a></li>
+    <li><a href="enquire.html?offer=farm-ghg" data-key="farm-ghg">Farm GHG measurement</a></li>
     <li><a href="enquire.html?offer=sanchay" data-key="sanchay">Sanchay app for our FPO</a></li>
   </ul>
   <p class="eq-small" style="margin-top:10px">Read about the app: <a href="sanchay.html">Sanchay</a>.</p>
@@ -70,7 +71,7 @@
 <script>
   (function () {
     var key = new URLSearchParams(location.search).get('offer');
-    var titles = { 'fpo-plan': 'FPO business plan with Board and CEO training', 'coffee-eudr': 'Coffee climate and EUDR readiness', 'field-evidence': 'Field evidence and impact reports', 'sanchay': 'Sanchay app for our FPO' };
+    var titles = { 'fpo-plan': 'FPO business plan with Board and CEO training', 'coffee-eudr': 'Coffee climate and EUDR readiness', 'field-evidence': 'Field evidence and impact reports', 'farm-ghg': 'Farm GHG measurement', 'sanchay': 'Sanchay app for our FPO' };
     if (titles[key]) {
       document.getElementById('eq-form').setAttribute('data-offer', key);
       document.getElementById('eq-title').textContent = titles[key];
