@@ -18,6 +18,7 @@
     "bullets": [
       "A short list of indicators per programme, with a dashboard",
       "Training for programme leads",
+      "Phone filming and farmer meetings: field staff learn to film a farmer, show the film and lead the questions",
       "Standard procedures moved onto phones",
       "Reporting formats that donors ask for",
       "Problem statements and strategy reviews"
@@ -33,7 +34,9 @@
       "Choosing a value-addition activity with numbers behind it",
       "Board and CEO training on accounts: profit and loss, depreciation, working capital",
       "Collective buying, selling and risk planning"
-    ]
+    ],
+    "link": "fpo-business-plan.html",
+    "link_text": "See the business plan service"
   },
   {
     "delay": "d2",
@@ -73,7 +76,9 @@
       "Drone and aerial photographs",
       "Documentary films with farmers",
       "Reports and learning summaries for donors and partners"
-    ]
+    ],
+    "link": "impact-assessment-india.html",
+    "link_text": "See impact assessment"
   },
   {
     "delay": "d2",
@@ -84,7 +89,9 @@
       "Comparing standards such as Verra and Gold Standard",
       "Records for soil carbon and agroforestry projects",
       "Yearly monitoring data for verification"
-    ]
+    ],
+    "link": "farm-ghg-measurement.html",
+    "link_text": "See farm GHG measurement"
   },
   {
     "delay": "d3",

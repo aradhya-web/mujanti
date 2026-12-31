@@ -251,3 +251,9 @@
   .shots-row.office .shot::before{content:"";position:absolute;left:13px;top:9px;width:7px;height:7px;border-radius:50%;background:#B9C7BD;box-shadow:12px 0 0 #B9C7BD,24px 0 0 #B9C7BD;z-index:1}
   .guides{margin-top:22px;font-size:.95rem;color:var(--muted);max-width:820px}
   .guides a{font-weight:700}
+/* the 30-second film on sanchay.html */
+.film{background:#fff;border-bottom:1px solid var(--line)}
+.film-grid{display:grid;grid-template-columns:minmax(0,300px) minmax(0,520px);gap:56px;align-items:center;justify-content:center}
+.film-vid{width:100%;height:auto;aspect-ratio:9/16;display:block;border-radius:20px;background:#0b2415}
+.film-note{font-size:.88rem;color:var(--muted);margin:16px 0 22px}
+@media(max-width:760px){.film-grid{grid-template-columns:1fr;gap:28px}.film-box{max-width:280px;width:100%;margin:0 auto}}
